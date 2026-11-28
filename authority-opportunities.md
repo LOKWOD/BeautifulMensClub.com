@@ -1,5 +1,11 @@
 # Authority opportunities
 
+## 2026-11-28 — Dry-mouth symptom and medicine handoff
+
+Published a commerce-free, source-led dry-mouth field record that separates a person's symptom report from measured salivary function, medicine effects, hydration factors, oral disease and systemic causes. It includes a reusable medicine-and-symptom worksheet, clear self-care limits, red-flag escalation, and a dentist/clinician handoff. Reciprocal contextual links from established toothpaste, mouthwash, floss/interdental-care and doctor-visit preparation guides connect the asset to the site's oral-care and appointment-preparation cluster.
+
+- **NIDCR health-information team** — https://www.nidcr.nih.gov/about-us/contact-us — Asset match: an independent, commerce-free symptom and medicine handoff grounded in NIDCR and ADA public guidance. Honest angle: invite factual correction or consideration as a practical patient-preparation example; never imply endorsement, clinical review or a promised link. Contact route: NIDCR's official contact page. No outreach sent.
+
 ## 2026-11-27 — Exercise heart-rate measurement and interpretation record
 
 - **American Heart Association public-information team** — https://www.heart.org/en/about-us/contact-us — Asset match: the commerce-free field record separates resting, exercise and recovery context; frames age-predicted ranges as estimates; and cross-checks pulse with talk test, perceived effort, symptoms and explicit stop rules while linking directly to AHA, CDC, HHS and FDA sources. Honest angle: invite factual corrections and a usability review only; disclose the independent publisher and never imply AHA review, medical approval or endorsement. Contact route: AHA’s official contact page. No outreach sent.

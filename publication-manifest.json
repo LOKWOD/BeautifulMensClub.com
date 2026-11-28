@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-11-27",
+  "generatedAt": "2026-11-28",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Intentional image-free editorial layouts. The mattress guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
+    "note": "Intentional image-free editorial layouts. The vacuum guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-11-25",
     "window": "2026-10-26 through 2026-11-22",
-    "signal": "BeautifulMensClub.com recorded 412 impressions, zero clicks, 0% CTR and average position 28.24. The submitted-sitemap snapshot still reported 212 URLs while the pre-publication repository sitemap contained 272 canonical URLs, a material discovery lag with no reported sitemap error or warning.",
-    "decision": "No page is labeled Data-led because no query or page cluster had repeatable, decision-grade volume. The discovery signal instead shaped the work: three unrelated evergreen pages are exposed from the homepage, Library and relevant department hubs, reinforced by twelve reciprocal contextual links and added to a regenerated 275-URL sitemap.",
+    "signal": "BeautifulMensClub.com recorded 412 impressions, zero clicks, 0% CTR and average position 28.24. The submitted-sitemap snapshot reported 212 URLs while the pre-publication repository sitemap contained 275 canonical URLs, a material discovery lag without a reported warning or error.",
+    "decision": "No page is labeled Data-led because no query or page cluster had repeatable, decision-grade volume. The discovery gap instead governs the architecture: three unrelated pages are exposed from the homepage, Library and two department hubs, reinforced by twelve reciprocal contextual links and added to a regenerated 278-URL sitemap.",
     "ignored": "One impression for ‘beard system’ at position 4, three combined impressions for two CDC jet-lag queries at positions 7–8, one public-Wi-Fi impression at position 19 and four capsule-wardrobe impressions at position 9 were deliberately ignored as too small, already served or unrelated to this batch."
   },
   "monetization": {
     "affiliateLinksAdded": 3,
     "program": "Amazon Associates category search links",
     "trackingId": "beautifulmensclub-20",
-    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the mattress guide: innerspring, foam and hybrid mattress categories. Readers are told to verify dimensions, materials, model label, foundation compatibility, seller, delivery, trial and return terms. The heart-rate and museum guides remain commerce-free."
+    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the vacuum guide: upright, canister and cordless-stick vacuum categories. The dry-mouth and plus-one guides remain commerce-free."
   },
   "authority": {
-    "action": "Created a citation-ready exercise heart-rate interpretation table and session record that separates resting context, manual or device measurement, estimated training ranges, talk test, perceived effort, symptoms and stop rules, with direct CDC, HHS, AHA and FDA source routes.",
-    "cluster": "Fitness now connects heart-rate interpretation to the talk test, fitness-device selection, warm-up planning and doctor-visit handoff. Life connects mattress specification to sleep systems, pajamas, guest-room readiness and large-item delivery, while the museum guide connects art care, conversation and public-event etiquette.",
-    "opportunity": "American Heart Association public-information team — https://www.heart.org/en/about-us/contact-us — Asset match: a commerce-free field record that frames age-predicted heart-rate ranges as estimates and cross-checks them with talk test, perceived effort and symptoms. Honest angle: invite factual corrections and usability review only; never imply AHA review or endorsement. No outreach was sent."
+    "action": "Created a citation-ready dry-mouth symptom, exposure, medicine and oral-care handoff record that keeps subjective dryness, measured salivary function, medicine effects, dehydration, oral disease and systemic causes in separate lanes, with direct NIDCR, ADA and DailyMed routes.",
+    "cluster": "Grooming now connects dry-mouth documentation to toothpaste, mouthwash, flossing, medication review and doctor-visit preparation. Life connects vacuum selection to air-quality, appliance-service and warranty systems, while the plus-one guide connects invitations, introductions, wedding-guest style and thank-you follow-through.",
+    "opportunity": "National Institute of Dental and Craniofacial Research health-information team — https://www.nidcr.nih.gov/about-us/contact-us — Asset match: a commerce-free symptom and medicine handoff that routes readers to dentists and clinicians instead of diagnosing or selling a cure. Honest angle: invite factual corrections and usability review only; never imply NIDCR review or endorsement. No outreach was sent."
   },
-  "diversity": "The batch answers three distinct questions across Fitness and Life: how to buy a mattress that fits the complete room-and-return system; how to interpret exercise heart rate without treating one number as a diagnosis or prescription; and how to plan an attentive museum visit without violating venue or collection rules. The mattress guide serves high purchase intent, the heart-rate record expands an established fitness-intensity cluster, and the museum field guide explores an underserved taste-and-culture problem. Analytics shaped discovery architecture rather than topic selection because its query samples were too weak.",
+  "diversity": "The batch answers three different questions across Life and Grooming: how to choose a vacuum that fits the home's surfaces, storage and service path; how to organize persistent dry-mouth evidence for qualified care; and how to execute a plus-one invitation without exceeding the host's scope. The vacuum guide serves high purchase intent, the dry-mouth record expands oral-care authority, and the plus-one playbook explores a practical social problem. Analytics shapes crawl paths rather than topic selection because its query samples remain too weak.",
   "surfaces": [
     "homepage",
     "Life hub",
-    "Fitness hub",
+    "Grooming hub",
     "Library search index",
     "twelve reciprocal related-guide surfaces",
     "sitemap",
@@ -38,30 +38,30 @@
   ],
   "pages": [
     {
-      "slug": "mattress-buying-delivery-return-guide.html",
-      "title": "Mattress Buying, Delivery and Return Guide: Size, Support, Materials and Trial Terms",
+      "slug": "vacuum-cleaner-buying-maintenance-guide.html",
+      "title": "Vacuum Cleaner Buying Guide: Floor Type, Filtration, Battery, Parts and Returns",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "Buy a mattress by room fit sleeper fit support feel construction material disclosures foundation compatibility flammability label delivery expansion odor trial return warranty removal seller and total installed cost",
+      "searchIntent": "Buy a vacuum cleaner by floor type stairs upholstery pet hair filtration sealed path cord battery ergonomics storage consumables parts repair warranty recall seller return test",
       "affiliateLinksExpected": 3
     },
     {
-      "slug": "exercise-heart-rate-measurement-interpretation-guide.html",
-      "title": "Exercise Heart-Rate Field Guide: Measure, Interpret and Train Without False Precision",
-      "category": "FITNESS",
-      "department": "fitness.html",
+      "slug": "dry-mouth-symptom-medicine-oral-care-guide.html",
+      "title": "Dry Mouth Field Guide: Symptoms, Medicines, Oral Care and the Dentist Handoff",
+      "category": "GROOMING",
+      "department": "grooming.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "Measure resting and exercise heart rate manually or with a wearable interpret estimated target ranges talk test perceived effort medications conditions heat device limits symptoms and stop rules create a training record without diagnosis",
+      "searchIntent": "Understand persistent dry mouth xerostomia symptoms medicines hydration mouth breathing oral care fluoride cavities infection product labels dentist doctor pharmacist handoff urgent signs without diagnosis",
       "affiliateLinksExpected": 0
     },
     {
-      "slug": "museum-gallery-visit-etiquette-guide.html",
-      "title": "Museum and Gallery Visit Guide: Tickets, Bags, Looking, Photos and Conversation",
+      "slug": "how-to-be-a-good-plus-one-guide.html",
+      "title": "How to Be a Good Plus-One: Invitation Scope, Dress, Introductions and Exit",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "Plan a museum or gallery visit tickets timed entry bags coat check security accessibility photography sketching children conversation looking pace labels staff rules food drink and respectful public behavior",
+      "searchIntent": "Be a good plus one confirm invitation scope RSVP guest name dress code travel gift introductions accessibility photos alcohol conversation payment departure thank you etiquette",
       "affiliateLinksExpected": 0
     }
   ]

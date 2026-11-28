@@ -8,6 +8,11 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  vacuums: [
+    ["upright vacuum cleaner bagged HEPA", "Upright vacuum cleaners", "Match the exact machine to carpet depth, hard-floor controls, hose reach, bag or bin access, replacement filters and parts, storage, seller and written return terms; a HEPA label alone does not describe the whole machine's leakage control."],
+    ["canister vacuum cleaner hard floor carpet", "Canister vacuum cleaners", "Compare the exact floor heads, powered-brush requirements, hose and cord reach, canister clearance, bag or bin system, filter and wear-part supply, storage footprint, seller and return-window test."],
+    ["cordless stick vacuum replaceable battery", "Cordless stick vacuum cleaners", "Verify the exact battery is replaceable, what runtime condition the maker states, charger and storage requirements, floor-head compatibility, filter and wear-part supply, battery recycling route, seller and return terms."],
+  ],
   mattresses: [
     ["innerspring mattress adult", "Innerspring mattresses", "Verify the exact finished dimensions, layer and coil construction, permanent label, foundation compatibility, trial, delivery, old-item removal, seller and written return terms; a construction category is not a comfort or durability rating."],
     ["foam mattress adult", "Foam mattresses", "Compare the exact layer and material disclosures, finished height, base and ventilation requirements, opening and expansion instructions, trial, warranty, delivery, seller and return route; skip unsupported health claims."],
@@ -502,6 +507,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "vacuum-cleaner-buying-maintenance-guide.html") return catalog.vacuums;
+  if (normalized === "dry-mouth-symptom-medicine-oral-care-guide.html" || normalized === "how-to-be-a-good-plus-one-guide.html") return null;
   if (normalized === "mattress-buying-delivery-return-guide.html") return catalog.mattresses;
   if (normalized === "exercise-heart-rate-measurement-interpretation-guide.html" || normalized === "museum-gallery-visit-etiquette-guide.html") return null;
   if (normalized === "cutting-board-buying-food-safety-guide.html") return catalog.cuttingBoards;
