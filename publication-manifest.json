@@ -1,34 +1,35 @@
 {
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-11-29",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Intentional image-free editorial layouts. The vacuum guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
+    "note": "Intentional image-free editorial layouts. The henley guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-11-25",
     "window": "2026-10-26 through 2026-11-22",
-    "signal": "BeautifulMensClub.com recorded 412 impressions, zero clicks, 0% CTR and average position 28.24. The submitted-sitemap snapshot reported 212 URLs while the pre-publication repository sitemap contained 275 canonical URLs, a material discovery lag without a reported warning or error.",
-    "decision": "No page is labeled Data-led because no query or page cluster had repeatable, decision-grade volume. The discovery gap instead governs the architecture: three unrelated pages are exposed from the homepage, Library and two department hubs, reinforced by twelve reciprocal contextual links and added to a regenerated 278-URL sitemap.",
+    "signal": "BeautifulMensClub.com recorded 412 impressions, zero clicks, 0% CTR and average position 28.24. The submitted-sitemap snapshot reported 212 URLs while the pre-publication repository sitemap contained 278 canonical URLs, a material discovery lag without a reported warning or error.",
+    "decision": "No page is labeled Data-led because no query or page cluster had repeatable, decision-grade volume. The discovery gap instead governs the architecture: three unrelated pages are exposed from the homepage, Library and three department hubs, reinforced by twelve reciprocal contextual links and added to a regenerated 281-URL sitemap.",
     "ignored": "One impression for ‘beard system’ at position 4, three combined impressions for two CDC jet-lag queries at positions 7–8, one public-Wi-Fi impression at position 19 and four capsule-wardrobe impressions at position 9 were deliberately ignored as too small, already served or unrelated to this batch."
   },
   "monetization": {
     "affiliateLinksAdded": 3,
     "program": "Amazon Associates category search links",
     "trackingId": "beautifulmensclub-20",
-    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the vacuum guide: upright, canister and cordless-stick vacuum categories. The dry-mouth and plus-one guides remain commerce-free."
+    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the henley guide: short-sleeve, long-sleeve and waffle/thermal henley categories. The deload and restaurant-reservation guides remain commerce-free."
   },
   "authority": {
-    "action": "Created a citation-ready dry-mouth symptom, exposure, medicine and oral-care handoff record that keeps subjective dryness, measured salivary function, medicine effects, dehydration, oral disease and systemic causes in separate lanes, with direct NIDCR, ADA and DailyMed routes.",
-    "cluster": "Grooming now connects dry-mouth documentation to toothpaste, mouthwash, flossing, medication review and doctor-visit preparation. Life connects vacuum selection to air-quality, appliance-service and warranty systems, while the plus-one guide connects invitations, introductions, wedding-guest style and thank-you follow-through.",
-    "opportunity": "National Institute of Dental and Craniofacial Research health-information team — https://www.nidcr.nih.gov/about-us/contact-us — Asset match: a commerce-free symptom and medicine handoff that routes readers to dentists and clinicians instead of diagnosing or selling a cure. Honest angle: invite factual corrections and usability review only; never imply NIDCR review or endorsement. No outreach was sent."
+    "action": "Created a citation-ready strength-training deload decision record that separates planned from autoregulated triggers, treats volume, load, effort, frequency and exercise complexity as distinct stress levers, and records the exit decision without presenting descriptive athlete practice as a universal prescription.",
+    "cluster": "Fitness now connects the deload record reciprocally to program progression, RPE/RIR, rest-period and soreness-recovery guides. Style connects henley selection to T-shirt, polo, undershirt and layering guides, while Life connects restaurant reservations to bill splitting, wine ordering, allergen handoffs and plus-one conduct.",
+    "opportunity": "National Strength and Conditioning Association education team — https://www.nsca.com/utility-navigation/contact-us/ — Asset match: a commerce-free deload record with explicit evidence limits and symptom escalation. Honest angle: invite factual corrections and usability review only; disclose the independent publisher and never imply NSCA review, certification or endorsement. No outreach was sent."
   },
-  "diversity": "The batch answers three different questions across Life and Grooming: how to choose a vacuum that fits the home's surfaces, storage and service path; how to organize persistent dry-mouth evidence for qualified care; and how to execute a plus-one invitation without exceeding the host's scope. The vacuum guide serves high purchase intent, the dry-mouth record expands oral-care authority, and the plus-one playbook explores a practical social problem. Analytics shapes crawl paths rather than topic selection because its query samples remain too weak.",
+  "diversity": "The batch answers three unrelated questions across Style, Fitness and Life: how to buy a henley that fits the intended layer, how to reduce training stress while preserving a usable record, and how to manage a restaurant booking without shifting avoidable work to the venue or guests. The henley guide serves high purchase intent, the deload record expands training authority, and the reservation guide explores a practical hospitality system. Analytics shapes crawl paths rather than topic selection because its query samples remain too weak.",
   "surfaces": [
     "homepage",
+    "Style hub",
+    "Fitness hub",
     "Life hub",
-    "Grooming hub",
     "Library search index",
     "twelve reciprocal related-guide surfaces",
     "sitemap",
@@ -38,30 +39,30 @@
   ],
   "pages": [
     {
-      "slug": "vacuum-cleaner-buying-maintenance-guide.html",
-      "title": "Vacuum Cleaner Buying Guide: Floor Type, Filtration, Battery, Parts and Returns",
-      "category": "LIFE",
-      "department": "life.html",
+      "slug": "mens-henley-buying-guide.html",
+      "title": "Men's Henley Buying Guide: Neckline, Placket, Fit, Fabric and Layering",
+      "category": "STYLE",
+      "department": "style.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "Buy a vacuum cleaner by floor type stairs upholstery pet hair filtration sealed path cord battery ergonomics storage consumables parts repair warranty recall seller return test",
+      "searchIntent": "Buy a men's henley shirt by short or long sleeve neckline placket garment measurements jersey waffle thermal fabric fiber care layering seller return policy",
       "affiliateLinksExpected": 3
     },
     {
-      "slug": "dry-mouth-symptom-medicine-oral-care-guide.html",
-      "title": "Dry Mouth Field Guide: Symptoms, Medicines, Oral Care and the Dentist Handoff",
-      "category": "GROOMING",
-      "department": "grooming.html",
+      "slug": "strength-training-deload-guide.html",
+      "title": "Strength-Training Deload Guide: Reduce Volume, Load, Effort or Frequency",
+      "category": "FITNESS",
+      "department": "fitness.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "Understand persistent dry mouth xerostomia symptoms medicines hydration mouth breathing oral care fluoride cavities infection product labels dentist doctor pharmacist handoff urgent signs without diagnosis",
+      "searchIntent": "Plan strength training deload week reduce volume load effort frequency fatigue performance RPE reps in reserve recovery planned autoregulated return to training record",
       "affiliateLinksExpected": 0
     },
     {
-      "slug": "how-to-be-a-good-plus-one-guide.html",
-      "title": "How to Be a Good Plus-One: Invitation Scope, Dress, Introductions and Exit",
+      "slug": "restaurant-reservation-etiquette-guide.html",
+      "title": "Restaurant Reservation Etiquette: Booking, Special Requests, Lateness and Cancellation",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "Be a good plus one confirm invitation scope RSVP guest name dress code travel gift introductions accessibility photos alcohol conversation payment departure thank you etiquette",
+      "searchIntent": "Restaurant reservation etiquette book party size special request allergy accessibility deposit cancellation no show lateness modification arrival bill host guest communication",
       "affiliateLinksExpected": 0
     }
   ]

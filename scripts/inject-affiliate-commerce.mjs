@@ -8,6 +8,11 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  henleys: [
+    ["mens short sleeve henley shirt", "Short-sleeve henleys", "Compare the exact garment measurements, neckline and placket shape, fiber percentages, knit construction, opacity, care label, seller and written return terms; a category name does not establish fit or fabric quality."],
+    ["mens long sleeve henley shirt", "Long-sleeve henleys", "Match the exact sleeve, cuff, shoulder, chest and body measurements to the intended base or outer layer, then verify fiber, care, seller and clean return-window movement test."],
+    ["mens waffle thermal henley shirt", "Waffle and thermal henleys", "Verify the exact knit, fiber blend, documented weight when supplied, seam and cuff construction, layering room, heat and care requirements; thermal language is not a standardized warmth rating."],
+  ],
   vacuums: [
     ["upright vacuum cleaner bagged HEPA", "Upright vacuum cleaners", "Match the exact machine to carpet depth, hard-floor controls, hose reach, bag or bin access, replacement filters and parts, storage, seller and written return terms; a HEPA label alone does not describe the whole machine's leakage control."],
     ["canister vacuum cleaner hard floor carpet", "Canister vacuum cleaners", "Compare the exact floor heads, powered-brush requirements, hose and cord reach, canister clearance, bag or bin system, filter and wear-part supply, storage footprint, seller and return-window test."],
@@ -507,6 +512,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "mens-henley-buying-guide.html") return catalog.henleys;
+  if (normalized === "strength-training-deload-guide.html" || normalized === "restaurant-reservation-etiquette-guide.html") return null;
   if (normalized === "vacuum-cleaner-buying-maintenance-guide.html") return catalog.vacuums;
   if (normalized === "dry-mouth-symptom-medicine-oral-care-guide.html" || normalized === "how-to-be-a-good-plus-one-guide.html") return null;
   if (normalized === "mattress-buying-delivery-return-guide.html") return catalog.mattresses;
