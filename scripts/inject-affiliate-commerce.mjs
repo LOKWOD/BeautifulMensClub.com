@@ -8,6 +8,11 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  winterGloves: [
+    ["mens insulated winter gloves", "Insulated everyday winter gloves", "Match the exact hand chart, insulation and shell disclosures, cuff, palm, dexterity, touchscreen claim, supplied care, seller, recall status and clean return-window task test."],
+    ["mens waterproof winter gloves", "Waterproof and wet-snow gloves", "Verify the exact waterproof and wind claims, seam and insert construction, cuff interface, palm grip, drying instructions, battery-free design when intended, seller and return terms."],
+    ["mens insulated winter mittens", "Insulated winter mittens", "Choose mittens when finger sharing matters more than fine control, then verify hand measurements, insulation, shell, cuff, grip surface, care, recall status and seller terms."],
+  ],
   henleys: [
     ["mens short sleeve henley shirt", "Short-sleeve henleys", "Compare the exact garment measurements, neckline and placket shape, fiber percentages, knit construction, opacity, care label, seller and written return terms; a category name does not establish fit or fabric quality."],
     ["mens long sleeve henley shirt", "Long-sleeve henleys", "Match the exact sleeve, cuff, shoulder, chest and body measurements to the intended base or outer layer, then verify fiber, care, seller and clean return-window movement test."],
@@ -512,6 +517,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "mens-winter-gloves-buying-guide.html") return catalog.winterGloves;
+  if (normalized === "grip-strength-dynamometer-buying-measurement-guide.html" || normalized === "after-dinner-coffee-service-plan.html") return null;
   if (normalized === "mens-henley-buying-guide.html") return catalog.henleys;
   if (normalized === "strength-training-deload-guide.html" || normalized === "restaurant-reservation-etiquette-guide.html") return null;
   if (normalized === "vacuum-cleaner-buying-maintenance-guide.html") return catalog.vacuums;

@@ -1,5 +1,11 @@
 # Authority opportunities
 
+## 2026-11-30 — Grip-strength measurement and device record
+
+Published a commerce-free, citation-ready grip-strength record that separates device identity, range, resolution, stated accuracy, handle setting, posture, instructions, side order, trials, rest, invalid attempts, summary rules, verification evidence and interpretation limits. The asset maps its fields to the CDC/NCHS NHANES grip protocol, FDA's current dynamometer classification record and NIST force-measurement principles while explicitly refusing self-diagnosis or universal cutoffs. Reciprocal contextual links connect it to established program-progression, RPE/RIR, heart-rate measurement and trainer-selection guides.
+
+- **CDC National Center for Health Statistics information office** — https://www.cdc.gov/nchs/contact/index.html — Asset match: a free independent consumer implementation record that clearly attributes the NHANES method and separates repeatable measurement from diagnosis. Honest angle: invite correction of protocol interpretation and source-link suitability only; disclose the independent publisher and never imply CDC review, approval or endorsement. Contact route: NCHS's official contact page. No outreach sent.
+
 ## 2026-11-28 — Dry-mouth symptom and medicine handoff
 
 Published a commerce-free, source-led dry-mouth field record that separates a person's symptom report from measured salivary function, medicine effects, hydration factors, oral disease and systemic causes. It includes a reusable medicine-and-symptom worksheet, clear self-care limits, red-flag escalation, and a dentist/clinician handoff. Reciprocal contextual links from established toothpaste, mouthwash, floss/interdental-care and doctor-visit preparation guides connect the asset to the site's oral-care and appointment-preparation cluster.

@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-11-30",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Intentional image-free editorial layouts. The henley guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
+    "note": "Intentional image-free editorial layouts. The glove guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-11-25",
     "window": "2026-10-26 through 2026-11-22",
-    "signal": "BeautifulMensClub.com recorded 412 impressions, zero clicks, 0% CTR and average position 28.24. The submitted-sitemap snapshot reported 212 URLs while the pre-publication repository sitemap contained 278 canonical URLs, a material discovery lag without a reported warning or error.",
-    "decision": "No page is labeled Data-led because no query or page cluster had repeatable, decision-grade volume. The discovery gap instead governs the architecture: three unrelated pages are exposed from the homepage, Library and three department hubs, reinforced by twelve reciprocal contextual links and added to a regenerated 281-URL sitemap.",
-    "ignored": "One impression for ‘beard system’ at position 4, three combined impressions for two CDC jet-lag queries at positions 7–8, one public-Wi-Fi impression at position 19 and four capsule-wardrobe impressions at position 9 were deliberately ignored as too small, already served or unrelated to this batch."
+    "signal": "BeautifulMensClub.com recorded 412 impressions, zero clicks, 0% CTR and average position 28.24. The submitted-sitemap snapshot reported 212 URLs while the pre-publication repository sitemap contained 281 canonical URLs, a material discovery lag without a reported warning or error.",
+    "decision": "No page is labeled Data-led because no query or page cluster had repeatable, decision-grade volume. The discovery gap instead governs the architecture: three unrelated pages are exposed from the homepage, Library and three department hubs, reinforced by twelve reciprocal contextual links and added to a regenerated 284-URL sitemap.",
+    "ignored": "One impression for ‘beard system’ at position 4, three combined impressions for two CDC jet-lag queries at positions 7–8, one public-Wi-Fi impression at position 19 and four capsule-wardrobe impressions at position 9 were deliberately ignored as too small, already served or unrelated to this batch. The seven-impression ‘account recovery compliance tools’ query at position 41.4 was also ignored because it is low-ranking, ambiguous and already served by the account-recovery guide."
   },
   "monetization": {
     "affiliateLinksAdded": 3,
     "program": "Amazon Associates category search links",
     "trackingId": "beautifulmensclub-20",
-    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the henley guide: short-sleeve, long-sleeve and waffle/thermal henley categories. The deload and restaurant-reservation guides remain commerce-free."
+    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the winter-glove guide: insulated everyday gloves, waterproof shell gloves and mittens. The grip-strength and coffee-service guides remain commerce-free."
   },
   "authority": {
-    "action": "Created a citation-ready strength-training deload decision record that separates planned from autoregulated triggers, treats volume, load, effort, frequency and exercise complexity as distinct stress levers, and records the exit decision without presenting descriptive athlete practice as a universal prescription.",
-    "cluster": "Fitness now connects the deload record reciprocally to program progression, RPE/RIR, rest-period and soreness-recovery guides. Style connects henley selection to T-shirt, polo, undershirt and layering guides, while Life connects restaurant reservations to bill splitting, wine ordering, allergen handoffs and plus-one conduct.",
-    "opportunity": "National Strength and Conditioning Association education team — https://www.nsca.com/utility-navigation/contact-us/ — Asset match: a commerce-free deload record with explicit evidence limits and symptom escalation. Honest angle: invite factual corrections and usability review only; disclose the independent publisher and never imply NSCA review, certification or endorsement. No outreach was sent."
+    "action": "Created a citation-ready grip-strength measurement record that separates equipment identity, handle setting, posture, warm-up, trial order, side, units, rest, invalid attempts and trend interpretation. It maps each field to CDC NHANES procedure logic, FDA device-classification evidence and NIST force-measurement principles while refusing diagnosis or universal cutoffs.",
+    "cluster": "Fitness now connects the grip record reciprocally to program progression, RPE/RIR, exercise heart-rate and trainer-selection guides. Style connects winter gloves to base layers, scarves, winter boots and cold-weather walking. Life connects coffee service to brewing ratios, grinder selection, dinner timing and zero-proof hosting.",
+    "opportunity": "CDC National Center for Health Statistics information office — https://www.cdc.gov/nchs/contact/index.html — Asset match: a commerce-free consumer grip-measurement record that clearly attributes the NHANES protocol and separates repeatability from diagnosis. Honest angle: invite correction of protocol interpretation and link suitability only; disclose the independent publisher and never imply CDC review or endorsement. No outreach was sent."
   },
-  "diversity": "The batch answers three unrelated questions across Style, Fitness and Life: how to buy a henley that fits the intended layer, how to reduce training stress while preserving a usable record, and how to manage a restaurant booking without shifting avoidable work to the venue or guests. The henley guide serves high purchase intent, the deload record expands training authority, and the reservation guide explores a practical hospitality system. Analytics shapes crawl paths rather than topic selection because its query samples remain too weak.",
+  "diversity": "The batch answers three unrelated questions across Style, Fitness and Life: how to buy winter gloves for a defined weather-and-dexterity job; how to choose and use a handgrip dynamometer without converting a home number into a diagnosis; and how to serve caffeinated and decaffeinated coffee after dinner while controlling timing, dairy safety and cleanup. The glove guide serves high purchase intent, the grip record expands measurement authority, and the coffee plan explores a practical hospitality system. Analytics shapes crawl paths rather than topic selection because its query samples remain too weak.",
   "surfaces": [
     "homepage",
     "Style hub",
@@ -39,30 +39,30 @@
   ],
   "pages": [
     {
-      "slug": "mens-henley-buying-guide.html",
-      "title": "Men's Henley Buying Guide: Neckline, Placket, Fit, Fabric and Layering",
+      "slug": "mens-winter-gloves-buying-guide.html",
+      "title": "Men's Winter Gloves Buying Guide: Fit, Warmth, Weather and Dexterity",
       "category": "STYLE",
       "department": "style.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "Buy a men's henley shirt by short or long sleeve neckline placket garment measurements jersey waffle thermal fabric fiber care layering seller return policy",
+      "searchIntent": "Buy men's winter gloves or mittens by use temperature wind precipitation activity hand measurements liner insulation shell cuff grip touchscreen care heated battery recall seller return test",
       "affiliateLinksExpected": 3
     },
     {
-      "slug": "strength-training-deload-guide.html",
-      "title": "Strength-Training Deload Guide: Reduce Volume, Load, Effort or Frequency",
+      "slug": "grip-strength-dynamometer-buying-measurement-guide.html",
+      "title": "Grip-Strength Dynamometer Guide: Buy, Measure and Track Without False Precision",
       "category": "FITNESS",
       "department": "fitness.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "Plan strength training deload week reduce volume load effort frequency fatigue performance RPE reps in reserve recovery planned autoregulated return to training record",
+      "searchIntent": "Choose and use handgrip strength dynamometer by exact device range resolution accuracy handle setting units calibration verification protocol posture side trial rest invalid attempt repeatability trend clinician boundary",
       "affiliateLinksExpected": 0
     },
     {
-      "slug": "restaurant-reservation-etiquette-guide.html",
-      "title": "Restaurant Reservation Etiquette: Booking, Special Requests, Lateness and Cancellation",
+      "slug": "after-dinner-coffee-service-plan.html",
+      "title": "After-Dinner Coffee Service Plan: Timing, Decaf, Milk, Cups and Cleanup",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "Restaurant reservation etiquette book party size special request allergy accessibility deposit cancellation no show lateness modification arrival bill host guest communication",
+      "searchIntent": "Plan after dinner coffee service guest count caffeinated decaf preferences brew method batch timing water coffee ratio cups milk cream sugar allergens food safety service order leftovers cleanup hosting",
       "affiliateLinksExpected": 0
     }
   ]
