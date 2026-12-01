@@ -8,6 +8,11 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  snowShovels: [
+    ["wide snow pusher shovel", "Wide snow pushers", "Match the blade width and edge to the measured open route, pavement joints and usual snow, then verify handle length, gloved grip, replaceable wear parts, storage, seller and written return terms."],
+    ["combination snow shovel ergonomic handle", "Combination snow shovels", "Compare usable scoop depth, blade material, handle geometry, loaded balance, surface limits, hardware, care, recall status, seller and clean return-window control test; an ergonomic label does not make an oversized load safe."],
+    ["compact car emergency snow shovel", "Compact vehicle snow shovels", "Check deployed length, locking joints, glove clearance, blade control, cold-storage limits, secured vehicle storage and roadside-use boundaries before treating compact size as emergency readiness."],
+  ],
   winterGloves: [
     ["mens insulated winter gloves", "Insulated everyday winter gloves", "Match the exact hand chart, insulation and shell disclosures, cuff, palm, dexterity, touchscreen claim, supplied care, seller, recall status and clean return-window task test."],
     ["mens waterproof winter gloves", "Waterproof and wet-snow gloves", "Verify the exact waterproof and wind claims, seam and insert construction, cuff interface, palm grip, drying instructions, battery-free design when intended, seller and return terms."],
@@ -517,6 +522,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "snow-shovel-buying-use-guide.html") return catalog.snowShovels;
+  if (normalized === "home-aed-readiness-guide.html" || normalized === "mens-office-holiday-party-style-guide.html") return null;
   if (normalized === "mens-winter-gloves-buying-guide.html") return catalog.winterGloves;
   if (normalized === "grip-strength-dynamometer-buying-measurement-guide.html" || normalized === "after-dinner-coffee-service-plan.html") return null;
   if (normalized === "mens-henley-buying-guide.html") return catalog.henleys;

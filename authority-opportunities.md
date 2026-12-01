@@ -1,5 +1,11 @@
 # Authority opportunities
 
+## 2026-12-01 — Household AED readiness register
+
+Published a commerce-free, citation-ready household AED readiness register that separates the exact FDA-approved device and compatible accessories from placement, access, training, inspection, expiration, recall, post-use and EMS handoff records. The asset converts current FDA approval and UDI checks plus American Heart Association placement, maintenance and training logic into a reusable operational file while explicitly refusing to treat ownership, a self-check light or this guide as a substitute for 911, CPR/AED training, emergency dispatch or the manufacturer's instructions. Reciprocal contextual links connect it to the home first-aid inventory, emergency-document file, smoke-alarm plan and exercise heart-rate guide.
+
+- **American Heart Association Cardiac Emergency Response Plan program** — https://www.heart.org/en/about-us/contact-us — Asset match: a free independent household AED readiness register that directly attributes FDA approval checks and AHA placement, maintenance and training logic. Honest angle: invite factual correction of the consumer implementation fields and source-link suitability only; disclose the independent publisher and never imply AHA review, certification or endorsement. Contact route: AHA's official contact page. No outreach sent.
+
 ## 2026-11-30 — Grip-strength measurement and device record
 
 Published a commerce-free, citation-ready grip-strength record that separates device identity, range, resolution, stated accuracy, handle setting, posture, instructions, side order, trials, rest, invalid attempts, summary rules, verification evidence and interpretation limits. The asset maps its fields to the CDC/NCHS NHANES grip protocol, FDA's current dynamometer classification record and NIST force-measurement principles while explicitly refusing self-diagnosis or universal cutoffs. Reciprocal contextual links connect it to established program-progression, RPE/RIR, heart-rate measurement and trainer-selection guides.
