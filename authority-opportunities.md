@@ -374,3 +374,7 @@ Published a citation-ready recurring-subscription audit and cancellation file th
 
 - **National Strength and Conditioning Association education team** — https://www.nsca.com/utility-navigation/contact-us/ — Asset match: the commerce-free deload record separates planned and autoregulated triggers, records training stress by volume, load, effort, frequency and exercise complexity, and makes the evidence limits and symptom-escalation gate explicit while linking to the current ACSM position stand and deload research. Honest angle: invite factual corrections and a usability review of the free implementation record; disclose the independent publisher and never imply NSCA review, certification or endorsement. Contact route: NSCA's official contact page. No outreach sent.
 
+# 2026-12-02 — Hair-color use and incident record
+
+- **American Contact Dermatitis Society** — https://www.contactderm.org/contact-us — Asset match: the commerce-free record turns current FDA hair-dye precautions into a reusable product, lot, skin-test, strand-test, exposure, symptom, care and adverse-event handoff without treating a consumer test as diagnosis or a safety guarantee. Honest angle: invite factual corrections to the consumer record and source framing; disclose the independent publisher, request no payment or reciprocal link, and never imply society review, certification or endorsement. Contact route: the society's official contact page. No outreach sent.
+

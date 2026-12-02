@@ -1,34 +1,35 @@
 {
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-02",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Intentional image-free editorial layouts. The snow-shovel guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
+    "note": "Intentional image-free editorial layouts. The massage-gun guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-11-25",
     "window": "2026-10-26 through 2026-11-22",
-    "signal": "BeautifulMensClub.com recorded 412 impressions, zero clicks, 0% CTR and average position 28.24. Search Console reported 212 submitted sitemap URLs while the pre-publication repository sitemap contained 284 canonical URLs, showing a material crawl-discovery lag despite no reported sitemap warning or error.",
-    "decision": "No page is labeled Data-led because no query or page cluster had repeatable, decision-grade volume. The discovery gap instead governs today's architecture: three unrelated pages are exposed from the homepage, Library and two department hubs, reinforced by twelve reciprocal contextual links and added to a regenerated 287-URL sitemap.",
-    "ignored": "One impression for 'beard system' at position 4, three combined impressions for two CDC jet-lag queries at positions 7–8, one public-Wi-Fi impression at position 19 and four capsule-wardrobe impressions at position 9 were deliberately ignored as too small or already served. Seven impressions for 'account recovery compliance tools' at position 41.4 were also ignored because the intent is ambiguous, the ranking is weak and an account-recovery guide already exists."
+    "signal": "BeautifulMensClub.com recorded 412 impressions, zero clicks, 0% CTR and average position 28.24. Search Console reported 212 submitted sitemap URLs while the December 1 repository sitemap contained 287 canonical URLs, indicating a material crawl-discovery lag despite no reported sitemap warning or error.",
+    "decision": "No page is labeled Data-led because no query or page cluster had repeatable, decision-grade volume. The discovery gap instead governs today's architecture: three unrelated pages are exposed from the homepage, Library and three department hubs, reinforced by twelve reciprocal contextual links and added to a regenerated 290-URL sitemap.",
+    "ignored": "One impression for 'beard system' at position 4, three combined impressions for two jet-lag queries at positions 7–8, one public-Wi-Fi impression at position 19 and four capsule-wardrobe impressions at position 9 were deliberately ignored as too small or already served. Seven impressions for 'account recovery compliance tools' at position 41.4 were ignored because the intent is ambiguous, the ranking is weak and an account-recovery guide already exists."
   },
   "monetization": {
     "affiliateLinksAdded": 3,
     "program": "Amazon Associates category search links",
     "trackingId": "beautifulmensclub-20",
-    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the snow-shovel guide: wide snow pushers, combination snow shovels and compact vehicle snow shovels. The AED and office-party style guides remain commerce-free."
+    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the massage-gun guide: full-size devices, compact devices, and exact-model cases or attachments. Hair color and year-end appreciation remain commerce-free."
   },
   "authority": {
-    "action": "Created a citation-ready household AED readiness register that separates the exact FDA-approved device and compatible accessories from placement, access, training, inspection, expiration, recall, post-use and EMS handoff records. It converts current FDA and American Heart Association evidence into a reusable operational file without claiming that ownership, a self-check light or this guide replaces CPR/AED training, emergency dispatch or the manufacturer's instructions.",
-    "cluster": "Life now connects AED readiness reciprocally to the home first-aid inventory, emergency-document file, smoke-alarm plan and exercise heart-rate guide. The snow-shovel guide joins cold-weather walking, winter boots, snow-blower safety and emergency-kit planning. Style connects the office-party plan to tailored jackets, overcoats, dress-shoe fit and plus-one conduct.",
-    "opportunity": "American Heart Association Cardiac Emergency Response Plan program — https://www.heart.org/en/about-us/contact-us — Asset match: a free independent household AED readiness register that directly attributes FDA approval checks and AHA placement, maintenance and training logic. Honest angle: invite factual correction of the consumer implementation fields and source-link suitability only; disclose the independent publisher and never imply AHA review, certification or endorsement. No outreach was sent."
+    "action": "Created a citation-ready hair-color use and incident record that converts current FDA label, patch-test, scalp, timing, eye-area and adverse-event guidance into a reusable pre-use, application and clinician handoff file. The record separates appearance judgment from safety facts and never treats a negative consumer patch test as a guarantee against reaction.",
+    "cluster": "Grooming now connects the hair-color record reciprocally to comb and brush care, shampoo, hair-styling and hair-loss guides. Fitness connects massage-gun selection to foam rolling, soreness triage, warm-ups and deloads. Life connects year-end appreciation to thank-you notes, household budgeting, gift-card safety and service-provider records.",
+    "opportunity": "American Contact Dermatitis Society — https://www.contactderm.org/contact-us — Asset match: a free consumer hair-color label, exposure and incident record grounded in FDA safety instructions and designed to make a dermatology handoff more precise. Honest angle: invite factual correction of the record fields and source framing only; disclose the independent publisher and never imply society review, certification or endorsement. No outreach was sent."
   },
-  "diversity": "The batch answers three unrelated questions across Life and Style: how to buy and use a manual snow shovel for a defined route and workload; how to build a household AED readiness system around an exact approved device, compatible accessories, training and maintenance; and how to translate an office holiday-party invitation into a polished outfit and safe, professional evening. The snow-shovel page serves high purchase intent, the AED register expands emergency-readiness authority, and the office-party plan explores seasonal style and confidence. Analytics shapes crawl paths rather than topic selection because its query samples remain too weak.",
+  "diversity": "The batch answers three unrelated questions across Fitness, Grooming and Life: how to choose and trial a massage gun without mistaking marketing for treatment evidence; how to color or blend gray hair at home while following the exact product label and preserving a reaction record; and how to thank recurring service workers without imposing a prohibited gift, an arbitrary amount or a privacy problem. The massage-gun page serves purchase intent, the hair-color record expands grooming authority, and the year-end plan explores a timely well-run-life system. Analytics shapes crawl paths rather than topic selection because its query samples remain too weak.",
   "surfaces": [
     "homepage",
+    "Fitness hub",
+    "Grooming hub",
     "Life hub",
-    "Style hub",
     "Library search index",
     "twelve reciprocal related-guide surfaces",
     "sitemap",
@@ -38,30 +39,30 @@
   ],
   "pages": [
     {
-      "slug": "snow-shovel-buying-use-guide.html",
-      "title": "Snow Shovel Buying and Use Guide: Blade, Handle, Fit, Workload and Stop Rules",
-      "category": "LIFE",
-      "department": "life.html",
+      "slug": "massage-gun-buying-use-guide.html",
+      "title": "Massage Gun Buying and Use Guide: Fit, Claims, Battery, Trial and Stop Rules",
+      "category": "FITNESS",
+      "department": "fitness.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "Buy snow shovel snow pusher combination shovel compact vehicle shovel blade width material handle length grip route surface snow depth weight storage ergonomic fit safe shoveling workload breaks cold stress heart warning signs",
+      "searchIntent": "Best massage gun buying guide percussion massager amplitude stall force speed noise weight grip battery charger attachments warranty recall return trial safe use stop rules recovery evidence",
       "affiliateLinksExpected": 3
     },
     {
-      "slug": "home-aed-readiness-guide.html",
-      "title": "Home AED Readiness Guide: Device, Placement, Training, Inspection and EMS Handoff",
-      "category": "LIFE",
-      "department": "life.html",
+      "slug": "mens-home-hair-color-gray-blending-guide.html",
+      "title": "Men's At-Home Hair Color and Gray-Blending Guide: Shade, Patch Test, Application and Reaction Record",
+      "category": "GROOMING",
+      "department": "grooming.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "Home AED buying readiness FDA approved automated external defibrillator compatible pads battery UDI placement access CPR AED training maintenance inspection expiration recall post-use EMS handoff household emergency plan",
+      "searchIntent": "Men at home hair color gray blending guide choose shade temporary semi permanent permanent hair dye patch test FDA scalp safety application timing strand test reaction record barber colorist dermatologist",
       "affiliateLinksExpected": 0
     },
     {
-      "slug": "mens-office-holiday-party-style-guide.html",
-      "title": "Men's Office Holiday Party Style Guide: Dress Code, Layers, Shoes and Polish",
-      "category": "STYLE",
-      "department": "style.html",
+      "slug": "year-end-service-thank-you-holiday-tipping-plan.html",
+      "title": "Year-End Service Thank-You and Holiday Tipping Plan: Policy, Budget, Delivery and Notes",
+      "category": "LIFE",
+      "department": "life.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "What should men wear office holiday party company Christmas party dress code business casual cocktail festive formal suit blazer trousers knitwear shoes overcoat weather venue plus one photos safe ride exit",
+      "searchIntent": "Holiday tipping guide year end service thank you plan doorman cleaner barber stylist caregiver teacher postal worker policy cash gift card note budget delivery etiquette recurring service workers",
       "affiliateLinksExpected": 0
     }
   ]

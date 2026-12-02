@@ -8,6 +8,11 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  massageGuns: [
+    ["massage gun percussion massager rechargeable", "Percussion massage guns", "Compare the exact device weight, grip, speed and amplitude disclosures, controls, noise information when supplied, battery and charger identity, attachment instructions, warranty, recall status, seller and written return terms; skip unsupported treatment or recovery promises."],
+    ["massage gun compact percussion massager", "Compact percussion massage guns", "Check whether the smaller housing still fits the intended hand, reach and session, then verify charge system, heat and stop instructions, supplied attachments, service route, recall status and return-window control test."],
+    ["massage gun storage case replacement attachments", "Cases and exact-model attachments", "Buy only accessories the device maker identifies as compatible. Match the exact model, shaft or mount, materials, cleaning directions, storage ventilation, seller and return terms rather than assuming a similar-looking head is safe."],
+  ],
   snowShovels: [
     ["wide snow pusher shovel", "Wide snow pushers", "Match the blade width and edge to the measured open route, pavement joints and usual snow, then verify handle length, gloved grip, replaceable wear parts, storage, seller and written return terms."],
     ["combination snow shovel ergonomic handle", "Combination snow shovels", "Compare usable scoop depth, blade material, handle geometry, loaded balance, surface limits, hardware, care, recall status, seller and clean return-window control test; an ergonomic label does not make an oversized load safe."],
@@ -522,6 +527,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "massage-gun-buying-use-guide.html") return catalog.massageGuns;
+  if (normalized === "mens-home-hair-color-gray-blending-guide.html" || normalized === "year-end-service-thank-you-holiday-tipping-plan.html") return null;
   if (normalized === "snow-shovel-buying-use-guide.html") return catalog.snowShovels;
   if (normalized === "home-aed-readiness-guide.html" || normalized === "mens-office-holiday-party-style-guide.html") return null;
   if (normalized === "mens-winter-gloves-buying-guide.html") return catalog.winterGloves;
