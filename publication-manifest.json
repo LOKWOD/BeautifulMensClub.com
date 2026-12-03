@@ -1,68 +1,66 @@
 {
-  "generatedAt": "2026-12-02",
+  "generatedAt": "2026-12-03",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Intentional image-free editorial layouts. The massage-gun guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
+    "note": "Intentional image-free editorial layouts. No editorial, affiliate or product image is added or changed; all three pages use text, tables and record prompts instead of unverifiable or unnecessary imagery."
   },
   "searchConsole": {
-    "reportGeneratedAt": "2026-11-25",
-    "window": "2026-10-26 through 2026-11-22",
-    "signal": "BeautifulMensClub.com recorded 412 impressions, zero clicks, 0% CTR and average position 28.24. Search Console reported 212 submitted sitemap URLs while the December 1 repository sitemap contained 287 canonical URLs, indicating a material crawl-discovery lag despite no reported sitemap warning or error.",
-    "decision": "No page is labeled Data-led because no query or page cluster had repeatable, decision-grade volume. The discovery gap instead governs today's architecture: three unrelated pages are exposed from the homepage, Library and three department hubs, reinforced by twelve reciprocal contextual links and added to a regenerated 290-URL sitemap.",
-    "ignored": "One impression for 'beard system' at position 4, three combined impressions for two jet-lag queries at positions 7–8, one public-Wi-Fi impression at position 19 and four capsule-wardrobe impressions at position 9 were deliberately ignored as too small or already served. Seven impressions for 'account recovery compliance tools' at position 41.4 were ignored because the intent is ambiguous, the ranking is weak and an account-recovery guide already exists."
+    "reportGeneratedAt": "2026-12-03",
+    "window": "2026-11-03 through 2026-11-30",
+    "signal": "BeautifulMensClub.com recorded 414 impressions, zero clicks, 0% CTR and average position 28.11. Search Console still reports 212 submitted sitemap URLs while the December 2 repository contains 290 canonical sitemap URLs, showing a material discovery lag even though the submitted sitemap has no warning or error.",
+    "decision": "No page is labeled Data-led because no query or page cluster has decision-grade volume. The discovery signal governs architecture instead: all three unrelated pages are exposed from the homepage, Library and three department hubs, reinforced by twelve reciprocal contextual links, and included in a regenerated 293-URL sitemap.",
+    "ignored": "Four impressions for the capsule-wardrobe page at position 9, three charity-checklist impressions at position 8.7, three combined jet-lag impressions at positions 7–8, one beard-system impression at position 4 and one public-Wi-Fi impression at position 19 were deliberately treated as too small or already served. Seven impressions for 'account recovery compliance tools' at position 41.4 were ignored because the intent is ambiguous, the position is outside the useful reinforcement range and an account-recovery guide already exists."
   },
   "monetization": {
-    "affiliateLinksAdded": 3,
-    "program": "Amazon Associates category search links",
+    "affiliateLinksAdded": 0,
+    "program": "Amazon Associates",
     "trackingId": "beautifulmensclub-20",
-    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the massage-gun guide: full-size devices, compact devices, and exact-model cases or attachments. Hair color and year-end appreciation remain commerce-free."
+    "placement": "No commercial links were added. The HVAC filter is system- and size-specific, the wardrobe audit should precede any purchase, and the skin-change record must remain noncommercial; generic shopping links would weaken the exact-match standard."
   },
   "authority": {
-    "action": "Created a citation-ready hair-color use and incident record that converts current FDA label, patch-test, scalp, timing, eye-area and adverse-event guidance into a reusable pre-use, application and clinician handoff file. The record separates appearance judgment from safety facts and never treats a negative consumer patch test as a guarantee against reaction.",
-    "cluster": "Grooming now connects the hair-color record reciprocally to comb and brush care, shampoo, hair-styling and hair-loss guides. Fitness connects massage-gun selection to foam rolling, soreness triage, warm-ups and deloads. Life connects year-end appreciation to thank-you notes, household budgeting, gift-card safety and service-provider records.",
-    "opportunity": "American Contact Dermatitis Society — https://www.contactderm.org/contact-us — Asset match: a free consumer hair-color label, exposure and incident record grounded in FDA safety instructions and designed to make a dermatology handoff more precise. Honest angle: invite factual correction of the record fields and source framing only; disclose the independent publisher and never imply society review, certification or endorsement. No outreach was sent."
+    "action": "Created two citation-worthy records: an HVAC filter identity, compatibility and change log grounded in EPA, ENERGY STAR, ASHRAE-test-method and Building America guidance; and a skin-change photo and clinician-handoff record that states the USPSTF evidence boundary and keeps photography separate from diagnosis.",
+    "cluster": "Style now connects condition auditing to garment measurement, care labels, repair tools, hangers and capsule planning. Life connects HVAC filter selection to indoor-air, humidity, energy and maintenance guides. Grooming connects skin-change documentation to sunscreen, acne, moisturizer and doctor-visit preparation with reciprocal contextual links.",
+    "opportunity": "No outreach opportunity was logged. The strongest value today is the on-site primary-source digest and reciprocal topic-cluster work; no external organization was identified that could honestly be pitched without implying clinical or government review. No outreach was sent."
   },
-  "diversity": "The batch answers three unrelated questions across Fitness, Grooming and Life: how to choose and trial a massage gun without mistaking marketing for treatment evidence; how to color or blend gray hair at home while following the exact product label and preserving a reaction record; and how to thank recurring service workers without imposing a prohibited gift, an arbitrary amount or a privacy problem. The massage-gun page serves purchase intent, the hair-color record expands grooming authority, and the year-end plan explores a timely well-run-life system. Analytics shapes crawl paths rather than topic selection because its query samples remain too weak.",
+  "diversity": "The batch answers three unrelated questions across Style, Life and Grooming: what to keep, repair, alter, replace or retire before buying clothes; how to identify and buy an HVAC filter that actually fits the system; and how to photograph and hand off a changing skin finding without self-diagnosis. The wardrobe audit expands an established authority area, while the HVAC and skin records explore distinct underserved needs. The HVAC guide serves high purchase intent, but commerce is withheld because compatibility cannot be inferred from a generic category link.",
   "surfaces": [
     "homepage",
-    "Fitness hub",
-    "Grooming hub",
+    "Style hub",
     "Life hub",
+    "Grooming hub",
     "Library search index",
     "twelve reciprocal related-guide surfaces",
-    "sitemap",
-    "publication manifest",
-    "affiliate catalog",
-    "authority-opportunity log"
+    "293-URL sitemap",
+    "publication manifest"
   ],
   "pages": [
     {
-      "slug": "massage-gun-buying-use-guide.html",
-      "title": "Massage Gun Buying and Use Guide: Fit, Claims, Battery, Trial and Stop Rules",
-      "category": "FITNESS",
-      "department": "fitness.html",
-      "portfolioLabel": "Exploration",
-      "searchIntent": "Best massage gun buying guide percussion massager amplitude stall force speed noise weight grip battery charger attachments warranty recall return trial safe use stop rules recovery evidence",
-      "affiliateLinksExpected": 3
-    },
-    {
-      "slug": "mens-home-hair-color-gray-blending-guide.html",
-      "title": "Men's At-Home Hair Color and Gray-Blending Guide: Shade, Patch Test, Application and Reaction Record",
-      "category": "GROOMING",
-      "department": "grooming.html",
+      "slug": "mens-wardrobe-condition-repair-replace-audit.html",
+      "title": "Men's Wardrobe Condition Audit: Keep, Repair, Alter, Replace or Retire",
+      "category": "STYLE",
+      "department": "style.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "Men at home hair color gray blending guide choose shade temporary semi permanent permanent hair dye patch test FDA scalp safety application timing strand test reaction record barber colorist dermatologist",
+      "searchIntent": "Men wardrobe audit checklist clothing inventory keep repair alter replace retire fit condition care label cost per wear shopping gap capsule wardrobe donation textile disposal record",
       "affiliateLinksExpected": 0
     },
     {
-      "slug": "year-end-service-thank-you-holiday-tipping-plan.html",
-      "title": "Year-End Service Thank-You and Holiday Tipping Plan: Policy, Budget, Delivery and Notes",
+      "slug": "home-hvac-filter-buying-replacement-log.html",
+      "title": "Home HVAC Filter Buying and Replacement Guide: Size, MERV, Airflow and Change Log",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "Holiday tipping guide year end service thank you plan doorman cleaner barber stylist caregiver teacher postal worker policy cash gift card note budget delivery etiquette recurring service workers",
+      "searchIntent": "Home furnace HVAC air filter buying guide exact nominal actual size MERV rating airflow resistance pressure drop filter slot direction replacement schedule change log heat pump air handler compatibility",
+      "affiliateLinksExpected": 0
+    },
+    {
+      "slug": "mens-skin-change-photo-dermatology-visit-guide.html",
+      "title": "Men's Skin-Change Photo Record: Document, Compare and Prepare for a Dermatology Visit",
+      "category": "GROOMING",
+      "department": "grooming.html",
+      "portfolioLabel": "Exploration",
+      "searchIntent": "Men skin change mole photo record dermatology appointment preparation new growth sore not healing ABCDE change timeline consistent photos body location symptoms medicines family history clinician handoff no diagnosis",
       "affiliateLinksExpected": 0
     }
   ]

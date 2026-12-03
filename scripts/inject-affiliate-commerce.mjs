@@ -527,6 +527,7 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (["mens-wardrobe-condition-repair-replace-audit.html", "home-hvac-filter-buying-replacement-log.html", "mens-skin-change-photo-dermatology-visit-guide.html"].includes(normalized)) return null;
   if (normalized === "massage-gun-buying-use-guide.html") return catalog.massageGuns;
   if (normalized === "mens-home-hair-color-gray-blending-guide.html" || normalized === "year-end-service-thank-you-holiday-tipping-plan.html") return null;
   if (normalized === "snow-shovel-buying-use-guide.html") return catalog.snowShovels;
