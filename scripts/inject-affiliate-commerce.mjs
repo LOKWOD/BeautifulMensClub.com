@@ -8,6 +8,11 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  homeGymFlooring: [
+    ["rolled rubber home gym flooring", "Rolled rubber gym flooring", "Compare exact material, thickness, roll dimensions, weight, intended subfloors, installation method, edge treatment, cleaning, sample policy, freight, seller and written return terms before ordering a room-sized quantity."],
+    ["interlocking rubber home gym floor tiles", "Interlocking rubber gym tiles", "Match exact tile dimensions and construction to the room layout, equipment feet and transitions; verify seam behavior, edge pieces, subfloor compatibility, cleaning, lot consistency, seller and return conditions."],
+    ["exercise equipment floor mat treadmill bike", "Equipment-specific protective mats", "Measure the exact machine footprint and movement envelope, then verify mat dimensions, material, thickness, equipment and subfloor permissions, edge stability, cleaning, seller and return-window sample test."],
+  ],
   massageGuns: [
     ["massage gun percussion massager rechargeable", "Percussion massage guns", "Compare the exact device weight, grip, speed and amplitude disclosures, controls, noise information when supplied, battery and charger identity, attachment instructions, warranty, recall status, seller and written return terms; skip unsupported treatment or recovery promises."],
     ["massage gun compact percussion massager", "Compact percussion massage guns", "Check whether the smaller housing still fits the intended hand, reach and session, then verify charge system, heat and stop instructions, supplied attachments, service route, recall status and return-window control test."],
@@ -527,6 +532,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "home-gym-flooring-buying-installation-guide.html") return catalog.homeGymFlooring;
+  if (normalized === "homeowners-insurance-renewal-comparison-file.html" || normalized === "mens-shaving-cream-soap-buying-guide.html") return null;
   if (["mens-wardrobe-condition-repair-replace-audit.html", "home-hvac-filter-buying-replacement-log.html", "mens-skin-change-photo-dermatology-visit-guide.html"].includes(normalized)) return null;
   if (normalized === "massage-gun-buying-use-guide.html") return catalog.massageGuns;
   if (normalized === "mens-home-hair-color-gray-blending-guide.html" || normalized === "year-end-service-thank-you-holiday-tipping-plan.html") return null;

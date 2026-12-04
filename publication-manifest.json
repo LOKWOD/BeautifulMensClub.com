@@ -1,66 +1,67 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Intentional image-free editorial layouts. No editorial, affiliate or product image is added or changed; all three pages use text, tables and record prompts instead of unverifiable or unnecessary imagery."
+    "note": "Intentional image-free editorial layouts. The home-gym flooring guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-12-03",
     "window": "2026-11-03 through 2026-11-30",
-    "signal": "BeautifulMensClub.com recorded 414 impressions, zero clicks, 0% CTR and average position 28.11. Search Console still reports 212 submitted sitemap URLs while the December 2 repository contains 290 canonical sitemap URLs, showing a material discovery lag even though the submitted sitemap has no warning or error.",
-    "decision": "No page is labeled Data-led because no query or page cluster has decision-grade volume. The discovery signal governs architecture instead: all three unrelated pages are exposed from the homepage, Library and three department hubs, reinforced by twelve reciprocal contextual links, and included in a regenerated 293-URL sitemap.",
-    "ignored": "Four impressions for the capsule-wardrobe page at position 9, three charity-checklist impressions at position 8.7, three combined jet-lag impressions at positions 7–8, one beard-system impression at position 4 and one public-Wi-Fi impression at position 19 were deliberately treated as too small or already served. Seven impressions for 'account recovery compliance tools' at position 41.4 were ignored because the intent is ambiguous, the position is outside the useful reinforcement range and an account-recovery guide already exists."
+    "signal": "BeautifulMensClub.com recorded 414 impressions, zero clicks, 0% CTR and average position 28.11. Search Console reports 212 submitted sitemap URLs while the December 3 repository contains 293 canonical sitemap URLs, a material discovery lag even though the submitted sitemap has no warning or error.",
+    "decision": "No page is labeled Data-led because no query or page cluster has decision-grade volume. The discovery signal instead governs architecture: three unrelated pages are exposed from the homepage, Library and three department hubs, reinforced by twelve reciprocal contextual links, and included in a regenerated 296-URL sitemap.",
+    "ignored": "Four impressions for capsule wardrobe at position 9, three charity-checklist impressions at position 8.7, three combined jet-lag impressions at positions 7–8, one beard-system impression at position 4 and one public-Wi-Fi impression at position 19 were deliberately treated as too small or already served. Seven impressions for 'account recovery compliance tools' at position 41.4 were ignored because the intent is ambiguous, the position is outside the useful reinforcement range and an account-recovery guide already exists."
   },
   "monetization": {
-    "affiliateLinksAdded": 0,
-    "program": "Amazon Associates",
+    "affiliateLinksAdded": 3,
+    "program": "Amazon Associates category search links",
     "trackingId": "beautifulmensclub-20",
-    "placement": "No commercial links were added. The HVAC filter is system- and size-specific, the wardrobe audit should precede any purchase, and the skin-change record must remain noncommercial; generic shopping links would weaken the exact-match standard."
+    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the home-gym flooring guide: rolled rubber flooring, interlocking rubber tiles and equipment-specific protective mats. Insurance and shaving guidance remain commerce-free."
   },
   "authority": {
-    "action": "Created two citation-worthy records: an HVAC filter identity, compatibility and change log grounded in EPA, ENERGY STAR, ASHRAE-test-method and Building America guidance; and a skin-change photo and clinician-handoff record that states the USPSTF evidence boundary and keeps photography separate from diagnosis.",
-    "cluster": "Style now connects condition auditing to garment measurement, care labels, repair tools, hangers and capsule planning. Life connects HVAC filter selection to indoor-air, humidity, energy and maintenance guides. Grooming connects skin-change documentation to sunscreen, acne, moisturizer and doctor-visit preparation with reciprocal contextual links.",
-    "opportunity": "No outreach opportunity was logged. The strongest value today is the on-site primary-source digest and reciprocal topic-cluster work; no external organization was identified that could honestly be pitched without implying clinical or government review. No outreach was sent."
+    "action": "Created a citation-ready homeowners-insurance renewal comparison file that turns declarations, forms, endorsements, exclusions, deductibles, limits and change notices into a same-basis renewal-versus-quote record, with explicit flood and valuation boundaries grounded in NAIC, CFPB and NFIP sources.",
+    "cluster": "Life now connects renewal comparison reciprocally to home inventory, emergency funds, mortgage-document review and major-home-change records. Fitness connects flooring specification to squat racks, treadmills, home-gym inspections and exercise mats. Grooming connects shaving media to razors, brushes, irritation control and facial cleansing.",
+    "opportunity": "No outreach opportunity was logged. The strongest authority action is the on-site comparison record and primary-source digest; no external target was identified that could honestly be pitched without implying insurer, regulator or medical review. No outreach was sent."
   },
-  "diversity": "The batch answers three unrelated questions across Style, Life and Grooming: what to keep, repair, alter, replace or retire before buying clothes; how to identify and buy an HVAC filter that actually fits the system; and how to photograph and hand off a changing skin finding without self-diagnosis. The wardrobe audit expands an established authority area, while the HVAC and skin records explore distinct underserved needs. The HVAC guide serves high purchase intent, but commerce is withheld because compatibility cannot be inferred from a generic category link.",
+  "diversity": "The batch answers three unrelated questions across Fitness, Life and Grooming: what floor system fits a specific home gym and subfloor; how to compare a homeowners-insurance renewal with alternatives on identical assumptions; and how to choose shaving cream, gel or soap without mistaking category names for guaranteed skin performance. The insurance file expands a well-run-life authority area, while flooring and shaving explore distinct purchase and routine needs. Analytics shapes crawl paths rather than topic selection because its query samples remain too weak.",
   "surfaces": [
     "homepage",
-    "Style hub",
+    "Fitness hub",
     "Life hub",
     "Grooming hub",
     "Library search index",
     "twelve reciprocal related-guide surfaces",
-    "293-URL sitemap",
-    "publication manifest"
+    "296-URL sitemap",
+    "publication manifest",
+    "affiliate catalog"
   ],
   "pages": [
     {
-      "slug": "mens-wardrobe-condition-repair-replace-audit.html",
-      "title": "Men's Wardrobe Condition Audit: Keep, Repair, Alter, Replace or Retire",
-      "category": "STYLE",
-      "department": "style.html",
-      "portfolioLabel": "Authority-expansion",
-      "searchIntent": "Men wardrobe audit checklist clothing inventory keep repair alter replace retire fit condition care label cost per wear shopping gap capsule wardrobe donation textile disposal record",
-      "affiliateLinksExpected": 0
+      "slug": "home-gym-flooring-buying-installation-guide.html",
+      "title": "Home-Gym Flooring Buying and Installation Guide: Subfloor, Load, Grip and Edges",
+      "category": "FITNESS",
+      "department": "fitness.html",
+      "portfolioLabel": "Exploration",
+      "searchIntent": "Best home gym flooring buying guide rubber roll tiles equipment mats thickness subfloor concrete wood load rack treadmill seams edges odor VOC slip cleaning installation compatibility return",
+      "affiliateLinksExpected": 3
     },
     {
-      "slug": "home-hvac-filter-buying-replacement-log.html",
-      "title": "Home HVAC Filter Buying and Replacement Guide: Size, MERV, Airflow and Change Log",
+      "slug": "homeowners-insurance-renewal-comparison-file.html",
+      "title": "Homeowners Insurance Renewal Comparison File: Coverage, Deductibles, Exclusions and Proof",
       "category": "LIFE",
       "department": "life.html",
-      "portfolioLabel": "Exploration",
-      "searchIntent": "Home furnace HVAC air filter buying guide exact nominal actual size MERV rating airflow resistance pressure drop filter slot direction replacement schedule change log heat pump air handler compatibility",
+      "portfolioLabel": "Authority-expansion",
+      "searchIntent": "Homeowners insurance renewal review comparison checklist declarations coverage limits replacement cost actual cash value deductible exclusions endorsements flood quote compare proof cancellation nonrenewal home changes",
       "affiliateLinksExpected": 0
     },
     {
-      "slug": "mens-skin-change-photo-dermatology-visit-guide.html",
-      "title": "Men's Skin-Change Photo Record: Document, Compare and Prepare for a Dermatology Visit",
+      "slug": "mens-shaving-cream-soap-buying-guide.html",
+      "title": "Men's Shaving Cream and Soap Buying Guide: Skin, Lather, Razor and Routine",
       "category": "GROOMING",
       "department": "grooming.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "Men skin change mole photo record dermatology appointment preparation new growth sore not healing ABCDE change timeline consistent photos body location symptoms medicines family history clinician handoff no diagnosis",
+      "searchIntent": "Best shaving cream gel soap for men buying guide sensitive skin dry skin razor bumps brushless brush lather ingredients fragrance aerosol label glide cushion rinse travel routine",
       "affiliateLinksExpected": 0
     }
   ]
