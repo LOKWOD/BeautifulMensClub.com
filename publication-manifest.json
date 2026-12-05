@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-05",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Intentional image-free editorial layouts. The home-gym flooring guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
+    "note": "Intentional image-free editorial layouts. The toiletry-kit and kitchen-scale guides use exact-category Amazon text links only; the guest-bathroom checklist is commerce-free. No editorial, affiliate or product image is added or changed."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-12-03",
     "window": "2026-11-03 through 2026-11-30",
-    "signal": "BeautifulMensClub.com recorded 414 impressions, zero clicks, 0% CTR and average position 28.11. Search Console reports 212 submitted sitemap URLs while the December 3 repository contains 293 canonical sitemap URLs, a material discovery lag even though the submitted sitemap has no warning or error.",
-    "decision": "No page is labeled Data-led because no query or page cluster has decision-grade volume. The discovery signal instead governs architecture: three unrelated pages are exposed from the homepage, Library and three department hubs, reinforced by twelve reciprocal contextual links, and included in a regenerated 296-URL sitemap.",
+    "signal": "BeautifulMensClub.com recorded 414 impressions, zero clicks, 0% CTR and average position 28.11. Search Console still reports 212 submitted sitemap URLs while the December 4 repository contains 296 canonical sitemap URLs, a material discovery lag even though the submitted sitemap has no warning or error.",
+    "decision": "No page is labeled Data-led because no query or page cluster has decision-grade volume. The discovery signal governs architecture instead: three unrelated pages are exposed from the homepage, Library and two department hubs, reinforced by twelve reciprocal contextual links, and included in a regenerated 299-URL sitemap.",
     "ignored": "Four impressions for capsule wardrobe at position 9, three charity-checklist impressions at position 8.7, three combined jet-lag impressions at positions 7–8, one beard-system impression at position 4 and one public-Wi-Fi impression at position 19 were deliberately treated as too small or already served. Seven impressions for 'account recovery compliance tools' at position 41.4 were ignored because the intent is ambiguous, the position is outside the useful reinforcement range and an account-recovery guide already exists."
   },
   "monetization": {
-    "affiliateLinksAdded": 3,
+    "affiliateLinksAdded": 6,
     "program": "Amazon Associates category search links",
     "trackingId": "beautifulmensclub-20",
-    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the home-gym flooring guide: rolled rubber flooring, interlocking rubber tiles and equipment-specific protective mats. Insurance and shaving guidance remain commerce-free."
+    "placement": "Three disclosed sponsored/nofollow exact-category text links appear on the toiletry-kit guide and three on the kitchen-scale guide. The guest-bathroom checklist remains commerce-free. No product performance, price, stock or ownership claim is made."
   },
   "authority": {
-    "action": "Created a citation-ready homeowners-insurance renewal comparison file that turns declarations, forms, endorsements, exclusions, deductibles, limits and change notices into a same-basis renewal-versus-quote record, with explicit flood and valuation boundaries grounded in NAIC, CFPB and NFIP sources.",
-    "cluster": "Life now connects renewal comparison reciprocally to home inventory, emergency funds, mortgage-document review and major-home-change records. Fitness connects flooring specification to squat racks, treadmills, home-gym inspections and exercise mats. Grooming connects shaving media to razors, brushes, irritation control and facial cleansing.",
-    "opportunity": "No outreach opportunity was logged. The strongest authority action is the on-site comparison record and primary-source digest; no external target was identified that could honestly be pitched without implying insurer, regulator or medical review. No outreach was sent."
+    "action": "Created a citation-ready kitchen-scale acceptance and confidence log that separates capacity, display resolution, repeatability, off-center behavior, tare and known-mass checks from true calibration, with a clear home-versus-commercial boundary grounded in NIST measurement guidance.",
+    "cluster": "Style now connects toiletry-kit selection reciprocally to carry-on packing, luggage, weekender bags and garment bags. Life connects kitchen measurement to cooking ratios, thermometers, knives and cutting boards, and connects guest-bathroom readiness to the overnight guest, water-shutoff, housekeeping and emergency-document systems.",
+    "opportunity": "No outreach opportunity was logged or contacted. The strongest authority action is the on-site NIST-grounded scale verification record and reciprocal measurement cluster; no external target was identified that could honestly be pitched without implying laboratory calibration or regulator review."
   },
-  "diversity": "The batch answers three unrelated questions across Fitness, Life and Grooming: what floor system fits a specific home gym and subfloor; how to compare a homeowners-insurance renewal with alternatives on identical assumptions; and how to choose shaving cream, gel or soap without mistaking category names for guaranteed skin performance. The insurance file expands a well-run-life authority area, while flooring and shaving explore distinct purchase and routine needs. Analytics shapes crawl paths rather than topic selection because its query samples remain too weak.",
+  "diversity": "The batch answers three unrelated questions across Style and Life: how to choose and pack a leak-controlled travel toiletry kit; how to select and confidence-check a kitchen scale without confusing resolution with accuracy; and how to prepare and reset a guest bathroom for ordinary hospitality. The scale log expands a measurement authority area, while toiletry-kit selection and guest-bathroom readiness explore distinct purchase and hosting needs. Analytics shapes crawl paths rather than topics because its samples remain too weak.",
   "surfaces": [
     "homepage",
-    "Fitness hub",
+    "Style hub",
     "Life hub",
-    "Grooming hub",
     "Library search index",
     "twelve reciprocal related-guide surfaces",
-    "296-URL sitemap",
+    "299-URL sitemap",
     "publication manifest",
-    "affiliate catalog"
+    "affiliate catalog",
+    "complete content inventory"
   ],
   "pages": [
     {
-      "slug": "home-gym-flooring-buying-installation-guide.html",
-      "title": "Home-Gym Flooring Buying and Installation Guide: Subfloor, Load, Grip and Edges",
-      "category": "FITNESS",
-      "department": "fitness.html",
+      "slug": "mens-travel-toiletry-bag-packing-guide.html",
+      "title": "Men's Travel Toiletry Bag Buying and Packing Guide: Size, Leaks, Air Rules and Reset",
+      "category": "STYLE",
+      "department": "style.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "Best home gym flooring buying guide rubber roll tiles equipment mats thickness subfloor concrete wood load rack treadmill seams edges odor VOC slip cleaning installation compatibility return",
+      "searchIntent": "Best men's toiletry bag dopp kit buying packing guide hanging compact size carry on TSA liquids shaving grooming leakproof bottles aerosols wet dry compartments cleaning travel reset",
       "affiliateLinksExpected": 3
     },
     {
-      "slug": "homeowners-insurance-renewal-comparison-file.html",
-      "title": "Homeowners Insurance Renewal Comparison File: Coverage, Deductibles, Exclusions and Proof",
+      "slug": "kitchen-scale-buying-verification-guide.html",
+      "title": "Kitchen Scale Buying and Verification Guide: Capacity, Resolution, Tare and Confidence Checks",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "Homeowners insurance renewal review comparison checklist declarations coverage limits replacement cost actual cash value deductible exclusions endorsements flood quote compare proof cancellation nonrenewal home changes",
-      "affiliateLinksExpected": 0
+      "searchIntent": "Best digital kitchen scale buying guide capacity resolution accuracy tare grams baking coffee meal prep verification repeatability known weight off center battery cleaning calibration check",
+      "affiliateLinksExpected": 3
     },
     {
-      "slug": "mens-shaving-cream-soap-buying-guide.html",
-      "title": "Men's Shaving Cream and Soap Buying Guide: Skin, Lather, Razor and Routine",
-      "category": "GROOMING",
-      "department": "grooming.html",
+      "slug": "guest-bathroom-readiness-reset-checklist.html",
+      "title": "Guest Bathroom Readiness and Reset Checklist: Privacy, Supplies, Safety and Turnover",
+      "category": "LIFE",
+      "department": "life.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "Best shaving cream gel soap for men buying guide sensitive skin dry skin razor bumps brushless brush lather ingredients fragrance aerosol label glide cushion rinse travel routine",
+      "searchIntent": "Guest bathroom checklist overnight guests hosting supplies towels toilet paper soap privacy lighting ventilation cleaning reset accessibility leak shutoff emergency ready",
       "affiliateLinksExpected": 0
     }
   ]

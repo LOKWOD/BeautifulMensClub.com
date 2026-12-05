@@ -8,6 +8,16 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  travelToiletryKits: [
+    ["mens toiletry bag dopp kit compact travel", "Compact men's toiletry bags", "Compare the exact packed exterior, opening, lining, seam and zipper construction, wet-item separation, cleaning, seller and written return terms with the real travel routine before ordering."],
+    ["mens hanging toiletry bag travel", "Hanging toiletry organizers", "Verify the loaded hook and attachment, closed dimensions, pocket depth, counter and door clearance, removable clear-liquids pouch, cleaning access, seller and return-window rehearsal."],
+    ["travel bottles leakproof toiletry set labeled", "Refillable travel-container sets", "Match each container material and closure to the exact product, preserve identity and warnings, check capacity against current route rules, and run an upright and sideways leak test before travel."],
+  ],
+  kitchenScales: [
+    ["digital kitchen scale 1 gram 5 kg tare", "General-purpose digital kitchen scales", "Compare stated capacity, displayed increment, platform and bowl clearance, maker accuracy conditions, tare behavior, power, cleaning, seller and a documented return-window confidence check."],
+    ["compact kitchen scale 0.1 gram food coffee", "Lower-capacity fine-resolution kitchen scales", "Use only for loads inside the exact documented range; verify that the smaller displayed increment is supported by a stated accuracy specification, stable platform, repeatability, tare, seller and return terms."],
+    ["kitchen scale calibration weight test weight grams", "Identified scale-check weights", "Choose an identified documented mass appropriate to the scale and handle and store it as directed; a home comparison can reveal problems but is not accredited calibration or legal-for-trade certification."],
+  ],
   homeGymFlooring: [
     ["rolled rubber home gym flooring", "Rolled rubber gym flooring", "Compare exact material, thickness, roll dimensions, weight, intended subfloors, installation method, edge treatment, cleaning, sample policy, freight, seller and written return terms before ordering a room-sized quantity."],
     ["interlocking rubber home gym floor tiles", "Interlocking rubber gym tiles", "Match exact tile dimensions and construction to the room layout, equipment feet and transitions; verify seam behavior, edge pieces, subfloor compatibility, cleaning, lot consistency, seller and return conditions."],
@@ -532,6 +542,9 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "mens-travel-toiletry-bag-packing-guide.html") return catalog.travelToiletryKits;
+  if (normalized === "kitchen-scale-buying-verification-guide.html") return catalog.kitchenScales;
+  if (normalized === "guest-bathroom-readiness-reset-checklist.html") return null;
   if (normalized === "home-gym-flooring-buying-installation-guide.html") return catalog.homeGymFlooring;
   if (normalized === "homeowners-insurance-renewal-comparison-file.html" || normalized === "mens-shaving-cream-soap-buying-guide.html") return null;
   if (["mens-wardrobe-condition-repair-replace-audit.html", "home-hvac-filter-buying-replacement-log.html", "mens-skin-change-photo-dermatology-visit-guide.html"].includes(normalized)) return null;
@@ -719,7 +732,7 @@ function productsFor(path, text) {
   if (normalized === "life.html") return catalog.life;
   if (normalized === "index.html") return [catalog.style[1], catalog.grooming[0], catalog.fitness[0], catalog.life[1]];
   if (normalized.startsWith("guides/")) return chooseCatalog(normalized, text);
-  const nonRevenue = new Set(["404.html", "about.html", "join.html", "library.html", "privacy.html", "standards.html"]);
+  const nonRevenue = new Set(["404.html", "about.html", "authority-opportunities.html", "join.html", "library.html", "privacy.html", "standards.html"]);
   if (normalized.endsWith(".html") && !nonRevenue.has(normalized)) return chooseCatalog(normalized, text);
   return null;
 }
