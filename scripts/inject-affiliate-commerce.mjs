@@ -788,3 +788,6 @@ for (const file of htmlFiles(root)) {
 }
 
 console.log(`Beautiful Men's Club affiliate commerce: ${pages} revenue page(s), ${links} tagged link(s), tag=${tag}`);
+
+// Capture the final rendered commerce state, not the pre-injection source state.
+await import("./generate-content-inventory.mjs");
