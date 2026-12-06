@@ -8,6 +8,16 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  barbells: [
+    ["olympic barbell 20kg 7 foot center knurl", "Full-size Olympic-format barbells", "Compare the exact shaft diameter, grip marks, center-knurl choice, sleeve diameter and usable length, stated bar mass and tolerance, tested load method, finish, bearing or bushing construction, warranty, recall status, seller and written return terms against the rack, plates and training plan."],
+    ["olympic barbell 15kg weightlifting bar", "Shorter and lighter Olympic-format barbells", "Verify the complete outside length, shaft and sleeve geometry, stated mass, grip marks, tensile or load claim and test method, rack and plate compatibility, warranty, recall status and seller; do not infer competition approval from color or a category name."],
+    ["olympic barbell collars pair", "Barbell collars for compatible sleeves", "Match the collar to the exact sleeve diameter and surface, planned lifts and maker instructions; inspect locking action, contact surfaces and wear before every session, and never treat a collar as a substitute for controlled loading and safeties."],
+  ],
+  razorReplacement: [
+    ["double edge safety razor blade sampler", "Double-edge razor blade samplers", "Buy only blades the razor maker identifies as compatible, keep every blade wrapped until use, load by the dull short edges as directed, record comfort without forcing extra shaves, and plan a rigid local-rule disposal container before opening the pack."],
+    ["mens razor cartridge refills exact handle", "Exact-system cartridge refills", "Match the complete handle family and current maker compatibility chart, then verify sealed packaging, seller, count and return restrictions; a similar connector or shared brand name is not proof that a cartridge fits."],
+    ["electric shaver replacement head foil cutter exact model", "Exact-model electric-shaver heads", "Match the complete shaver model and replacement-head identifier in the maker documentation, then verify whether the foil, cutter or rotary heads are a matched set, replacement procedure, cleaning limits, seller and support route."],
+  ],
   travelToiletryKits: [
     ["mens toiletry bag dopp kit compact travel", "Compact men's toiletry bags", "Compare the exact packed exterior, opening, lining, seam and zipper construction, wet-item separation, cleaning, seller and written return terms with the real travel routine before ordering."],
     ["mens hanging toiletry bag travel", "Hanging toiletry organizers", "Verify the loaded hook and attachment, closed dimensions, pocket depth, counter and door clearance, removable clear-liquids pouch, cleaning access, seller and return-window rehearsal."],
@@ -542,6 +552,9 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "olympic-barbell-buying-rack-fit-guide.html") return catalog.barbells;
+  if (normalized === "razor-blade-shaver-head-replacement-disposal-guide.html") return catalog.razorReplacement;
+  if (normalized === "sidewalk-ice-control-deicer-plan.html") return null;
   if (normalized === "mens-travel-toiletry-bag-packing-guide.html") return catalog.travelToiletryKits;
   if (normalized === "kitchen-scale-buying-verification-guide.html") return catalog.kitchenScales;
   if (normalized === "guest-bathroom-readiness-reset-checklist.html") return null;

@@ -1,68 +1,69 @@
 {
-  "generatedAt": "2026-12-05",
+  "generatedAt": "2026-12-06",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Intentional image-free editorial layouts. The toiletry-kit and kitchen-scale guides use exact-category Amazon text links only; the guest-bathroom checklist is commerce-free. No editorial, affiliate or product image is added or changed."
+    "note": "Intentional image-free editorial layouts. The barbell and razor-replacement guides use exact-category Amazon text links only; the sidewalk-ice plan is commerce-free. No editorial, affiliate or product image is added or changed."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-12-03",
     "window": "2026-11-03 through 2026-11-30",
-    "signal": "BeautifulMensClub.com recorded 414 impressions, zero clicks, 0% CTR and average position 28.11. Search Console still reports 212 submitted sitemap URLs while the December 4 repository contains 296 canonical sitemap URLs, a material discovery lag even though the submitted sitemap has no warning or error.",
-    "decision": "No page is labeled Data-led because no query or page cluster has decision-grade volume. The discovery signal governs architecture instead: three unrelated pages are exposed from the homepage, Library and two department hubs, reinforced by twelve reciprocal contextual links, and included in a regenerated 299-URL sitemap.",
-    "ignored": "Four impressions for capsule wardrobe at position 9, three charity-checklist impressions at position 8.7, three combined jet-lag impressions at positions 7–8, one beard-system impression at position 4 and one public-Wi-Fi impression at position 19 were deliberately treated as too small or already served. Seven impressions for 'account recovery compliance tools' at position 41.4 were ignored because the intent is ambiguous, the position is outside the useful reinforcement range and an account-recovery guide already exists."
+    "signal": "BeautifulMensClub.com recorded 414 impressions, zero clicks, 0% CTR and average position 28.11. The report returned 212 submitted sitemap URLs and zero indexed URLs, while the December 5 publication contains 299 canonical sitemap URLs; the sitemap row had no warning or error but was last downloaded November 6.",
+    "decision": "No page is labeled Data-led because no query or page cluster has decision-grade volume. The serious discovery lag governs architecture instead: all three distinct pages are exposed from the homepage, Library and three department hubs, reinforced by twelve reciprocal contextual links, and included in a regenerated 302-URL sitemap.",
+    "ignored": "Four capsule-wardrobe impressions at position 9, three charity-checklist impressions at position 8.7, three combined jet-lag impressions around positions 7–8, one beard-system impression at position 4 and one public-Wi-Fi impression at position 19 were deliberately treated as too weak or already served. Seven impressions for 'account recovery compliance tools' at position 41.4 were ignored because intent was ambiguous, rank was outside the useful reinforcement band and an account-recovery guide already exists."
   },
   "monetization": {
     "affiliateLinksAdded": 6,
     "program": "Amazon Associates category search links",
     "trackingId": "beautifulmensclub-20",
-    "placement": "Three disclosed sponsored/nofollow exact-category text links appear on the toiletry-kit guide and three on the kitchen-scale guide. The guest-bathroom checklist remains commerce-free. No product performance, price, stock or ownership claim is made."
+    "placement": "Three disclosed sponsored/nofollow exact-category text links appear on the barbell guide and three on the razor-replacement guide. The sidewalk-ice plan remains commerce-free. No product performance, price, stock, rating, testing or ownership claim is made."
   },
   "authority": {
-    "action": "Created a citation-ready kitchen-scale acceptance and confidence log that separates capacity, display resolution, repeatability, off-center behavior, tare and known-mass checks from true calibration, with a clear home-versus-commercial boundary grounded in NIST measurement guidance.",
-    "cluster": "Style now connects toiletry-kit selection reciprocally to carry-on packing, luggage, weekender bags and garment bags. Life connects kitchen measurement to cooking ratios, thermometers, knives and cutting boards, and connects guest-bathroom readiness to the overnight guest, water-shutoff, housekeeping and emergency-document systems.",
-    "opportunity": "No outreach opportunity was logged or contacted. The strongest authority action is the on-site NIST-grounded scale verification record and reciprocal measurement cluster; no external target was identified that could honestly be pitched without implying laboratory calibration or regulator review."
+    "action": "Created a citation-ready barbell compatibility and acceptance matrix that separates training job, rack geometry, plate and collar fit, shaft and sleeve dimensions, grip marks, stated capacity, warranty, recall check and return-window inspection; it explicitly distinguishes IWF competition specifications from ordinary home-gym compatibility.",
+    "cluster": "Fitness now connects barbell selection reciprocally to the squat-rack, bench, gym-flooring and equipment-inspection manuals. Life connects winter ice control to snow clearing, cold-weather walking, entryway and frozen-pipe systems. Grooming connects replaceable cutting parts to the safety-razor, electric-shaver, shaving-irritation and shaving-cream guides.",
+    "opportunity": "No outreach was sent or logged. The strongest authority action is the on-site primary-source compatibility matrix and the reciprocal topic clusters; no external target was identified that could be pitched honestly without implying equipment certification, municipal winter-maintenance approval or clinical shaving expertise."
   },
-  "diversity": "The batch answers three unrelated questions across Style and Life: how to choose and pack a leak-controlled travel toiletry kit; how to select and confidence-check a kitchen scale without confusing resolution with accuracy; and how to prepare and reset a guest bathroom for ordinary hospitality. The scale log expands a measurement authority area, while toiletry-kit selection and guest-bathroom readiness explore distinct purchase and hosting needs. Analytics shapes crawl paths rather than topics because its samples remain too weak.",
+  "diversity": "The batch answers three unrelated questions across Fitness, Life and Grooming: how to buy a barbell that physically fits an existing training system; how to keep a winter walking route usable while minimizing unnecessary deicer; and how to identify, replace and dispose of shaving cutting parts safely. One authority-expansion item deepens the home-gym equipment cluster, while two exploration items cover seasonal household operations and grooming maintenance. Analytics shapes crawl paths rather than topics because its samples remain too weak.",
   "surfaces": [
     "homepage",
-    "Style hub",
+    "Fitness hub",
     "Life hub",
+    "Grooming hub",
     "Library search index",
     "twelve reciprocal related-guide surfaces",
-    "299-URL sitemap",
+    "302-URL sitemap",
     "publication manifest",
     "affiliate catalog",
     "complete content inventory"
   ],
   "pages": [
     {
-      "slug": "mens-travel-toiletry-bag-packing-guide.html",
-      "title": "Men's Travel Toiletry Bag Buying and Packing Guide: Size, Leaks, Air Rules and Reset",
-      "category": "STYLE",
-      "department": "style.html",
-      "portfolioLabel": "Exploration",
-      "searchIntent": "Best men's toiletry bag dopp kit buying packing guide hanging compact size carry on TSA liquids shaving grooming leakproof bottles aerosols wet dry compartments cleaning travel reset",
-      "affiliateLinksExpected": 3
-    },
-    {
-      "slug": "kitchen-scale-buying-verification-guide.html",
-      "title": "Kitchen Scale Buying and Verification Guide: Capacity, Resolution, Tare and Confidence Checks",
-      "category": "LIFE",
-      "department": "life.html",
+      "slug": "olympic-barbell-buying-rack-fit-guide.html",
+      "title": "Olympic Barbell Buying and Rack-Fit Guide: Shaft, Sleeves, Knurl and Compatibility",
+      "category": "FITNESS",
+      "department": "fitness.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "Best digital kitchen scale buying guide capacity resolution accuracy tare grams baking coffee meal prep verification repeatability known weight off center battery cleaning calibration check",
+      "searchIntent": "Olympic barbell buying guide home gym rack fit shaft diameter knurl marks center knurl sleeve diameter loadable length plates collars bearings bushings finish capacity warranty recall inspection",
       "affiliateLinksExpected": 3
     },
     {
-      "slug": "guest-bathroom-readiness-reset-checklist.html",
-      "title": "Guest Bathroom Readiness and Reset Checklist: Privacy, Supplies, Safety and Turnover",
+      "slug": "sidewalk-ice-control-deicer-plan.html",
+      "title": "Sidewalk Ice Control and Deicer Plan: Surface, Traction, Application and Cleanup",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "Guest bathroom checklist overnight guests hosting supplies towels toilet paper soap privacy lighting ventilation cleaning reset accessibility leak shutoff emergency ready",
+      "searchIntent": "Sidewalk ice removal plan deicer rock salt calcium chloride traction sand concrete pavers steps pets plants application storage runoff cleanup winter walkway safety",
       "affiliateLinksExpected": 0
+    },
+    {
+      "slug": "razor-blade-shaver-head-replacement-disposal-guide.html",
+      "title": "Razor Blade and Shaver-Head Replacement Guide: Match, Change, Store and Dispose",
+      "category": "GROOMING",
+      "department": "grooming.html",
+      "portfolioLabel": "Exploration",
+      "searchIntent": "Razor blade replacement guide cartridge double edge safety razor electric shaver foil cutter rotary head compatibility when to replace safe change storage disposal local recycling",
+      "affiliateLinksExpected": 3
     }
   ]
 }
