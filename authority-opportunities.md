@@ -1,5 +1,10 @@
 # Authority opportunities
 
+## 2026-12-07 — Winter-tire changeover and four-corner fitment record
+
+- **NHTSA TireWise consumer-information team** — https://www.nhtsa.gov/about-nhtsa/contact-us — Asset match: the source-linked changeover record converts the vehicle placard, cold-pressure, tread, DOT Tire Identification Number, aging, damage, recall and post-installation checks into one neutral four-position handoff. Honest angle: invite a factual review and ask whether the free record could complement TireWise consumer education; disclose the independent publisher and never imply NHTSA approval or certification. No outreach sent.
+- **U.S. Tire Manufacturers Association consumer and service education** — https://www.ustires.org/contact-us — Asset match: the record translates USTMA's four-position winter-tire application and seasonal-care guidance into a model-neutral purchase, installation and storage worksheet while sending fitment decisions back to the vehicle and tire manufacturers. Honest angle: invite technical corrections and ask whether the independent worksheet is useful enough to cite as an implementation aid; do not request endorsement or a traded link. No outreach sent.
+
 ## 2026-12-01 — Household AED readiness register
 
 Published a commerce-free, citation-ready household AED readiness register that separates the exact FDA-approved device and compatible accessories from placement, access, training, inspection, expiration, recall, post-use and EMS handoff records. The asset converts current FDA approval and UDI checks plus American Heart Association placement, maintenance and training logic into a reusable operational file while explicitly refusing to treat ownership, a self-check light or this guide as a substitute for 911, CPR/AED training, emergency dispatch or the manufacturer's instructions. Reciprocal contextual links connect it to the home first-aid inventory, emergency-document file, smoke-alarm plan and exercise heart-rate guide.

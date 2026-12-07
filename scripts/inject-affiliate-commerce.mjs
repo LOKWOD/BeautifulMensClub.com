@@ -8,6 +8,11 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  aftershave: [
+    ["mens fragrance free aftershave balm", "Fragrance-free aftershave balms", "Compare the exact ingredient list, directions, warnings, package size and dispenser, responsible company, seller and hygiene-related return terms; fragrance-free is a label claim to verify, not a guarantee against irritation."],
+    ["mens alcohol free aftershave balm", "Alcohol-free aftershave balms and lotions", "Verify the exact formula rather than assuming alcohol-free means fragrance-free, non-irritating or medically suitable; compare texture, directions, warnings, seller and return restrictions and stop if the product worsens the skin."],
+    ["mens aftershave lotion unscented", "Unscented post-shave lotions", "Read the complete ingredient declaration because unscented may still include masking fragrance; compare the named routine job, directions, package identity, seller and permitted trial without treating sting or cooling as performance."],
+  ],
   barbells: [
     ["olympic barbell 20kg 7 foot center knurl", "Full-size Olympic-format barbells", "Compare the exact shaft diameter, grip marks, center-knurl choice, sleeve diameter and usable length, stated bar mass and tolerance, tested load method, finish, bearing or bushing construction, warranty, recall status, seller and written return terms against the rack, plates and training plan."],
     ["olympic barbell 15kg weightlifting bar", "Shorter and lighter Olympic-format barbells", "Verify the complete outside length, shaft and sleeve geometry, stated mass, grip marks, tensile or load claim and test method, rack and plate compatibility, warranty, recall status and seller; do not infer competition approval from color or a category name."],
@@ -552,6 +557,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "mens-aftershave-buying-guide.html") return catalog.aftershave;
+  if (normalized === "winter-tire-buying-changeover-record.html" || normalized === "mens-dress-shoe-repair-resole-guide.html") return null;
   if (normalized === "olympic-barbell-buying-rack-fit-guide.html") return catalog.barbells;
   if (normalized === "razor-blade-shaver-head-replacement-disposal-guide.html") return catalog.razorReplacement;
   if (normalized === "sidewalk-ice-control-deicer-plan.html") return null;
