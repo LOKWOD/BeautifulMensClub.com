@@ -8,6 +8,21 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  fabricShavers: [
+    ["fabric shaver adjustable guard sweater", "Fabric shavers with adjustable guards", "Compare guard height, protective mesh, head diameter, exact material permissions, lint-chamber access, replacement parts, power, recall status, seller and written return terms; no setting guarantees compatibility with a garment."],
+    ["rechargeable fabric shaver lint remover", "Rechargeable fabric shavers", "Verify the charging input, supplied cable, runtime conditions when stated, head and guard inspection, cleaning, battery end-of-life route, recall status, support and return-window hidden-patch trial."],
+    ["manual sweater comb cashmere comb", "Manual sweater combs and depilling tools", "Match the tool to the exact fiber and knit, inspect every edge, test a concealed supported area and use light controlled strokes; a manual tool can still snag, thin or distort fabric."],
+  ],
+  wristWraps: [
+    ["weightlifting wrist wraps elastic pair", "Elastic lifting wrist wraps", "Compare measured length and width, stiffness, stretch direction, left/right markings, thumb-loop instructions, closure overlap, wash care, competition rule fit, recall status, seller and written return terms."],
+    ["short flexible weightlifting wrist wraps", "Shorter flexible wrist wraps", "Choose a shorter or more flexible wrap only after defining the lift and desired motion; verify exact dimensions, construction, closure, instructions and a low-load return-window rehearsal without unsupported injury-prevention claims."],
+    ["stiff powerlifting wrist wraps pair", "Stiffer pressing wrist wraps", "Check current federation and event rules, measured dimensions, material, closure, inspection and replacement guidance; use the least tension that preserves normal color, warmth, sensation and control."],
+  ],
+  waterLeakDetectors: [
+    ["water leak detector alarm wifi sensors", "Point water-leak sensors", "Map where water will actually reach the sensing surface, then compare local sound, remote alerts, battery, hub and Wi-Fi dependence, offline behavior, temperature limits, test method, support, recall status and seller terms."],
+    ["whole home water flow monitor leak detector", "Whole-home flow monitors", "Verify pipe, meter, pressure, flow range, irrigation and fire-sprinkler boundaries, power and network needs, subscription, privacy, learning period, professional installation, manual, support and return terms."],
+    ["automatic water shutoff valve leak detector", "Leak detectors with automatic shutoff", "Confirm exact pipe and valve compatibility, permitted installation, manual override, outage behavior and fire-sprinkler separation with a qualified professional before ordering; a smart label is not a commissioning record."],
+  ],
   aftershave: [
     ["mens fragrance free aftershave balm", "Fragrance-free aftershave balms", "Compare the exact ingredient list, directions, warnings, package size and dispenser, responsible company, seller and hygiene-related return terms; fragrance-free is a label claim to verify, not a guarantee against irritation."],
     ["mens alcohol free aftershave balm", "Alcohol-free aftershave balms and lotions", "Verify the exact formula rather than assuming alcohol-free means fragrance-free, non-irritating or medically suitable; compare texture, directions, warnings, seller and return restrictions and stop if the product worsens the skin."],
@@ -557,6 +572,9 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "fabric-shaver-knitwear-depilling-guide.html") return catalog.fabricShavers;
+  if (normalized === "wrist-wrap-buying-use-guide.html") return catalog.wristWraps;
+  if (normalized === "home-water-leak-detector-buying-response-plan.html") return catalog.waterLeakDetectors;
   if (normalized === "mens-aftershave-buying-guide.html") return catalog.aftershave;
   if (normalized === "winter-tire-buying-changeover-record.html" || normalized === "mens-dress-shoe-repair-resole-guide.html") return null;
   if (normalized === "olympic-barbell-buying-rack-fit-guide.html") return catalog.barbells;
