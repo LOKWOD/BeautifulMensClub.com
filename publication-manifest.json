@@ -1,70 +1,69 @@
 {
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-09",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Intentional image-free editorial layouts. All three guides use exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
+    "note": "Intentional image-free editorial layouts. The collar-stay guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-12-03",
     "window": "2026-11-03 through 2026-11-30",
-    "signal": "BeautifulMensClub.com recorded 414 impressions, zero clicks, 0% CTR and average position 28.11. Search Console returned 212 submitted sitemap URLs and zero indexed URLs, while the December 7 inventory contains 305 canonical sitemap URLs; the sitemap row reported no warning or error but was last downloaded November 6.",
-    "decision": "No page is labeled Data-led because no query or page cluster has decision-grade volume. The serious discovery lag instead governs architecture: three unrelated pages are exposed from the homepage, Library and three department hubs, linked back from twelve established guides, and included in a regenerated 308-URL sitemap.",
-    "ignored": "Four capsule-wardrobe impressions at position 9, three charity-checklist impressions at position 8.7, three combined jet-lag impressions around positions 7–8, one beard-system impression at position 4 and one public-Wi-Fi impression at position 19 were deliberately treated as too weak or already served. Seven impressions for 'account recovery compliance tools' at position 41.4 were ignored because the intent is ambiguous, the rank is outside the useful reinforcement band and the site already has a digital-account-recovery guide."
+    "signal": "BeautifulMensClub.com recorded 414 impressions, zero clicks, 0% CTR and average position 28.11. Search Console returned 212 submitted sitemap URLs and zero indexed URLs while the December 8 publication inventory contains 308 canonical sitemap URLs; the sitemap row reported no warning or error but was last downloaded November 6.",
+    "decision": "No page is labeled Data-led because no query or page cluster has decision-grade volume. Discovery lag governs architecture instead: three unrelated pages are exposed from the homepage, Library and three department hubs, linked back from twelve established guides, and included in a regenerated 311-URL sitemap.",
+    "ignored": "Four capsule-wardrobe impressions at position 9, three charity-checklist impressions at position 8.7, three combined jet-lag impressions around positions 7–8, one beard-system impression at position 4 and one public-Wi-Fi impression at position 19 were deliberately treated as too weak or already served. Seven impressions for 'account recovery compliance tools' at position 41.4 remain ambiguous, outside the useful reinforcement band and already covered by the digital-account-recovery guide."
   },
   "monetization": {
-    "affiliateLinksAdded": 9,
+    "affiliateLinksAdded": 3,
     "program": "Amazon Associates category search links",
     "trackingId": "beautifulmensclub-20",
-    "placement": "Three disclosed sponsored/nofollow exact-category text links appear on each guide. Links compare fabric shavers, wrist wraps and home leak detectors only; no price, stock, rating, certification, testing, ownership or performance claim is made."
+    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the collar-stay guide. The whitening and fireplace guides are deliberately noncommercial. No price, stock, rating, testing, ownership, certification or product-performance claim is made."
   },
   "authority": {
-    "action": "Created a citation-ready home leak-detection commissioning record that separates point moisture alarms, whole-home flow monitoring and automatic shutoff; maps every monitored risk; records installation boundaries, fire-sprinkler isolation, alert recipients, shutoff drills, battery and connectivity tests, annual maintenance and incident closeout.",
-    "cluster": "Life now connects leak detection reciprocally to water-shutoff practice, frozen-pipe prevention, home inventory and insurance review. Style connects depilling to sweater selection, care labels, repair-or-replace decisions and laundry control. Fitness connects wrist-wrap choice to barbell compatibility, training progression, warm-up and equipment inspection.",
-    "opportunity": "Three tightly relevant factual-review opportunities were logged for the leak-detection asset; no outreach, form submission, account creation or contact was performed."
+    "action": "Created a citation-ready wood-burning fireplace commissioning and annual service record covering system identity, professional inspection, chimney and appliance scope, alarms, clearances, fuel, burn supervision, ash isolation, abnormal-event shutdown and documented return to service. The whitening guide adds a product-and-response record that separates stain removal, bleaching, natural teeth, restorations, sensitivity and dentist review.",
+    "cluster": "Life now connects the fireplace record reciprocally to carbon-monoxide alarms, smoke alarms, fire extinguishers and escape planning. Grooming connects whitening to toothpaste, electric toothbrush, mouthwash and dry-mouth guidance. Style connects collar stays to dress-shirt selection, garment care, garment measurement and suit alterations.",
+    "opportunity": "No speculative outreach target was logged and no outreach, form submission, account creation or contact was performed. The authority gain comes from the reusable records, primary-source panels and reciprocal topic clusters."
   },
-  "diversity": "The batch answers three unrelated questions across Style, Fitness and Life: how to preserve pilling knitwear, how to select and control wrist wraps for a defined lift, and how to detect and respond to household water leaks. The leak-detection commissioning record is the Authority-expansion item; fabric-shaver and wrist-wrap guides are separate Exploration items with natural high-intent purchase research. Search data strengthens crawl paths rather than dictating topics because its samples remain too weak.",
+  "diversity": "The batch answers three distinct questions across Style, Grooming and Life: which collar stay actually fits a particular shirt, how to evaluate and use an at-home whitening product without confusing cosmetic bleaching with dental care, and how to commission and operate a wood-burning fireplace safely. Collar stays and whitening are separate Exploration items; the fireplace annual record is Authority-expansion. Search data strengthens crawl paths rather than dictating topics because its samples remain too weak.",
   "surfaces": [
     "homepage",
     "Style hub",
-    "Fitness hub",
+    "Grooming hub",
     "Life hub",
     "Library search index",
     "twelve reciprocal related-guide surfaces",
-    "308-URL sitemap",
+    "311-URL sitemap",
     "publication manifest",
     "affiliate catalog",
-    "complete content inventory",
-    "authority-opportunity log"
+    "complete content inventory"
   ],
   "pages": [
     {
-      "slug": "fabric-shaver-knitwear-depilling-guide.html",
-      "title": "Fabric Shaver and Knitwear Depilling Guide: Guard, Test Patch, Passes and Stop Rules",
+      "slug": "mens-collar-stay-buying-use-guide.html",
+      "title": "Men's Collar Stay Buying and Use Guide: Size, Material, Shirt Fit and Laundry",
       "category": "STYLE",
       "department": "style.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "best fabric shaver lint remover knitwear depilling guide sweater pilling guard height blade mesh test patch cashmere wool merino cotton battery cleaning repair stop rules",
+      "searchIntent": "Collar-stay fit, material, replacement and garment-care decisions",
       "affiliateLinksExpected": 3
     },
     {
-      "slug": "wrist-wrap-buying-use-guide.html",
-      "title": "Wrist Wrap Buying and Use Guide: Length, Stiffness, Thumb Loop and Lift-Specific Fit",
-      "category": "FITNESS",
-      "department": "fitness.html",
+      "slug": "mens-at-home-teeth-whitening-buying-use-guide.html",
+      "title": "At-Home Teeth Whitening Buying and Use Guide: Strips, Trays, Claims and Sensitivity",
+      "category": "GROOMING",
+      "department": "grooming.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "best wrist wraps weightlifting powerlifting buying guide length stiffness elastic thumb loop closure fit bench press overhead press clean jerk front rack competition rules numbness stop rules",
-      "affiliateLinksExpected": 3
+      "searchIntent": "At-home whitening format, evidence, compatibility and stop-rule decisions",
+      "affiliateLinksExpected": 0
     },
     {
-      "slug": "home-water-leak-detector-buying-response-plan.html",
-      "title": "Home Water Leak Detector Buying and Response Plan: Sensors, Flow, Shutoff and Drills",
+      "slug": "wood-burning-fireplace-chimney-annual-safety-plan.html",
+      "title": "Wood-Burning Fireplace and Chimney Annual Safety Plan: Inspection, Fires, Ashes and Shutdown",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "best home water leak detector buying guide moisture sensor water alarm whole home flow monitor automatic shutoff valve placement wifi subscription battery test alerts plumber insurance response plan",
-      "affiliateLinksExpected": 3
+      "searchIntent": "Fireplace inspection, operating, shutdown and ash-safety planning",
+      "affiliateLinksExpected": 0
     }
   ]
 }

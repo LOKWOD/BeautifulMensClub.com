@@ -8,6 +8,11 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  collarStays: [
+    ["mens plastic collar stays replacement assorted sizes", "Plastic replacement collar stays", "Measure the shirt pocket and original first, then compare exact length, width, point shape, flex, edge finish, pair count, seller and return terms; an assortment is not proof that any piece fits."],
+    ["mens stainless steel collar stays smooth edges", "Metal collar stays", "Match the documented pocket dimensions and desired stiffness, then inspect every edge and finish; reject a stay that bows, prints through, stresses stitching or needs modification."],
+    ["collar stay organizer case mens dress shirt", "Collar-stay storage cases", "Choose compartments that keep matched sizes flat and labeled, protect edges and make a missing stay obvious before laundering; storage does not correct an incompatible part."],
+  ],
   fabricShavers: [
     ["fabric shaver adjustable guard sweater", "Fabric shavers with adjustable guards", "Compare guard height, protective mesh, head diameter, exact material permissions, lint-chamber access, replacement parts, power, recall status, seller and written return terms; no setting guarantees compatibility with a garment."],
     ["rechargeable fabric shaver lint remover", "Rechargeable fabric shavers", "Verify the charging input, supplied cable, runtime conditions when stated, head and guard inspection, cleaning, battery end-of-life route, recall status, support and return-window hidden-patch trial."],
@@ -572,6 +577,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "mens-collar-stay-buying-use-guide.html") return catalog.collarStays;
+  if (["mens-at-home-teeth-whitening-buying-use-guide.html", "wood-burning-fireplace-chimney-annual-safety-plan.html"].includes(normalized)) return null;
   if (normalized === "fabric-shaver-knitwear-depilling-guide.html") return catalog.fabricShavers;
   if (normalized === "wrist-wrap-buying-use-guide.html") return catalog.wristWraps;
   if (normalized === "home-water-leak-detector-buying-response-plan.html") return catalog.waterLeakDetectors;
