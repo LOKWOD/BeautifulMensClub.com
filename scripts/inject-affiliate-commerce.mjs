@@ -541,6 +541,11 @@ const catalog = {
     ["shoe care kit leather men", "Leather shoe-care kit", "A brush, neutral conditioner and appropriate polish cover most basic maintenance."],
     ["long handle shoe horn men", "Long shoe horn", "Protects heel counters and makes maintained shoes easier to put on."],
   ],
+  clothesIrons: [
+    ["full size steam iron auto shutoff", "Full-size steam irons", "Compare the exact temperature controls, steam-off mode, water instructions, soleplate, cord, auto-shutoff behavior and return terms."],
+    ["dry iron garment temperature control", "Dry clothes irons", "A dry iron can suit wardrobes that need controlled contact heat without a built-in water tank; verify the garment labels and exact manual."],
+    ["ironing board stable heat resistant cover", "Stable ironing boards", "Match board height, surface area, heat-resistant cover, rest, feet, storage and household safety to the room where pressing happens."],
+  ],
   mobility: [
     ["resistance bands set mobility stretching", "Mobility bands", "A few useful resistance levels cover warmups and controlled range work."],
     ["high density foam roller", "Foam roller", "Choose a manageable density and use it as a tool, not a punishment."],
@@ -577,6 +582,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "clothes-iron-buying-use-guide.html") return catalog.clothesIrons;
+  if (["earwax-ear-cleaning-decision-guide.html", "paper-shredder-document-disposal-workflow.html"].includes(normalized)) return null;
   if (normalized === "mens-collar-stay-buying-use-guide.html") return catalog.collarStays;
   if (["mens-at-home-teeth-whitening-buying-use-guide.html", "wood-burning-fireplace-chimney-annual-safety-plan.html"].includes(normalized)) return null;
   if (normalized === "fabric-shaver-knitwear-depilling-guide.html") return catalog.fabricShavers;

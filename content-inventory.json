@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-09T18:52:58.799Z",
+  "generatedAt": "2026-12-10T18:40:47.225Z",
   "site": "https://beautifulmensclub.com",
   "scope": "All root HTML pages, including Style, Grooming, Fitness, Life, Standards, Library, homepage and support/trust pages.",
-  "pageCount": 312,
+  "pageCount": 315,
   "departmentCounts": {
     "support": 2,
     "standards": 3,
     "fitness": 51,
-    "life": 134,
-    "grooming": 46,
-    "style": 74,
+    "life": 135,
+    "grooming": 47,
+    "style": 75,
     "index": 1,
     "library": 1
   },
-  "libraryPageCount": 164,
-  "sitemapPageCount": 311,
-  "affiliatePlacementCount": 372,
+  "libraryPageCount": 167,
+  "sitemapPageCount": 314,
+  "affiliatePlacementCount": 375,
   "imagePlacementCount": 1,
   "pages": [
     {
@@ -1085,6 +1085,62 @@
       ]
     },
     {
+      "slug": "clothes-iron-buying-use-guide.html",
+      "canonical": "https://beautifulmensclub.com/clothes-iron-buying-use-guide.html",
+      "title": "Clothes Iron Buying and Use Guide: Soleplate, Steam, Fabric Settings and Safety — Beautiful Men's Club",
+      "h1": "Clothes Iron Buying and Use Guide: Soleplate, Steam, Fabric Settings and Safety",
+      "department": "style",
+      "angle": "Choose and use a clothes iron by garment care labels, heat control, steam needs, soleplate, water instructions, cord, storage and a controlled return-window test.",
+      "searchIntent": "Clothes iron buying, garment compatibility, steam, heat control and safe-use decisions",
+      "published": "2026-12-10",
+      "modified": "2026-12-10",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [
+        {
+          "href": "https://www.amazon.com/s?k=full%20size%20steam%20iron%20auto%20shutoff&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        },
+        {
+          "href": "https://www.amazon.com/s?k=dry%20iron%20garment%20temperature%20control&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        },
+        {
+          "href": "https://www.amazon.com/s?k=ironing%20board%20stable%20heat%20resistant%20cover&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        }
+      ],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Start with a wardrobe-to-setting inventory",
+          "Compare control, soleplate and steam as a system",
+          "Qualify the tank, water rules, cord and pressing surface",
+          "Run a return-window acceptance test",
+          "Press in an order that protects the garment",
+          "Close the heat and maintenance loop",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading",
+          "Useful things. Better reasons."
+        ],
+        "citedSources": [
+          "https://www.ftc.gov/legal-library/browse/rules/care-labeling-textile-wearing-apparel-certain-piece-goods-text",
+          "https://www.ftc.gov/business-guidance/resources/clothes-captioning-complying-care-labeling-rule",
+          "https://www.cpsc.gov/Recalls/2023/Vornado-Recalls-Steamfast-and-Brookstone-Travel-Steam-Irons-Due-to-Fire-Burn-and-Shock-Hazards",
+          "https://www.cpsc.gov/Recalls"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-10.mjs"
+      ]
+    },
+    {
       "slug": "clothing-care-label-guide.html",
       "canonical": "https://beautifulmensclub.com/clothing-care-label-guide.html",
       "title": "Clothing Care Label Guide: Fiber, Wash, Dry, Iron and Dry Clean — Beautiful Men's Club",
@@ -2079,6 +2135,45 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-11-28.mjs"
+      ]
+    },
+    {
+      "slug": "earwax-ear-cleaning-decision-guide.html",
+      "canonical": "https://beautifulmensclub.com/earwax-ear-cleaning-decision-guide.html",
+      "title": "Earwax and Ear-Cleaning Decision Guide: Leave It, Read the Label or See a Clinician — Beautiful Men's Club",
+      "h1": "Earwax and Ear-Cleaning Decision Guide: Leave It, Read the Label or See a Clinician",
+      "department": "grooming",
+      "angle": "Separate normal earwax from possible blockage, screen symptoms and ear history before OTC use, avoid objects and ear candles, and document a clinician handoff.",
+      "searchIntent": "Earwax cleaning, OTC earwax aid label, symptom triage and clinician handoff",
+      "published": "2026-12-10",
+      "modified": "2026-12-10",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Begin with the no-treatment category",
+          "Route symptoms before blaming wax",
+          "Screen history and the exact OTC label",
+          "Reject objects, suction promises and ear candles",
+          "If self-care is appropriate, run one labeled course",
+          "Build a prevention and device-care handoff",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/cerumen-impaction/",
+          "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M014-TopicalOticDrugProductsforOTCHumanUse09202021.pdf",
+          "https://www.accessdata.fda.gov/cms_ia/importalert_225.html",
+          "https://www.nidcd.nih.gov/health/sudden-deafness"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-10.mjs"
       ]
     },
     {
@@ -3133,6 +3228,7 @@
           "Razor Blade and Shaver-Head Replacement Guide: Match, Change, Store and Dispose",
           "Men's Aftershave Buying Guide: Balm, Lotion, Fragrance and Skin Response",
           "At-Home Teeth Whitening Buying and Use Guide: Strips, Trays, Claims and Sensitivity",
+          "Earwax and Ear-Cleaning Decision Guide: Leave It, Read the Label or See a Clinician",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -5798,6 +5894,7 @@
           "Read the tire. Calm the shave. Save the shoe.",
           "Save the knit. Control the wrap. Catch the leak.",
           "Set the collar. Read the whitening label. Commission the hearth.",
+          "Press the cloth. Leave the ear canal alone. Destroy the right paper.",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -6110,7 +6207,7 @@
       "title": "Men's Field Library — Beautiful Men's Club",
       "h1": "Find the answer. Get on with your life.",
       "department": "library",
-      "angle": "Search 188 practical men",
+      "angle": "Search 191 practical men",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -6345,7 +6442,11 @@
           "Set the collar. Read the whitening label. Commission the hearth.",
           "Men's Collar Stay Buying and Use Guide: Size, Material, Shirt Fit and Laundry",
           "At-Home Teeth Whitening Buying and Use Guide: Strips, Trays, Claims and Sensitivity",
-          "Wood-Burning Fireplace and Chimney Annual Safety Plan: Inspection, Fires, Ashes and Shutdown"
+          "Wood-Burning Fireplace and Chimney Annual Safety Plan: Inspection, Fires, Ashes and Shutdown",
+          "Press the cloth. Leave the ear canal alone. Destroy the right paper.",
+          "Clothes Iron Buying and Use Guide: Soleplate, Steam, Fabric Settings and Safety",
+          "Earwax and Ear-Cleaning Decision Guide: Leave It, Read the Label or See a Clinician",
+          "Paper Shredder and Document-Disposal Workflow: Retain, Destroy, Operate and Close"
         ],
         "citedSources": []
       },
@@ -6527,6 +6628,7 @@
           "Winter Tire Buying and Changeover Record: Fit, Four-Corner Setup, Pressure and Storage",
           "Home Water Leak Detector Buying and Response Plan: Sensors, Flow, Shutoff and Drills",
           "Wood-Burning Fireplace and Chimney Annual Safety Plan: Inspection, Fires, Ashes and Shutdown",
+          "Paper Shredder and Document-Disposal Workflow: Retain, Destroy, Operate and Close",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -12078,6 +12180,45 @@
       ]
     },
     {
+      "slug": "paper-shredder-document-disposal-workflow.html",
+      "canonical": "https://beautifulmensclub.com/paper-shredder-document-disposal-workflow.html",
+      "title": "Paper Shredder and Document-Disposal Workflow: Retain, Destroy, Operate and Close — Beautiful Men's Club",
+      "h1": "Paper Shredder and Document-Disposal Workflow: Retain, Destroy, Operate and Close",
+      "department": "life",
+      "angle": "Build a retain-before-destroy workflow, choose a shredder by paper volume and accepted materials, operate it safely, and preserve needed records.",
+      "searchIntent": "Home paper shredder selection, document retention, personal-data disposal and operating safety",
+      "published": "2026-12-10",
+      "modified": "2026-12-10",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Classify the record before the machine",
+          "Write a household retention ledger",
+          "Translate the real workload into specifications",
+          "Design the room around the feed opening",
+          "Run a controlled batch and clear only by the manual",
+          "Close disposal without losing the audit trail",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://consumer.ftc.gov/consumer-alerts/2025/06/protecting-your-personal-information-which-documents-keep-which-shred",
+          "https://www.irs.gov/taxtopics/tc305",
+          "https://www.cpsc.gov/safety-education/safety-guides/electronics-and-electrical/paper-shredder-safety-alert",
+          "https://consumer.ftc.gov/articles/what-know-about-identity-theft"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-10.mjs"
+      ]
+    },
+    {
       "slug": "passport-renewal-travel-document-file.html",
       "canonical": "https://beautifulmensclub.com/passport-renewal-travel-document-file.html",
       "title": "U.S. Passport Renewal and Travel Document File: Route, Timing, Proof and Handoff — Beautiful Men's Club",
@@ -13872,6 +14013,7 @@
           "Men's Dress-Shoe Repair and Resole Guide: Heel, Sole, Welt, Upper and When to Retire",
           "Fabric Shaver and Knitwear Depilling Guide: Guard, Test Patch, Passes and Stop Rules",
           "Men's Collar Stay Buying and Use Guide: Size, Material, Shirt Fit and Laundry",
+          "Clothes Iron Buying and Use Guide: Soleplate, Steam, Fabric Settings and Safety",
           "Useful things. Better reasons."
         ],
         "citedSources": []

@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-10",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Intentional image-free editorial layouts. The collar-stay guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
+    "note": "Intentional image-free editorial layouts. The clothes-iron guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
   },
   "searchConsole": {
-    "reportGeneratedAt": "2026-12-03",
-    "window": "2026-11-03 through 2026-11-30",
-    "signal": "BeautifulMensClub.com recorded 414 impressions, zero clicks, 0% CTR and average position 28.11. Search Console returned 212 submitted sitemap URLs and zero indexed URLs while the December 8 publication inventory contains 308 canonical sitemap URLs; the sitemap row reported no warning or error but was last downloaded November 6.",
-    "decision": "No page is labeled Data-led because no query or page cluster has decision-grade volume. Discovery lag governs architecture instead: three unrelated pages are exposed from the homepage, Library and three department hubs, linked back from twelve established guides, and included in a regenerated 311-URL sitemap.",
-    "ignored": "Four capsule-wardrobe impressions at position 9, three charity-checklist impressions at position 8.7, three combined jet-lag impressions around positions 7–8, one beard-system impression at position 4 and one public-Wi-Fi impression at position 19 were deliberately treated as too weak or already served. Seven impressions for 'account recovery compliance tools' at position 41.4 remain ambiguous, outside the useful reinforcement band and already covered by the digital-account-recovery guide."
+    "reportGeneratedAt": "2026-12-10",
+    "window": "2026-11-10 through 2026-12-07",
+    "signal": "BeautifulMensClub.com recorded 255 impressions, zero clicks, 0% CTR and average position 19.05. The homepage had 10 impressions at position 3.9; the largest non-homepage samples were four impressions each for the conversation and credit-freeze pages. Search Console reported 293 submitted and zero indexed sitemap URLs, with no sitemap warnings or errors, while the December 9 publication inventory contains 311 canonical sitemap URLs.",
+    "decision": "No page is labeled Data-led because no query or non-homepage page cluster has decision-grade volume. Discovery remains the usable signal: three unrelated pages are exposed from the homepage, Library and three department hubs, linked back from twelve established guides, and included in a regenerated 314-URL sitemap.",
+    "ignored": "Four impressions for the conversation guide, four for the credit-freeze guide, three for capsule wardrobe, three ambiguous impressions for 'account recovery compliance tools,' and single impressions for beard, public-Wi-Fi, hospital-visitation and fitness-system queries were deliberately treated as too weak, irrelevant to a new page, outside the useful position band or already served by an existing URL."
   },
   "monetization": {
     "affiliateLinksAdded": 3,
     "program": "Amazon Associates category search links",
     "trackingId": "beautifulmensclub-20",
-    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the collar-stay guide. The whitening and fireplace guides are deliberately noncommercial. No price, stock, rating, testing, ownership, certification or product-performance claim is made."
+    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the clothes-iron guide. The earwax and paper-shredder guides are deliberately noncommercial. No price, stock, rating, testing, ownership, certification or product-performance claim is made."
   },
   "authority": {
-    "action": "Created a citation-ready wood-burning fireplace commissioning and annual service record covering system identity, professional inspection, chimney and appliance scope, alarms, clearances, fuel, burn supervision, ash isolation, abnormal-event shutdown and documented return to service. The whitening guide adds a product-and-response record that separates stain removal, bleaching, natural teeth, restorations, sensitivity and dentist review.",
-    "cluster": "Life now connects the fireplace record reciprocally to carbon-monoxide alarms, smoke alarms, fire extinguishers and escape planning. Grooming connects whitening to toothpaste, electric toothbrush, mouthwash and dry-mouth guidance. Style connects collar stays to dress-shirt selection, garment care, garment measurement and suit alterations.",
-    "opportunity": "No speculative outreach target was logged and no outreach, form submission, account creation or contact was performed. The authority gain comes from the reusable records, primary-source panels and reciprocal topic clusters."
+    "action": "Created a citation-ready ear-symptom and earwax decision record that separates normal wax, possible impaction, OTC-label screening, clinician review and sudden-hearing-loss urgency. The paper guide adds a retain-before-destroy ledger grounded in current FTC, IRS and CPSC sources, while the iron guide adds a garment-by-garment heat, steam and test-patch record.",
+    "cluster": "Grooming now connects ear care reciprocally to hearing protection, visit preparation, eye-care hygiene and grooming visibility. Style connects ironing to care labels, steaming, depilling and wardrobe condition. Life connects document disposal to scanning, emergency records, account recovery and credit-report review.",
+    "opportunity": "No speculative outreach target was logged and no outreach, form submission, account creation or contact was performed. The authority gain comes from reusable decision records, primary-source panels and reciprocal topic clusters."
   },
-  "diversity": "The batch answers three distinct questions across Style, Grooming and Life: which collar stay actually fits a particular shirt, how to evaluate and use an at-home whitening product without confusing cosmetic bleaching with dental care, and how to commission and operate a wood-burning fireplace safely. Collar stays and whitening are separate Exploration items; the fireplace annual record is Authority-expansion. Search data strengthens crawl paths rather than dictating topics because its samples remain too weak.",
+  "diversity": "The batch answers three distinct questions across Style, Grooming and Life: which clothes iron fits a real wardrobe and care-label mix, when earwax should be left alone or evaluated, and which personal papers should be retained before secure destruction. The iron and paper workflows are separate Exploration items; the earwax decision record is Authority-expansion. Search data strengthens crawl paths rather than dictating subjects because its samples remain too weak.",
   "surfaces": [
     "homepage",
     "Style hub",
@@ -32,37 +32,37 @@
     "Life hub",
     "Library search index",
     "twelve reciprocal related-guide surfaces",
-    "311-URL sitemap",
+    "314-URL sitemap",
     "publication manifest",
     "affiliate catalog",
     "complete content inventory"
   ],
   "pages": [
     {
-      "slug": "mens-collar-stay-buying-use-guide.html",
-      "title": "Men's Collar Stay Buying and Use Guide: Size, Material, Shirt Fit and Laundry",
+      "slug": "clothes-iron-buying-use-guide.html",
+      "title": "Clothes Iron Buying and Use Guide: Soleplate, Steam, Fabric Settings and Safety",
       "category": "STYLE",
       "department": "style.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "Collar-stay fit, material, replacement and garment-care decisions",
+      "searchIntent": "Clothes iron buying, garment compatibility, steam, heat control and safe-use decisions",
       "affiliateLinksExpected": 3
     },
     {
-      "slug": "mens-at-home-teeth-whitening-buying-use-guide.html",
-      "title": "At-Home Teeth Whitening Buying and Use Guide: Strips, Trays, Claims and Sensitivity",
+      "slug": "earwax-ear-cleaning-decision-guide.html",
+      "title": "Earwax and Ear-Cleaning Decision Guide: Leave It, Read the Label or See a Clinician",
       "category": "GROOMING",
       "department": "grooming.html",
-      "portfolioLabel": "Exploration",
-      "searchIntent": "At-home whitening format, evidence, compatibility and stop-rule decisions",
+      "portfolioLabel": "Authority-expansion",
+      "searchIntent": "Earwax cleaning, OTC earwax aid label, symptom triage and clinician handoff",
       "affiliateLinksExpected": 0
     },
     {
-      "slug": "wood-burning-fireplace-chimney-annual-safety-plan.html",
-      "title": "Wood-Burning Fireplace and Chimney Annual Safety Plan: Inspection, Fires, Ashes and Shutdown",
+      "slug": "paper-shredder-document-disposal-workflow.html",
+      "title": "Paper Shredder and Document-Disposal Workflow: Retain, Destroy, Operate and Close",
       "category": "LIFE",
       "department": "life.html",
-      "portfolioLabel": "Authority-expansion",
-      "searchIntent": "Fireplace inspection, operating, shutdown and ash-safety planning",
+      "portfolioLabel": "Exploration",
+      "searchIntent": "Home paper shredder selection, document retention, personal-data disposal and operating safety",
       "affiliateLinksExpected": 0
     }
   ]
