@@ -8,6 +8,11 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  watchStraps: [
+    ["mens leather watch band quick release", "Leather watch straps", "Match the exact watch interface and measured lug width first, then compare strap length, taper, thickness, spring-bar diameter, buckle finish, lining, care, seller and written return terms; leather is not the default choice for repeated soaking or heavy sweat."],
+    ["mens nylon watch strap watch band", "Nylon and textile watch straps", "Verify the exact pass-through or two-piece construction, measured width and length, keeper and buckle geometry, edge finish, hardware, wash instructions, watch-clearance effect, seller and return-window fit test."],
+    ["mens silicone rubber watch band quick release", "Silicone and rubber watch straps", "Confirm the exact connector, lug width, strap length, hole range, thickness, keeper retention, buckle material, cleaning guidance and activity limits; a water-ready material does not change the watch case's own rating."],
+  ],
   collarStays: [
     ["mens plastic collar stays replacement assorted sizes", "Plastic replacement collar stays", "Measure the shirt pocket and original first, then compare exact length, width, point shape, flex, edge finish, pair count, seller and return terms; an assortment is not proof that any piece fits."],
     ["mens stainless steel collar stays smooth edges", "Metal collar stays", "Match the documented pocket dimensions and desired stiffness, then inspect every edge and finish; reject a stay that bows, prints through, stresses stitching or needs modification."],
@@ -582,6 +587,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "mens-watch-strap-buying-replacement-guide.html") return catalog.watchStraps;
+  if (["balance-training-practice-progression-guide.html", "family-emergency-communication-plan.html"].includes(normalized)) return null;
   if (normalized === "clothes-iron-buying-use-guide.html") return catalog.clothesIrons;
   if (["earwax-ear-cleaning-decision-guide.html", "paper-shredder-document-disposal-workflow.html"].includes(normalized)) return null;
   if (normalized === "mens-collar-stay-buying-use-guide.html") return catalog.collarStays;
