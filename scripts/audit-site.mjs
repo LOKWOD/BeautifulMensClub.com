@@ -7,6 +7,12 @@ const analyticsToken = "ebb9c435ac06430c9e3f3e6e03e7178b";
 const visitorBeacon = "https://lokwod-visitor-beacon.syracuseappraiser.workers.dev/beacon.js";
 const failures = [];
 const batch = JSON.parse(readFileSync(join(root, "publication-manifest.json"), "utf8"));
+let contentInventory;
+try {
+  contentInventory = JSON.parse(readFileSync(join(root, "content-inventory.json"), "utf8"));
+} catch (error) {
+  failures.push(`Content inventory is not valid JSON: ${error.message}`);
+}
 
 function fail(message) { failures.push(message); }
 function filesUnder(directory) {
@@ -38,6 +44,7 @@ const canonicals = new Map();
 for (const path of htmlFiles) {
   const rel = relative(root, path).replaceAll("\\", "/");
   const html = readFileSync(path, "utf8");
+  if (!/^<!doctype html>/i.test(html)) fail(`HTML file does not begin with a doctype and may be truncated or corrupted: ${rel}.`);
   if (count(html, analyticsToken) !== 1 || count(html, "static.cloudflareinsights.com/beacon.min.js") !== 1) fail(`Cloudflare analytics missing or duplicated in ${rel}.`);
   if (count(html, visitorBeacon) !== 1 || count(html, 'data-site="beautiful-mens-club"') !== 1) fail(`Visitor beacon missing or duplicated in ${rel}.`);
   const title = match(html, /<title[^>]*>([\s\S]*?)<\/title>/i);
@@ -62,6 +69,10 @@ for (const path of htmlFiles) {
     const target = resolve(dirname(path), clean);
     if (!existsSync(target)) fail(`Broken local link in ${rel}: ${href}`);
   }
+}
+
+if (contentInventory && (!Array.isArray(contentInventory.pages) || contentInventory.pages.length !== htmlFiles.length)) {
+  fail(`Content inventory must contain one record per HTML file; found ${contentInventory.pages?.length ?? 0} records for ${htmlFiles.length} files.`);
 }
 
 const sitemap = readFileSync(join(root, "sitemap.xml"), "utf8");

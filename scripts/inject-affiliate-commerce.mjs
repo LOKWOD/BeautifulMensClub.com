@@ -208,6 +208,11 @@ const catalog = {
     ["mens waffle weave bathrobe", "Men’s waffle-weave bathrobes", "Check the exact fiber disclosure, weave density, opacity, finished length and sleeve measurements, shrinkage and care instructions, seller and indoor return window."],
     ["mens fleece bathrobe", "Men’s fleece and warm house robes", "Match warmth and bulk to the actual room, then verify fiber content, loose-sleeve control, belt construction, care label, exact product, recall status and return terms."],
   ],
+  bathTowels: [
+    ["cotton bath towels set", "Cotton bath towels", "Compare the exact finished dimensions, fiber percentages, loop and border construction, published weight when supplied, care information, seller and written return terms; a cotton name or luxury adjective is not an absorbency or durability test."],
+    ["lightweight quick dry bath towels cotton", "Lighter quick-drying bath towels", "Verify the exact fiber disclosure, dimensions, construction and care, then judge the quick-dry claim in the actual hanging space during a permitted clean return-window test rather than treating category language as proof."],
+    ["cotton bath sheets large", "Large bath sheets", "Measure body coverage, towel bar, storage and normal laundry load before sizing up, then compare exact dimensions, fiber, construction, care, seller and return terms; more area also means more wet bulk."],
+  ],
   beanies: [
     ["mens wool beanie winter hat", "Men’s wool and wool-blend beanies", "Verify the exact wool or recycled-wool percentage, head measurements, knit and lining construction, coverage, supplied care instructions, seller and return terms."],
     ["mens rib knit beanie winter hat", "Men’s rib-knit winter hats", "Compare opening range, crown depth, cuff adjustment, complete fiber disclosure, recovery, seam comfort, outerwear compatibility and the exact return window."],
@@ -587,6 +592,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "mens-bath-towel-buying-care-guide.html") return catalog.bathTowels;
+  if (["pantry-inventory-rotation-system.html", "classical-concert-etiquette-first-visit-guide.html"].includes(normalized)) return null;
   if (normalized === "mens-watch-strap-buying-replacement-guide.html") return catalog.watchStraps;
   if (["balance-training-practice-progression-guide.html", "family-emergency-communication-plan.html"].includes(normalized)) return null;
   if (normalized === "clothes-iron-buying-use-guide.html") return catalog.clothesIrons;
