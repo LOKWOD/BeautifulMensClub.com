@@ -8,6 +8,11 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  shoehorns: [
+    ["long handle shoe horn men smooth edge", "Long-handled shoehorns", "Choose length from the user's real reach and dressing position, then compare blade width, curve, edge finish, handle control, storage, seller and written return terms against the actual shoes."],
+    ["small travel shoe horn metal wood", "Compact travel shoehorns", "Match the blade width and curve to the narrowest shoe opening, then inspect every edge, seam and finish; compact size is useful only when the user can reach and control it without force."],
+    ["mid length shoe horn handle", "Mid-length everyday shoehorns", "Use a mid-length format when seated reach needs help but a full standing handle is unnecessary; verify measured length, stiffness, grip, hanging storage, exact seller and clean return-window test."],
+  ],
   watchStraps: [
     ["mens leather watch band quick release", "Leather watch straps", "Match the exact watch interface and measured lug width first, then compare strap length, taper, thickness, spring-bar diameter, buckle finish, lining, care, seller and written return terms; leather is not the default choice for repeated soaking or heavy sweat."],
     ["mens nylon watch strap watch band", "Nylon and textile watch straps", "Verify the exact pass-through or two-piece construction, measured width and length, keeper and buckle geometry, edge finish, hardware, wash instructions, watch-clearance effect, seller and return-window fit test."],
@@ -592,6 +597,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "mens-shoehorn-buying-use-guide.html") return catalog.shoehorns;
+  if (["lifting-straps-buying-use-guide.html", "brunch-hosting-timing-food-safety-plan.html"].includes(normalized)) return null;
   if (normalized === "mens-bath-towel-buying-care-guide.html") return catalog.bathTowels;
   if (["pantry-inventory-rotation-system.html", "classical-concert-etiquette-first-visit-guide.html"].includes(normalized)) return null;
   if (normalized === "mens-watch-strap-buying-replacement-guide.html") return catalog.watchStraps;

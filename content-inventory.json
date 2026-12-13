@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-12T18:23:29.008Z",
+  "generatedAt": "2026-12-13T18:47:39.440Z",
   "site": "https://beautifulmensclub.com",
   "scope": "All root HTML pages, including Style, Grooming, Fitness, Life, Standards, Library, homepage and support/trust pages.",
-  "pageCount": 321,
+  "pageCount": 324,
   "departmentCounts": {
     "support": 2,
     "standards": 3,
-    "fitness": 52,
-    "life": 138,
+    "fitness": 53,
+    "life": 139,
     "grooming": 48,
-    "style": 76,
+    "style": 77,
     "index": 1,
     "library": 1
   },
-  "libraryPageCount": 313,
-  "sitemapPageCount": 320,
-  "affiliatePlacementCount": 381,
+  "libraryPageCount": 316,
+  "sitemapPageCount": 323,
+  "affiliatePlacementCount": 384,
   "imagePlacementCount": 1,
   "pages": [
     {
@@ -546,6 +546,45 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-10-13.mjs"
+      ]
+    },
+    {
+      "slug": "brunch-hosting-timing-food-safety-plan.html",
+      "canonical": "https://beautifulmensclub.com/brunch-hosting-timing-food-safety-plan.html",
+      "title": "Brunch Hosting Plan: Menu, Timing, Egg Safety, Buffet Control and Cleanup — Beautiful Men's Club",
+      "h1": "Brunch Hosting Plan: Menu, Timing, Egg Safety, Buffet Control and Cleanup",
+      "department": "life",
+      "angle": "Host brunch with a guest-and-allergen brief, backward timing plan, egg and buffet temperature controls, two-wave service, drink station and cleanup record.",
+      "searchIntent": "brunch hosting plan, menu timing, eggs, buffet food safety, allergens, hot cold holding, coffee and cleanup",
+      "published": "2026-12-13",
+      "modified": "2026-12-13",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Write the guest and service brief first",
+          "Build a menu that fits the equipment and attention budget",
+          "Build backward from the first bite",
+          "Control eggs, hot food, cold food and the clock",
+          "Serve in two waves and keep allergens visible",
+          "Close the table before it becomes a leftover debate",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "https://ask.fsis.usda.gov/article/How-do-I-keep-foods-safe-at-a-buffet",
+          "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+          "https://www.foodsafety.gov/blog/avoiding-food-allergy-reactions"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-13.mjs"
       ]
     },
     {
@@ -2837,6 +2876,7 @@
           "Olympic Barbell Buying and Rack-Fit Guide: Shaft, Sleeves, Knurl and Compatibility",
           "Wrist Wrap Buying and Use Guide: Length, Stiffness, Thumb Loop and Lift-Specific Fit",
           "Balance Training Field Guide: Support, Progression, Practice and Stop Rules",
+          "Lifting Straps Buying and Use Guide: Loop, Length, Material, Bar Fit and Release",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -6055,6 +6095,7 @@
           "Press the cloth. Leave the ear canal alone. Destroy the right paper.",
           "Fit the strap. Train the balance. Make the call plan.",
           "Buy the towel. Run the pantry. Enjoy the hall.",
+          "Save the heel. Control the pull. Run the brunch.",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -6367,7 +6408,7 @@
       "title": "Men's Field Library — Beautiful Men's Club",
       "h1": "Find the answer. Get on with your life.",
       "department": "library",
-      "angle": "Search 337 practical men",
+      "angle": "Search 340 practical men",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -6801,7 +6842,11 @@
           "Buy the towel. Run the pantry. Enjoy the hall.",
           "Men's Bath Towel Buying and Care Guide: Size, Fiber, Weight, Drying and Laundry",
           "Pantry Inventory and Rotation System: Zones, Dates, Damage Checks and a Use-First Queue",
-          "Classical Concert Etiquette for a First Visit: Tickets, Arrival, Applause, Devices and Exit"
+          "Classical Concert Etiquette for a First Visit: Tickets, Arrival, Applause, Devices and Exit",
+          "Save the heel. Control the pull. Run the brunch.",
+          "Men's Shoehorn Buying and Use Guide: Length, Edge, Handle, Travel and Heel Protection",
+          "Lifting Straps Buying and Use Guide: Loop, Length, Material, Bar Fit and Release",
+          "Brunch Hosting Plan: Menu, Timing, Egg Safety, Buffet Control and Cleanup"
         ],
         "citedSources": []
       },
@@ -6987,12 +7032,52 @@
           "Family Emergency Communication Plan: Contacts, Meeting Places, Check-Ins and Drills",
           "Pantry Inventory and Rotation System: Zones, Dates, Damage Checks and a Use-First Queue",
           "Classical Concert Etiquette for a First Visit: Tickets, Arrival, Applause, Devices and Exit",
+          "Brunch Hosting Plan: Menu, Timing, Egg Safety, Buffet Control and Cleanup",
           "Useful things. Better reasons."
         ],
         "citedSources": []
       },
       "generatorOrSourceFiles": [
         "life.html"
+      ]
+    },
+    {
+      "slug": "lifting-straps-buying-use-guide.html",
+      "canonical": "https://beautifulmensclub.com/lifting-straps-buying-use-guide.html",
+      "title": "Lifting Straps Buying and Use Guide: Loop, Length, Material, Bar Fit and Release — Beautiful Men's Club",
+      "h1": "Lifting Straps Buying and Use Guide: Loop, Length, Material, Bar Fit and Release",
+      "department": "fitness",
+      "angle": "Choose lifting straps by exercise, loop design, measured length, wrist and bar fit, material, release plan, inspection, competition rules and coaching context.",
+      "searchIntent": "lifting straps buying guide, lasso loop figure eight length material bar fit deadlift row release and inspection",
+      "published": "2026-12-13",
+      "modified": "2026-12-13",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Write the training job before choosing a design",
+          "Understand what each connection changes",
+          "Measure the wrist, strap and implement",
+          "Choose material and construction by feel, friction and care",
+          "Learn setup and release before adding training load",
+          "Keep competition rules, inspection and retirement separate",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.roguefitness.com/rogue-ohio-lifting-straps",
+          "https://www.roguefitness.com/rogue-heavy-duty-figure-8-lifting-straps",
+          "https://www.powerlifting.sport/rules/codes/info/technical-rules",
+          "https://iwf.sport/downloads/?did=598"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-13.mjs"
       ]
     },
     {
@@ -10788,6 +10873,62 @@
       ]
     },
     {
+      "slug": "mens-shoehorn-buying-use-guide.html",
+      "canonical": "https://beautifulmensclub.com/mens-shoehorn-buying-use-guide.html",
+      "title": "Men's Shoehorn Buying and Use Guide: Length, Edge, Handle, Travel and Heel Protection — Beautiful Men's Club",
+      "h1": "Men's Shoehorn Buying and Use Guide: Length, Edge, Handle, Travel and Heel Protection",
+      "department": "style",
+      "angle": "Choose and use a shoehorn by shoe opening, heel-counter shape, reach, length, edge finish, material, grip, storage and return-window inspection.",
+      "searchIntent": "men",
+      "published": "2026-12-13",
+      "modified": "2026-12-13",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [
+        {
+          "href": "https://www.amazon.com/s?k=long%20handle%20shoe%20horn%20men%20smooth%20edge&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        },
+        {
+          "href": "https://www.amazon.com/s?k=small%20travel%20shoe%20horn%20metal%20wood&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        },
+        {
+          "href": "https://www.amazon.com/s?k=mid%20length%20shoe%20horn%20handle&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        }
+      ],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Define the user, shoe and dressing position",
+          "Choose length and blade geometry together",
+          "Inspect material, edge and handle instead of buying an adjective",
+          "Use the horn as a ramp, never a pry bar",
+          "Run a clean return-window compatibility test",
+          "Store, clean and retire it before the edge becomes the hazard",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading",
+          "Useful things. Better reasons."
+        ],
+        "citedSources": [
+          "https://www.crockettandjones.com/en-eu/pages/fitting-guide",
+          "https://www.crockettandjones.com/en-row/pages/calf-shoe-care",
+          "https://www.allenedmonds.com/product/mens-metal-shoehorn-3023225",
+          "https://www.cpsc.gov/Recalls"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-13.mjs"
+      ]
+    },
+    {
       "slug": "mens-skin-change-photo-dermatology-visit-guide.html",
       "canonical": "https://beautifulmensclub.com/mens-skin-change-photo-dermatology-visit-guide.html",
       "title": "Men's Skin-Change Photo Record: Document, Compare and Prepare for a Dermatology Visit — Beautiful Men's Club",
@@ -14524,6 +14665,7 @@
           "Men's Collar Stay Buying and Use Guide: Size, Material, Shirt Fit and Laundry",
           "Clothes Iron Buying and Use Guide: Soleplate, Steam, Fabric Settings and Safety",
           "Men's Watch Strap Buying and Replacement Guide: Lug Width, Length, Material and Hardware",
+          "Men's Shoehorn Buying and Use Guide: Length, Edge, Handle, Travel and Heel Protection",
           "Useful things. Better reasons."
         ],
         "citedSources": []
