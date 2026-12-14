@@ -8,6 +8,11 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  necklaces: [
+    ["mens sterling silver chain necklace lobster clasp", "Sterling-silver chain necklaces", "Compare the exact length, width, link and clasp, then preserve the sterling representation, responsible-party mark, seller identity, care, repair route and written return terms; color and a marketplace title are not independent metal verification."],
+    ["mens gold chain necklace solid plated filled", "Gold, filled and plated chain categories", "Read the complete construction before comparing: solid alloy, gold-filled, overlay and plated claims carry different metal, coating and care meanings. Match length, link, clasp, marks, seller proof and verification route to the real purchase risk."],
+    ["mens stainless steel chain necklace", "Stainless-steel chain necklaces", "Verify the exact material disclosure, length, width, link, clasp, finish, skin-contact boundary, seller and return-window inspection; steel language does not establish grade, coating, hypoallergenic performance or repairability."],
+  ],
   shoehorns: [
     ["long handle shoe horn men smooth edge", "Long-handled shoehorns", "Choose length from the user's real reach and dressing position, then compare blade width, curve, edge finish, handle control, storage, seller and written return terms against the actual shoes."],
     ["small travel shoe horn metal wood", "Compact travel shoehorns", "Match the blade width and curve to the narrowest shoe opening, then inspect every edge, seam and finish; compact size is useful only when the user can reach and control it without force."],
@@ -597,6 +602,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "mens-chain-necklace-buying-guide.html") return catalog.necklaces;
+  if (["ankle-weights-buying-use-guide.html", "cooking-oil-grease-fire-prevention-response-plan.html"].includes(normalized)) return null;
   if (normalized === "mens-shoehorn-buying-use-guide.html") return catalog.shoehorns;
   if (["lifting-straps-buying-use-guide.html", "brunch-hosting-timing-food-safety-plan.html"].includes(normalized)) return null;
   if (normalized === "mens-bath-towel-buying-care-guide.html") return catalog.bathTowels;

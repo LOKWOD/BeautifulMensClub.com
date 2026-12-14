@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-14",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Intentional image-free editorial layouts. The shoehorn guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
+    "note": "Intentional image-free editorial layouts. The necklace guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-12-10",
     "window": "2026-11-10 through 2026-12-07",
     "signal": "BeautifulMensClub.com recorded 255 impressions, zero clicks, 0% CTR and average position 19.05. The homepage had 10 impressions at position 3.9; no non-homepage query or page cluster had more than four impressions. Search Console reported 293 submitted and zero indexed sitemap URLs, with no sitemap warnings or errors.",
-    "decision": "No page is labeled Data-led because no query or non-homepage cluster has decision-grade volume. The indexing report makes discovery the actionable signal: all three unrelated pages are exposed from the homepage, Library and three department hubs, linked back from twelve established guides, and included in the regenerated sitemap and complete inventory.",
+    "decision": "No page is labeled Data-led because no query or non-homepage cluster has decision-grade volume. Discovery remains the credible signal: all three unrelated pages are exposed from the homepage, Library and three department hubs, linked back from twelve established guides, and included in the regenerated sitemap and complete inventory.",
     "ignored": "Four impressions each for the conversation and credit-freeze guides, three for capsule wardrobe, three ambiguous impressions for 'account recovery compliance tools,' and isolated beard, public-Wi-Fi, hospital-visitation, game-night and fitness queries were deliberately treated as too weak, irrelevant, outside the useful position band or already served by an existing URL."
   },
   "monetization": {
     "affiliateLinksAdded": 3,
     "program": "Amazon Associates category search links",
     "trackingId": "beautifulmensclub-20",
-    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the shoehorn guide. The lifting-strap and brunch guides are deliberately noncommercial. No price, stock, rating, testing, ownership, warranty or product-performance claim is made."
+    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the necklace guide. The ankle-weight and cooking-fire guides are deliberately noncommercial. No price, stock, rating, testing, ownership, warranty or product-performance claim is made."
   },
   "authority": {
-    "action": "Created a citation-ready brunch run sheet that separates guest and allergen questions, cold and hot holding, egg-dish doneness, two-wave service, clock labels, leftovers and cleanup. It preserves current FoodSafety.gov and USDA boundaries instead of turning an attractive buffet into an uncontrolled holding period.",
-    "cluster": "Style now connects shoehorn selection reciprocally to dress-shoe fit, loafers, dress boots and shoe care. Fitness connects lifting straps to barbell compatibility, wrist wraps, belts and warm-ups. Life connects brunch operations to dinner timing, allergen handoff, zero-proof hosting and food-thermometer practice.",
-    "opportunity": "No speculative outreach target was logged and no outreach, form submission, account creation or contact was performed. The authority gain comes from a reusable service-and-temperature worksheet, current primary sources, explicit evidence boundaries and twelve reciprocal contextual links."
+    "action": "Created a citation-ready cooking-oil fire decision card that separates prevention, a small contained pan-fire response, oven and microwave boundaries, evacuation triggers, 911, extinguisher limits and post-incident documentation using current U.S. Fire Administration guidance.",
+    "cluster": "Style now connects necklace metal verification to wedding bands, watch straps, cufflinks and eyeglasses. Fitness connects ankle-weight assignment to progression logs, exercise substitution, balance practice and return-to-training. Life connects cooking-oil fire response to extinguishers, smoke alarms, escape planning and kitchen closeout.",
+    "opportunity": "No speculative outreach target was logged and no outreach, form submission, account creation or contact was performed. The authority gain comes from a reusable emergency decision card, current primary sources, explicit evidence boundaries and twelve reciprocal contextual links."
   },
-  "diversity": "The batch answers three distinct questions across Style, Fitness and Life: which shoehorn geometry protects the heel without hiding a fit problem, which lifting-strap design fits the exercise and release plan, and how to serve brunch on time without losing allergen or temperature control. The shoehorn and lifting-strap guides are Exploration; the brunch system is Authority-expansion. Search data strengthens crawl paths rather than dictating subjects because its samples remain too weak.",
+  "diversity": "The batch answers three different questions across Style, Fitness and Life: how to verify and fit a chain necklace, whether an ankle weight belongs in a named exercise, and what to do before and during a cooking-oil fire. The necklace and ankle-weight guides are Exploration; the cooking-fire plan is Authority-expansion. Search data strengthens crawl paths rather than dictating subjects because its samples remain too weak.",
   "surfaces": [
     "homepage",
     "Style hub",
@@ -39,30 +39,30 @@
   ],
   "pages": [
     {
-      "slug": "mens-shoehorn-buying-use-guide.html",
-      "title": "Men's Shoehorn Buying and Use Guide: Length, Edge, Handle, Travel and Heel Protection",
+      "slug": "mens-chain-necklace-buying-guide.html",
+      "title": "Men's Chain Necklace Buying Guide: Length, Metal, Link, Clasp and Seller Proof",
       "category": "STYLE",
       "department": "style.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "men's shoehorn buying guide, long handle, travel shoe horn, material, smooth edge and heel counter protection",
+      "searchIntent": "men's chain necklace buying guide length width gold silver stainless steel plated metal link clasp markings seller proof and care",
       "affiliateLinksExpected": 3
     },
     {
-      "slug": "lifting-straps-buying-use-guide.html",
-      "title": "Lifting Straps Buying and Use Guide: Loop, Length, Material, Bar Fit and Release",
+      "slug": "ankle-weights-buying-use-guide.html",
+      "title": "Ankle Weights Buying and Use Guide: Load, Fit, Exercise Assignment and Stop Rules",
       "category": "FITNESS",
       "department": "fitness.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "lifting straps buying guide, lasso loop figure eight length material bar fit deadlift row release and inspection",
+      "searchIntent": "ankle weights buying guide fixed adjustable load fit closure exercise assignment walking strength training inspection and stop rules",
       "affiliateLinksExpected": 0
     },
     {
-      "slug": "brunch-hosting-timing-food-safety-plan.html",
-      "title": "Brunch Hosting Plan: Menu, Timing, Egg Safety, Buffet Control and Cleanup",
+      "slug": "cooking-oil-grease-fire-prevention-response-plan.html",
+      "title": "Cooking-Oil and Grease-Fire Plan: Prevention, Pan Response, Evacuation and Recovery",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "brunch hosting plan, menu timing, eggs, buffet food safety, allergens, hot cold holding, coffee and cleanup",
+      "searchIntent": "cooking oil grease fire what to do pan lid turn off burner never water evacuate call 911 smoke alarm extinguisher kitchen safety plan",
       "affiliateLinksExpected": 0
     }
   ]
