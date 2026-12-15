@@ -1,34 +1,33 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-15",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Intentional image-free editorial layouts. The necklace guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
+    "note": "Intentional image-free editorial layouts. The clipper guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-12-10",
     "window": "2026-11-10 through 2026-12-07",
     "signal": "BeautifulMensClub.com recorded 255 impressions, zero clicks, 0% CTR and average position 19.05. The homepage had 10 impressions at position 3.9; no non-homepage query or page cluster had more than four impressions. Search Console reported 293 submitted and zero indexed sitemap URLs, with no sitemap warnings or errors.",
-    "decision": "No page is labeled Data-led because no query or non-homepage cluster has decision-grade volume. Discovery remains the credible signal: all three unrelated pages are exposed from the homepage, Library and three department hubs, linked back from twelve established guides, and included in the regenerated sitemap and complete inventory.",
-    "ignored": "Four impressions each for the conversation and credit-freeze guides, three for capsule wardrobe, three ambiguous impressions for 'account recovery compliance tools,' and isolated beard, public-Wi-Fi, hospital-visitation, game-night and fitness queries were deliberately treated as too weak, irrelevant, outside the useful position band or already served by an existing URL."
+    "decision": "No page is labeled Data-led because no query or non-homepage cluster has decision-grade volume. The credible signal is discovery: the three unrelated pages are exposed from the homepage, Library and two department hubs, linked back from twelve established guides, and included in the regenerated sitemap and complete inventory.",
+    "ignored": "Four impressions each for the conversation and credit-freeze guides, three for capsule wardrobe, and isolated one-to-three-impression grooming, home, money and fitness queries were deliberately treated as too weak, noisy or already served by an existing URL."
   },
   "monetization": {
     "affiliateLinksAdded": 3,
     "program": "Amazon Associates category search links",
     "trackingId": "beautifulmensclub-20",
-    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the necklace guide. The ankle-weight and cooking-fire guides are deliberately noncommercial. No price, stock, rating, testing, ownership, warranty or product-performance claim is made."
+    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the fingernail-clipper guide. The autopay and tea-service guides are deliberately noncommercial. No price, stock, rating, testing, ownership, warranty or product-performance claim is made."
   },
   "authority": {
-    "action": "Created a citation-ready cooking-oil fire decision card that separates prevention, a small contained pan-fire response, oven and microwave boundaries, evacuation triggers, 911, extinguisher limits and post-incident documentation using current U.S. Fire Administration guidance.",
-    "cluster": "Style now connects necklace metal verification to wedding bands, watch straps, cufflinks and eyeglasses. Fitness connects ankle-weight assignment to progression logs, exercise substitution, balance practice and return-to-training. Life connects cooking-oil fire response to extinguishers, smoke alarms, escape planning and kitchen closeout.",
-    "opportunity": "No speculative outreach target was logged and no outreach, form submission, account creation or contact was performed. The authority gain comes from a reusable emergency decision card, current primary sources, explicit evidence boundaries and twelve reciprocal contextual links."
+    "action": "Created a reusable statement-to-payment control card and exception ledger that separates statement facts, authorization settings, cash-buffer checks, posting verification and failure escalation using current CFPB guidance.",
+    "cluster": "Life now connects credit-card autopay with billing-error records, checking-account fee review, bill-account funding and emergency reserves; hospitality connects tea service with coffee service, zero-proof hosting, brunch timing and dinner-party sequencing; Grooming connects clipper selection with nail care, hand care and foot-tool boundaries.",
+    "opportunity": "No speculative outreach target was logged and no outreach, form submission, account creation or contact was performed. Authority was built on-site through a reusable control asset, primary-source citations and twelve reciprocal contextual links."
   },
-  "diversity": "The batch answers three different questions across Style, Fitness and Life: how to verify and fit a chain necklace, whether an ankle weight belongs in a named exercise, and what to do before and during a cooking-oil fire. The necklace and ankle-weight guides are Exploration; the cooking-fire plan is Authority-expansion. Search data strengthens crawl paths rather than dictating subjects because its samples remain too weak.",
+  "diversity": "The batch answers three different questions across Life and Grooming: how to control credit-card autopay, how to select and maintain a fingernail clipper, and how to serve tea safely and gracefully. Autopay is Authority-expansion; the clipper and tea-service guides are Exploration. No Data-led page was forced from low-volume search samples.",
   "surfaces": [
     "homepage",
-    "Style hub",
-    "Fitness hub",
+    "Grooming hub",
     "Life hub",
     "Library search index",
     "twelve reciprocal related-guide surfaces",
@@ -39,30 +38,30 @@
   ],
   "pages": [
     {
-      "slug": "mens-chain-necklace-buying-guide.html",
-      "title": "Men's Chain Necklace Buying Guide: Length, Metal, Link, Clasp and Seller Proof",
-      "category": "STYLE",
-      "department": "style.html",
-      "portfolioLabel": "Exploration",
-      "searchIntent": "men's chain necklace buying guide length width gold silver stainless steel plated metal link clasp markings seller proof and care",
-      "affiliateLinksExpected": 3
-    },
-    {
-      "slug": "ankle-weights-buying-use-guide.html",
-      "title": "Ankle Weights Buying and Use Guide: Load, Fit, Exercise Assignment and Stop Rules",
-      "category": "FITNESS",
-      "department": "fitness.html",
-      "portfolioLabel": "Exploration",
-      "searchIntent": "ankle weights buying guide fixed adjustable load fit closure exercise assignment walking strength training inspection and stop rules",
-      "affiliateLinksExpected": 0
-    },
-    {
-      "slug": "cooking-oil-grease-fire-prevention-response-plan.html",
-      "title": "Cooking-Oil and Grease-Fire Plan: Prevention, Pan Response, Evacuation and Recovery",
+      "slug": "credit-card-autopay-control-file.html",
+      "title": "Credit-Card Autopay Control File: Choose the Amount, Protect the Cash and Verify the Post",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "cooking oil grease fire what to do pan lid turn off burner never water evacuate call 911 smoke alarm extinguisher kitchen safety plan",
+      "searchIntent": "credit card autopay statement balance minimum payment current balance cash buffer due date verification failed payment checklist",
+      "affiliateLinksExpected": 0
+    },
+    {
+      "slug": "mens-fingernail-clipper-buying-hygiene-guide.html",
+      "title": "Men's Fingernail Clipper Buying and Hygiene Guide: Jaw Fit, Edge Alignment, Cleaning and Stop Rules",
+      "category": "GROOMING",
+      "department": "grooming.html",
+      "portfolioLabel": "Exploration",
+      "searchIntent": "best fingernail clipper buying guide jaw size edge alignment lever grip cleaning hygiene storage nail trimming men",
+      "affiliateLinksExpected": 3
+    },
+    {
+      "slug": "tea-service-for-guests-plan.html",
+      "title": "Tea Service for Guests: A Calm Plan for Choice, Water, Timing, Heat and Cleanup",
+      "category": "LIFE",
+      "department": "life.html",
+      "portfolioLabel": "Exploration",
+      "searchIntent": "how to serve tea to guests tea service plan kettle water temperature caffeine decaf milk allergens timing cleanup",
       "affiliateLinksExpected": 0
     }
   ]

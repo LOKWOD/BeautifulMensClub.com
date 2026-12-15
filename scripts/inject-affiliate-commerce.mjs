@@ -603,6 +603,7 @@ function chooseCatalog(path, text) {
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
   if (normalized === "mens-chain-necklace-buying-guide.html") return catalog.necklaces;
+  if (["credit-card-autopay-control-file.html", "tea-service-for-guests-plan.html"].includes(normalized)) return null;
   if (["ankle-weights-buying-use-guide.html", "cooking-oil-grease-fire-prevention-response-plan.html"].includes(normalized)) return null;
   if (normalized === "mens-shoehorn-buying-use-guide.html") return catalog.shoehorns;
   if (["lifting-straps-buying-use-guide.html", "brunch-hosting-timing-food-safety-plan.html"].includes(normalized)) return null;
@@ -779,7 +780,7 @@ function productsFor(path, text) {
   if (normalized === "toothpaste-buying-guide.html" || normalized === "major-appliance-delivery-installation-checklist.html") return null;
   if (normalized === "identity-theft-recovery-case-file.html" || normalized === "home-treadmill-buying-setup-guide.html") return null;
   if (normalized === "resistance-band-buying-safety-guide.html" || normalized === "home-wifi-security-checklist.html") return null;
-  if (normalized === "mens-fingernail-care-guide.html") return catalog.nailCare;
+  if (normalized === "mens-fingernail-care-guide.html" || normalized === "mens-fingernail-clipper-buying-hygiene-guide.html") return catalog.nailCare;
   if (normalized === "home-blood-pressure-monitor-guide.html" || normalized === "carbon-monoxide-alarm-plan.html") return null;
   if (normalized === "mens-dress-shirt-buying-guide.html") return catalog.dressShirts;
   if (normalized === "credit-freeze-guide.html" || normalized === "how-to-introduce-people.html") return null;
