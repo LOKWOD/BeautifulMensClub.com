@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-15T19:00:54.676Z",
+  "generatedAt": "2026-12-16T18:28:45.072Z",
   "site": "https://beautifulmensclub.com",
   "scope": "All root HTML pages, including Style, Grooming, Fitness, Life, Standards, Library, homepage and support/trust pages.",
-  "pageCount": 330,
+  "pageCount": 333,
   "departmentCounts": {
     "support": 2,
     "standards": 3,
-    "fitness": 54,
-    "life": 142,
+    "fitness": 55,
+    "life": 143,
     "grooming": 49,
-    "style": 78,
+    "style": 79,
     "index": 1,
     "library": 1
   },
-  "libraryPageCount": 322,
-  "sitemapPageCount": 329,
-  "affiliatePlacementCount": 390,
+  "libraryPageCount": 325,
+  "sitemapPageCount": 332,
+  "affiliatePlacementCount": 393,
   "imagePlacementCount": 1,
   "pages": [
     {
@@ -2994,6 +2994,7 @@
           "Balance Training Field Guide: Support, Progression, Practice and Stop Rules",
           "Lifting Straps Buying and Use Guide: Loop, Length, Material, Bar Fit and Release",
           "Ankle Weights Buying and Use Guide: Load, Fit, Exercise Assignment and Stop Rules",
+          "Weight Plate Buying, Compatibility and Storage Guide: Bore, Diameter, Thickness and Load Math",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -5386,6 +5387,45 @@
       ]
     },
     {
+      "slug": "household-lithium-ion-battery-charging-storage-plan.html",
+      "canonical": "https://beautifulmensclub.com/household-lithium-ion-battery-charging-storage-plan.html",
+      "title": "Household Lithium-Ion Battery Charging and Storage Plan: Match, Place, Inspect and Retire — Beautiful Men's Club",
+      "h1": "Household Lithium-Ion Battery Charging and Storage Plan: Match, Place, Inspect and Retire",
+      "department": "life",
+      "angle": "Build a household lithium-ion battery plan with product identity, charger matching, visible charging zones, damage gates, recall checks and a safe recycling handoff.",
+      "searchIntent": "household lithium ion battery charging storage safety plan charger compatibility damage swelling recall power tool vacuum electronics recycling",
+      "published": "2026-12-16",
+      "modified": "2026-12-16",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Build the battery identity ledger",
+          "Match the charger before energizing anything",
+          "Draw the household charge-and-store map",
+          "Use a start, watch and finish routine",
+          "Set a damage, recall and emergency gate",
+          "Retire the battery through a named handoff",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.cpsc.gov/Regulations-Laws--Standards/Voluntary-Standards/Topics/Batteries",
+          "https://www.cpsc.gov/node/65775",
+          "https://www.epa.gov/recycle/used-lithium-ion-batteries",
+          "https://www.fdnysmart.org/be-fdnysmart-when-using-any-devices-powered-by-lithium-ion-batteries/"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-16.mjs"
+      ]
+    },
+    {
       "slug": "household-records-retention-shredding-system.html",
       "canonical": "https://beautifulmensclub.com/household-records-retention-shredding-system.html",
       "title": "Household Records Retention and Shredding System: Keep, Review, Destroy and Prove — Beautiful Men's Club",
@@ -6216,6 +6256,7 @@
           "Save the heel. Control the pull. Run the brunch.",
           "Read the metal. Control the load. Know the fire exit.",
           "Control the payment. Respect the edge. Set the tray.",
+          "Store the knit. Fit the plate. Clear the charger.",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -6528,7 +6569,7 @@
       "title": "Men's Field Library — Beautiful Men's Club",
       "h1": "Find the answer. Get on with your life.",
       "department": "library",
-      "angle": "Search 346 practical men",
+      "angle": "Search 349 practical men",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -6974,7 +7015,11 @@
           "Control the payment. Respect the edge. Set the tray.",
           "Credit-Card Autopay Control File: Choose the Amount, Protect the Cash and Verify the Post",
           "Men's Fingernail Clipper Buying and Hygiene Guide: Jaw Fit, Edge Alignment, Cleaning and Stop Rules",
-          "Tea Service for Guests: A Calm Plan for Choice, Water, Timing, Heat and Cleanup"
+          "Tea Service for Guests: A Calm Plan for Choice, Water, Timing, Heat and Cleanup",
+          "Store the knit. Fit the plate. Clear the charger.",
+          "Men's Knitwear Storage and Clothes-Moth Prevention Guide: Clean, Inspect, Fold and Monitor",
+          "Weight Plate Buying, Compatibility and Storage Guide: Bore, Diameter, Thickness and Load Math",
+          "Household Lithium-Ion Battery Charging and Storage Plan: Match, Place, Inspect and Retire"
         ],
         "citedSources": []
       },
@@ -7164,6 +7209,7 @@
           "Cooking-Oil and Grease-Fire Plan: Prevention, Pan Response, Evacuation and Recovery",
           "Credit-Card Autopay Control File: Choose the Amount, Protect the Cash and Verify the Post",
           "Tea Service for Guests: A Calm Plan for Choice, Water, Timing, Heat and Cleanup",
+          "Household Lithium-Ion Battery Charging and Storage Plan: Match, Place, Inspect and Retire",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -10051,6 +10097,45 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-09-10.mjs"
+      ]
+    },
+    {
+      "slug": "mens-knitwear-storage-clothes-moth-prevention-guide.html",
+      "canonical": "https://beautifulmensclub.com/mens-knitwear-storage-clothes-moth-prevention-guide.html",
+      "title": "Men's Knitwear Storage and Clothes-Moth Prevention Guide: Clean, Inspect, Fold and Monitor — Beautiful Men's Club",
+      "h1": "Men's Knitwear Storage and Clothes-Moth Prevention Guide: Clean, Inspect, Fold and Monitor",
+      "department": "style",
+      "angle": "Store sweaters and vulnerable knitwear by care label, cleaning, condition record, folded support, sealed zones, monitoring and a written pest response.",
+      "searchIntent": "men",
+      "published": "2026-12-16",
+      "modified": "2026-12-16",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Inventory the garment before the storage container",
+          "Clean by the label before closing the season",
+          "Fold with support and choose the storage zone",
+          "Build a monitoring route instead of trusting scent",
+          "Respond to evidence without contaminating the whole closet",
+          "Use any pesticide only within its exact label",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.ftc.gov/business-guidance/resources/clothes-captioning-complying-care-labeling-rule",
+          "https://www.nps.gov/museum/publications/mhi/CHAP5.pdf",
+          "https://home.nps.gov/subjects/museums/upload/MHI_AppK_TextilesObjects.pdf",
+          "https://www.epa.gov/indoor-air-quality-iaq/pesticides-impact-indoor-air-quality"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-16.mjs"
       ]
     },
     {
@@ -14909,6 +14994,7 @@
           "Men's Watch Strap Buying and Replacement Guide: Lug Width, Length, Material and Hardware",
           "Men's Shoehorn Buying and Use Guide: Length, Edge, Handle, Travel and Heel Protection",
           "Men's Chain Necklace Buying Guide: Length, Metal, Link, Clasp and Seller Proof",
+          "Men's Knitwear Storage and Clothes-Moth Prevention Guide: Clean, Inspect, Fold and Monitor",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -15511,6 +15597,62 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-09-08.mjs"
+      ]
+    },
+    {
+      "slug": "weight-plate-buying-compatibility-storage-guide.html",
+      "canonical": "https://beautifulmensclub.com/weight-plate-buying-compatibility-storage-guide.html",
+      "title": "Weight Plate Buying, Compatibility and Storage Guide: Bore, Diameter, Thickness and Load Math — Beautiful Men's Club",
+      "h1": "Weight Plate Buying, Compatibility and Storage Guide: Bore, Diameter, Thickness and Load Math",
+      "department": "fitness",
+      "angle": "Choose weight plates by bar-sleeve interface, diameter, thickness, stated tolerance, loading job, floor rules, storage and an acceptance record.",
+      "searchIntent": "weight plate buying guide olympic standard bumper iron plates bore diameter thickness sleeve fit tolerance load math storage home gym",
+      "published": "2026-12-16",
+      "modified": "2026-12-16",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [
+        {
+          "href": "https://www.amazon.com/s?k=olympic%20bumper%20plates%20pair%2045%20lb&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        },
+        {
+          "href": "https://www.amazon.com/s?k=olympic%20cast%20iron%20weight%20plates%20pair&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        },
+        {
+          "href": "https://www.amazon.com/s?k=olympic%20change%20plates%20fractional%20weight%20plates&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        }
+      ],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Define the loading job before the plate family",
+          "Measure the complete bar-to-plate interface",
+          "Use diameter as a geometry decision",
+          "Read tolerance, material and drop claims separately",
+          "Run an unloaded acceptance and handling test",
+          "Store by capacity, access and inspection",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading",
+          "Useful things. Better reasons."
+        ],
+        "citedSources": [
+          "https://iwf.sport/wp-content/uploads/downloads/2026/10/IWF-TCRR-2026.pdf",
+          "https://iwf.sport/downloads/",
+          "https://www.cpsc.gov/Recalls",
+          "https://www.cpsc.gov/Recalls/2025/PowerBlock-Recalls-Commercial-Pro-100-Weight-Sets-Sold-with-5-lb-Grip-Handles-Due-to-Impact-Injury-Hazard"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-16.mjs"
       ]
     },
     {

@@ -8,6 +8,11 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  weightPlates: [
+    ["olympic bumper plates pair 45 lb", "Full-diameter bumper-plate categories", "Verify exact center-hole diameter, outside diameter, thickness, weight tolerance, insert construction, drop permissions, platform requirements, seller, freight and return terms against the bar and room."],
+    ["olympic cast iron weight plates pair", "Cast-iron and coated iron plate categories", "Compare bore, outside diameter, thickness, grip geometry, coating, corrosion care, sleeve and collar fit, seller, shipping condition and written return terms; iron construction does not establish calibration."],
+    ["olympic change plates fractional weight plates", "Change and fractional plate categories", "Choose the smallest useful matched increment, then verify the exact bore, diameter, thickness, stated tolerance, markings, bar and collar compatibility, storage, seller and return-window inspection."],
+  ],
   necklaces: [
     ["mens sterling silver chain necklace lobster clasp", "Sterling-silver chain necklaces", "Compare the exact length, width, link and clasp, then preserve the sterling representation, responsible-party mark, seller identity, care, repair route and written return terms; color and a marketplace title are not independent metal verification."],
     ["mens gold chain necklace solid plated filled", "Gold, filled and plated chain categories", "Read the complete construction before comparing: solid alloy, gold-filled, overlay and plated claims carry different metal, coating and care meanings. Match length, link, clasp, marks, seller proof and verification route to the real purchase risk."],
@@ -602,6 +607,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "weight-plate-buying-compatibility-storage-guide.html") return catalog.weightPlates;
+  if (["mens-knitwear-storage-clothes-moth-prevention-guide.html", "household-lithium-ion-battery-charging-storage-plan.html"].includes(normalized)) return null;
   if (normalized === "mens-chain-necklace-buying-guide.html") return catalog.necklaces;
   if (["credit-card-autopay-control-file.html", "tea-service-for-guests-plan.html"].includes(normalized)) return null;
   if (["ankle-weights-buying-use-guide.html", "cooking-oil-grease-fire-prevention-response-plan.html"].includes(normalized)) return null;
