@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-16T18:28:45.072Z",
+  "generatedAt": "2026-12-17T18:57:14.080Z",
   "site": "https://beautifulmensclub.com",
   "scope": "All root HTML pages, including Style, Grooming, Fitness, Life, Standards, Library, homepage and support/trust pages.",
-  "pageCount": 333,
+  "pageCount": 336,
   "departmentCounts": {
     "support": 2,
     "standards": 3,
     "fitness": 55,
-    "life": 143,
+    "life": 145,
     "grooming": 49,
-    "style": 79,
+    "style": 80,
     "index": 1,
     "library": 1
   },
-  "libraryPageCount": 325,
-  "sitemapPageCount": 332,
-  "affiliatePlacementCount": 393,
+  "libraryPageCount": 328,
+  "sitemapPageCount": 335,
+  "affiliatePlacementCount": 396,
   "imagePlacementCount": 1,
   "pages": [
     {
@@ -5308,6 +5308,45 @@
       ]
     },
     {
+      "slug": "house-sitter-handoff-checklist.html",
+      "canonical": "https://beautifulmensclub.com/house-sitter-handoff-checklist.html",
+      "title": "House-Sitter Handoff File: Access, Routines, Safety and Return — Beautiful Men's Club",
+      "h1": "House-Sitter Handoff File: Access, Routines, Safety and Return",
+      "department": "life",
+      "angle": "Brief a house sitter with minimum necessary access, dated routines, home-system instructions, emergency thresholds, privacy boundaries and a return closeout.",
+      "searchIntent": "house sitter checklist handoff instructions home access keys alarm wifi emergency contacts utilities routines privacy return",
+      "published": "2026-12-17",
+      "modified": "2026-12-17",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Write the engagement before the access list",
+          "Issue minimum necessary access",
+          "Convert the house into a routine clock",
+          "Draw the home systems and emergency map",
+          "Set privacy, camera and information boundaries",
+          "Rehearse once, then close every credential",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.ready.gov/plan",
+          "https://www.ready.gov/kit",
+          "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network",
+          "https://www.cpsc.gov/Recalls"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-17.mjs"
+      ]
+    },
+    {
       "slug": "household-food-recall-response-file.html",
       "canonical": "https://beautifulmensclub.com/household-food-recall-response-file.html",
       "title": "Household Food-Recall Response File: Match, Isolate, Act and Close — Beautiful Men's Club",
@@ -5749,6 +5788,45 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-09-21.mjs"
+      ]
+    },
+    {
+      "slug": "how-to-end-a-conversation-gracefully.html",
+      "canonical": "https://beautifulmensclub.com/how-to-end-a-conversation-gracefully.html",
+      "title": "How to End a Conversation Gracefully: Read the Moment, Say the Line, Make the Exit — Beautiful Men's Club",
+      "h1": "How to End a Conversation Gracefully: Read the Moment, Say the Line, Make the Exit",
+      "department": "life",
+      "angle": "End conversations with a clear signal, a true reason, a specific closing line, an optional handoff and a physical exit that matches the words.",
+      "searchIntent": "how to end a conversation gracefully networking party office phone date exit line introduce people leave politely",
+      "published": "2026-12-17",
+      "modified": "2026-12-17",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Recognize a finished exchange",
+          "Use a four-part closing line",
+          "Choose the line for the setting",
+          "Make a real handoff, not a human parking move",
+          "Let the body complete the sentence",
+          "Know when grace means leaving immediately",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://emilypost.com/advice/the-art-of-listening",
+          "https://www.toastmasters.org/magazine/magazine-issues/2024/july/strengthen-your-conversation-skills",
+          "https://www.eeoc.gov/questions-and-answers-employees-harassment-work",
+          "https://rainn.org/strategies-to-reduce-risk-increase-safety/safety-planning-for-survivors-of-assault-harassment-stalking/"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-17.mjs"
       ]
     },
     {
@@ -6257,6 +6335,7 @@
           "Read the metal. Control the load. Know the fire exit.",
           "Control the payment. Respect the edge. Set the tray.",
           "Store the knit. Fit the plate. Clear the charger.",
+          "Fit the neck. Brief the house. Leave cleanly.",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -6569,7 +6648,7 @@
       "title": "Men's Field Library — Beautiful Men's Club",
       "h1": "Find the answer. Get on with your life.",
       "department": "library",
-      "angle": "Search 349 practical men",
+      "angle": "Search 352 practical men",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -7019,7 +7098,11 @@
           "Store the knit. Fit the plate. Clear the charger.",
           "Men's Knitwear Storage and Clothes-Moth Prevention Guide: Clean, Inspect, Fold and Monitor",
           "Weight Plate Buying, Compatibility and Storage Guide: Bore, Diameter, Thickness and Load Math",
-          "Household Lithium-Ion Battery Charging and Storage Plan: Match, Place, Inspect and Retire"
+          "Household Lithium-Ion Battery Charging and Storage Plan: Match, Place, Inspect and Retire",
+          "Fit the neck. Brief the house. Leave cleanly.",
+          "Men's Turtleneck Buying and Fit Guide: Neck, Layer, Fiber and Care",
+          "House-Sitter Handoff File: Access, Routines, Safety and Return",
+          "How to End a Conversation Gracefully: Read the Moment, Say the Line, Make the Exit"
         ],
         "citedSources": []
       },
@@ -7210,6 +7293,8 @@
           "Credit-Card Autopay Control File: Choose the Amount, Protect the Cash and Verify the Post",
           "Tea Service for Guests: A Calm Plan for Choice, Water, Timing, Heat and Cleanup",
           "Household Lithium-Ion Battery Charging and Storage Plan: Match, Place, Inspect and Retire",
+          "House-Sitter Handoff File: Access, Routines, Safety and Return",
+          "How to End a Conversation Gracefully: Read the Moment, Say the Line, Make the Exit",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -12038,6 +12123,62 @@
       ]
     },
     {
+      "slug": "mens-turtleneck-buying-fit-guide.html",
+      "canonical": "https://beautifulmensclub.com/mens-turtleneck-buying-fit-guide.html",
+      "title": "Men's Turtleneck Buying and Fit Guide: Neck, Layer, Fiber and Care — Beautiful Men's Club",
+      "h1": "Men's Turtleneck Buying and Fit Guide: Neck, Layer, Fiber and Care",
+      "department": "style",
+      "angle": "Choose a men’s turtleneck by collar geometry, face and neck comfort, layer fit, fiber label, knit construction, care and a controlled try-on.",
+      "searchIntent": "men",
+      "published": "2026-12-17",
+      "modified": "2026-12-17",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [
+        {
+          "href": "https://www.amazon.com/s?k=mens%20cotton%20turtleneck%20long%20sleeve&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        },
+        {
+          "href": "https://www.amazon.com/s?k=mens%20merino%20wool%20turtleneck%20sweater&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        },
+        {
+          "href": "https://www.amazon.com/s?k=mens%20mock%20neck%20sweater%20long%20sleeve&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        }
+      ],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Name the collar you actually want",
+          "Fit the neck before admiring the color",
+          "Decide whether it is a base, knit or jacket layer",
+          "Read fiber, knit and opacity as separate facts",
+          "Use the care label as a cost and time specification",
+          "Run a clean return-window acceptance check",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading",
+          "Useful things. Better reasons."
+        ],
+        "citedSources": [
+          "https://www.ftc.gov/news-events/topics/tools-consumers/apparel-labeling",
+          "https://www.ftc.gov/business-guidance/resources/clothes-captioning-complying-care-labeling-rule",
+          "https://www.ftc.gov/legal-library/browse/rules/textile-fiber-rule",
+          "https://www.cpsc.gov/Recalls"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-17.mjs"
+      ]
+    },
+    {
       "slug": "mens-umbrella-buying-guide.html",
       "canonical": "https://beautifulmensclub.com/mens-umbrella-buying-guide.html",
       "title": "Men’s Umbrella Buying Guide: Canopy, Frame, Handle and Carry — Beautiful Men's Club",
@@ -14995,6 +15136,7 @@
           "Men's Shoehorn Buying and Use Guide: Length, Edge, Handle, Travel and Heel Protection",
           "Men's Chain Necklace Buying Guide: Length, Metal, Link, Clasp and Seller Proof",
           "Men's Knitwear Storage and Clothes-Moth Prevention Guide: Clean, Inspect, Fold and Monitor",
+          "Men's Turtleneck Buying and Fit Guide: Neck, Layer, Fiber and Care",
           "Useful things. Better reasons."
         ],
         "citedSources": []

@@ -8,6 +8,11 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  turtlenecks: [
+    ["mens cotton turtleneck long sleeve", "Cotton and cotton-blend turtlenecks", "Compare exact finished neck, shoulder, chest, sleeve and body measurements, full fiber percentages, knit and opacity, sewn-in care, seller and written return terms against the intended base or jacket layer."],
+    ["mens merino wool turtleneck sweater", "Wool and merino-wool turtlenecks", "Verify the exact wool percentage and complete blend, collar geometry, garment measurements, knit weight when stated, skin response, care label, seller and clean indoor return-window trial; a fiber name does not prove comfort or warmth."],
+    ["mens mock neck sweater long sleeve", "Mock-neck and funnel-neck knits", "Measure actual collar height and opening rather than relying on the category name, then compare torso and sleeve fit, full fiber disclosure, construction, care, seller and return terms with the complete outfit."],
+  ],
   weightPlates: [
     ["olympic bumper plates pair 45 lb", "Full-diameter bumper-plate categories", "Verify exact center-hole diameter, outside diameter, thickness, weight tolerance, insert construction, drop permissions, platform requirements, seller, freight and return terms against the bar and room."],
     ["olympic cast iron weight plates pair", "Cast-iron and coated iron plate categories", "Compare bore, outside diameter, thickness, grip geometry, coating, corrosion care, sleeve and collar fit, seller, shipping condition and written return terms; iron construction does not establish calibration."],
@@ -607,6 +612,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "mens-turtleneck-buying-fit-guide.html") return catalog.turtlenecks;
+  if (["house-sitter-handoff-checklist.html", "how-to-end-a-conversation-gracefully.html"].includes(normalized)) return null;
   if (normalized === "weight-plate-buying-compatibility-storage-guide.html") return catalog.weightPlates;
   if (["mens-knitwear-storage-clothes-moth-prevention-guide.html", "household-lithium-ion-battery-charging-storage-plan.html"].includes(normalized)) return null;
   if (normalized === "mens-chain-necklace-buying-guide.html") return catalog.necklaces;
