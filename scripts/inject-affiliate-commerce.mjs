@@ -8,6 +8,11 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  stainlessSteelSkillets: [
+    ["10 inch stainless steel skillet induction", "10-inch stainless-steel skillets", "Compare the exact rim diameter, flat cooking surface, total and helper-handle geometry, construction disclosure, lid inclusion, oven and dishwasher limits, cooktop compatibility, seller and written return terms."],
+    ["12 inch stainless steel frying pan induction helper handle", "12-inch stainless-steel skillets", "Verify the measured cooking surface and base fit the burner and storage, then compare loaded handling, helper handle, layer construction, lid fit, heat limits, care, seller and return-window inspection."],
+    ["stainless steel skillet with lid induction", "Stainless-steel skillets with lids", "Confirm the exact pan-and-lid combination, vent and knob construction, oven limits for every component, induction statement, flat base, handle attachment, replacement support, seller and return terms."],
+  ],
   turtlenecks: [
     ["mens cotton turtleneck long sleeve", "Cotton and cotton-blend turtlenecks", "Compare exact finished neck, shoulder, chest, sleeve and body measurements, full fiber percentages, knit and opacity, sewn-in care, seller and written return terms against the intended base or jacket layer."],
     ["mens merino wool turtleneck sweater", "Wool and merino-wool turtlenecks", "Verify the exact wool percentage and complete blend, collar geometry, garment measurements, knit weight when stated, skin response, care label, seller and clean indoor return-window trial; a fiber name does not prove comfort or warmth."],
@@ -612,6 +617,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "stainless-steel-skillet-buying-use-guide.html") return catalog.stainlessSteelSkillets;
+  if (normalized === "home-gym-measurement-clearance-planner.html" || normalized === "gift-wrapping-present-handoff-guide.html") return null;
   if (normalized === "mens-turtleneck-buying-fit-guide.html") return catalog.turtlenecks;
   if (["house-sitter-handoff-checklist.html", "how-to-end-a-conversation-gracefully.html"].includes(normalized)) return null;
   if (normalized === "weight-plate-buying-compatibility-storage-guide.html") return catalog.weightPlates;
