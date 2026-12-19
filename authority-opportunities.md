@@ -1,5 +1,12 @@
 # Authority opportunities
 
+## 2026-12-19 — Body-weight measurement record and household chemical handoff
+
+Published a citation-ready body-weight measurement and scale acceptance record that separates capacity, displayed increment, repeatability, placement, measurement conditions, consumer body-composition estimates, privacy and clinician handoff. Its seven-reading return-window check is explicitly a consumer repeatability screen—not accredited calibration, a legal-for-trade tolerance or a medical conclusion. The same batch adds an original household chore-ownership system with original-container, label, no-mixing and exception-handoff controls. Reciprocal contextual links strengthen the fitness-measurement, tie-and-collar, and household-operations clusters.
+
+- **NIDDK health-information team** — https://www.niddk.nih.gov/contact-us — Asset match: the scale guide connects a transparent raw-reading trend record and clinician handoff to NIDDK's current Body Weight Planner and its scope limits without turning the planning tool into a diagnosis or prescription. Honest angle: invite factual correction of the measurement boundaries and ask whether the free independent record could complement public weight-management education; disclose the exact-category affiliate links and never imply NIDDK review or endorsement. No outreach sent.
+- **EPA Safer Choice program** — https://www.epa.gov/saferchoice/forms/contact-us-about-safer-choice — Asset match: the household system explains the voluntary Safer Choice label in a secured original-container supply station while preserving product directions, no-mixing rules and an explicit exception route. Honest angle: invite correction of the program description and ask whether the free independent handoff could complement household product-safety education; never imply EPA approval of the guide or request a reciprocal link. No outreach sent.
+
 ## 2026-12-07 — Winter-tire changeover and four-corner fitment record
 
 - **NHTSA TireWise consumer-information team** — https://www.nhtsa.gov/about-nhtsa/contact-us — Asset match: the source-linked changeover record converts the vehicle placard, cold-pressure, tread, DOT Tire Identification Number, aging, damage, recall and post-installation checks into one neutral four-position handoff. Honest angle: invite a factual review and ask whether the free record could complement TireWise consumer education; disclose the independent publisher and never imply NHTSA approval or certification. No outreach sent.

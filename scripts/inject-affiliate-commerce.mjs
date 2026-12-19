@@ -8,6 +8,11 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  bodyWeightScales: [
+    ["digital body weight scale basic large display", "Basic digital body-weight scales", "Compare exact capacity, displayed increment, platform size, hard-floor requirements, power and battery access, unit control, readability, seller and written return terms. A finer display is not proof of better accuracy."],
+    ["high capacity body weight scale wide platform", "Wide-platform and higher-capacity scales", "Verify the stated capacity, platform dimensions, low-step geometry, edge stability, display position, floor requirements, battery access, seller and return-window repeatability check for the intended user."],
+    ["bluetooth smart body weight scale weight only", "Connected body-weight scales", "Decide whether automatic logging is worth account, app, wireless, privacy and support dependencies; verify weight-only mode, user assignment, export or deletion route, power, seller and written return terms."],
+  ],
   stainlessSteelSkillets: [
     ["10 inch stainless steel skillet induction", "10-inch stainless-steel skillets", "Compare the exact rim diameter, flat cooking surface, total and helper-handle geometry, construction disclosure, lid inclusion, oven and dishwasher limits, cooktop compatibility, seller and written return terms."],
     ["12 inch stainless steel frying pan induction helper handle", "12-inch stainless-steel skillets", "Verify the measured cooking surface and base fit the burner and storage, then compare loaded handling, helper handle, layer construction, lid fit, heat limits, care, seller and return-window inspection."],
@@ -617,6 +622,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "body-weight-scale-buying-measurement-guide.html") return catalog.bodyWeightScales;
+  if (["mens-tie-knot-selection-fit-guide.html", "household-chore-ownership-handoff-system.html"].includes(normalized)) return null;
   if (normalized === "stainless-steel-skillet-buying-use-guide.html") return catalog.stainlessSteelSkillets;
   if (normalized === "home-gym-measurement-clearance-planner.html" || normalized === "gift-wrapping-present-handoff-guide.html") return null;
   if (normalized === "mens-turtleneck-buying-fit-guide.html") return catalog.turtlenecks;
