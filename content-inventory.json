@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-19T18:52:41.002Z",
+  "generatedAt": "2026-12-20T18:59:26.783Z",
   "site": "https://beautifulmensclub.com",
   "scope": "All root HTML pages, including Style, Grooming, Fitness, Life, Standards, Library, homepage and support/trust pages.",
-  "pageCount": 342,
+  "pageCount": 345,
   "departmentCounts": {
     "support": 2,
     "standards": 3,
     "fitness": 57,
-    "life": 148,
+    "life": 150,
     "grooming": 49,
-    "style": 81,
+    "style": 82,
     "index": 1,
     "library": 1
   },
-  "libraryPageCount": 334,
-  "sitemapPageCount": 341,
-  "affiliatePlacementCount": 402,
+  "libraryPageCount": 337,
+  "sitemapPageCount": 344,
+  "affiliatePlacementCount": 405,
   "imagePlacementCount": 1,
   "pages": [
     {
@@ -1035,6 +1035,7 @@
           "Plan laundry and the return",
           "The working checklist",
           "Frequently asked questions",
+          "Related guide",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -3651,6 +3652,47 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-12-05.mjs"
+      ]
+    },
+    {
+      "slug": "guest-wifi-access-home-network-handoff-plan.html",
+      "canonical": "https://beautifulmensclub.com/guest-wifi-access-home-network-handoff-plan.html",
+      "title": "Guest Wi-Fi Access and Home Network Handoff Plan: Separate, Share, Rotate and Revoke — Beautiful Men's Club",
+      "h1": "Guest Wi-Fi Access and Home Network Handoff Plan: Separate, Share, Rotate and Revoke",
+      "department": "life",
+      "angle": "Commission guest Wi-Fi with a separate credential, documented isolation, safe handoff card, access window, revocation test and incident record.",
+      "searchIntent": "guest wifi network setup home router password handoff separate guest network WPA3 WPA2 device isolation access card rotate revoke house sitter visitors",
+      "published": "2026-12-20",
+      "modified": "2026-12-20",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Define the guest job before opening router controls",
+          "Record the router and administration boundary",
+          "Create a genuinely separate guest network",
+          "Set encryption and a shareable credential",
+          "Write the guest access card",
+          "Commission the boundary with a guest device",
+          "Rotate, revoke and close the visit",
+          "Use a five-fact incident handoff",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network",
+          "https://www.cisa.gov/sites/default/files/2024-08/Federal-Mobile-Workplace-Security_508_2024-08-14.pdf",
+          "https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8425A.pdf",
+          "https://www.nist.gov/blogs/cybersecurity-insights/telework-security-basics"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-20.mjs"
       ]
     },
     {
@@ -6517,6 +6559,7 @@
           "Fit the neck. Brief the house. Leave cleanly.",
           "Choose the pan. Measure the room. Finish the gift.",
           "Set the knot. Trust the trend. Own the handoff.",
+          "Match the power. Separate the guests. Mark the hem.",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -6829,7 +6872,7 @@
       "title": "Men's Field Library — Beautiful Men's Club",
       "h1": "Find the answer. Get on with your life.",
       "department": "library",
-      "angle": "Search 358 practical men",
+      "angle": "Search 361 practical men",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -7291,7 +7334,11 @@
           "Set the knot. Trust the trend. Own the handoff.",
           "Men's Tie-Knot Selection and Fit Guide: Collar, Fabric, Scale and Dimple",
           "Body-Weight Scale Buying and Measurement Guide: Capacity, Repeatability, Privacy and Trends",
-          "Household Chore Ownership and Handoff System: Standards, Triggers, Supplies and Closure"
+          "Household Chore Ownership and Handoff System: Standards, Triggers, Supplies and Closure",
+          "Match the power. Separate the guests. Mark the hem.",
+          "Travel Plug Adapter and Voltage Compatibility Guide: Plug, Input, Power and Flight Pack",
+          "Guest Wi-Fi Access and Home Network Handoff Plan: Separate, Share, Rotate and Revoke",
+          "Men's Trouser Hem and Break Guide: Shoe Pairing, Cuffs and a Tailor Brief"
         ],
         "citedSources": []
       },
@@ -7487,6 +7534,8 @@
           "Stainless-Steel Skillet Buying and Use Guide: Size, Construction, Handle, Cooktop and Care",
           "Gift-Wrapping and Present-Handoff Guide: Measure, Protect, Label and Deliver",
           "Household Chore Ownership and Handoff System: Standards, Triggers, Supplies and Closure",
+          "Travel Plug Adapter and Voltage Compatibility Guide: Plug, Input, Power and Flight Pack",
+          "Guest Wi-Fi Access and Home Network Handoff Plan: Separate, Share, Rotate and Revoke",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -12354,6 +12403,46 @@
       ]
     },
     {
+      "slug": "mens-trouser-hem-break-tailor-brief-guide.html",
+      "canonical": "https://beautifulmensclub.com/mens-trouser-hem-break-tailor-brief-guide.html",
+      "title": "Men's Trouser Hem and Break Guide: Shoe Pairing, Cuffs and a Tailor Brief — Beautiful Men's Club",
+      "h1": "Men's Trouser Hem and Break Guide: Shoe Pairing, Cuffs and a Tailor Brief",
+      "department": "style",
+      "angle": "Choose a trouser hem by silhouette, rise, opening, fabric and shoes, then pin both legs and hand a tailor a measurable alteration brief.",
+      "searchIntent": "mens trouser hem break guide no break slight break full break cuff turn up tailor alteration pants length dress shoes loafers measurements",
+      "published": "2026-12-20",
+      "modified": "2026-12-20",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Finish the upper fit before choosing length",
+          "Bring the shoe set, not one convenient pair",
+          "Choose the break as a visual result",
+          "Decide plain hem, cuff and front-to-back angle",
+          "Pin both legs and test real movement",
+          "Write the tailor brief before cutting",
+          "Run the finished-garment acceptance check",
+          "Keep one hem record for future purchases",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.ftc.gov/business-guidance/resources/clothes-captioning-complying-care-labeling-rule",
+          "https://www.ftc.gov/news-events/topics/tools-consumers/apparel-labeling",
+          "https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-20.mjs"
+      ]
+    },
+    {
       "slug": "mens-turtleneck-buying-fit-guide.html",
       "canonical": "https://beautifulmensclub.com/mens-turtleneck-buying-fit-guide.html",
       "title": "Men's Turtleneck Buying and Fit Guide: Neck, Layer, Fiber and Care — Beautiful Men's Club",
@@ -15425,6 +15514,7 @@
           "Men's Knitwear Storage and Clothes-Moth Prevention Guide: Clean, Inspect, Fold and Monitor",
           "Men's Turtleneck Buying and Fit Guide: Neck, Layer, Fiber and Care",
           "Men's Tie-Knot Selection and Fit Guide: Collar, Fabric, Scale and Dimple",
+          "Men's Trouser Hem and Break Guide: Shoe Pairing, Cuffs and a Tailor Brief",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -15673,6 +15763,63 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-11-24.mjs"
+      ]
+    },
+    {
+      "slug": "travel-plug-adapter-voltage-compatibility-guide.html",
+      "canonical": "https://beautifulmensclub.com/travel-plug-adapter-voltage-compatibility-guide.html",
+      "title": "Travel Plug Adapter and Voltage Compatibility Guide: Plug, Input, Power and Flight Pack — Beautiful Men's Club",
+      "h1": "Travel Plug Adapter and Voltage Compatibility Guide: Plug, Input, Power and Flight Pack",
+      "department": "life",
+      "angle": "Choose travel-power gear by destination socket, device input, grounding, wattage and flight rules, then test the complete charging pack before departure.",
+      "searchIntent": "travel plug adapter buying guide voltage converter dual voltage usb c charger input label plug type grounded adapter power bank flight carry on",
+      "published": "2026-12-20",
+      "modified": "2026-12-20",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [
+        {
+          "href": "https://www.amazon.com/s?k=international%20travel%20plug%20adapter%20grounded%20type%20c%20g%20i&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        },
+        {
+          "href": "https://www.amazon.com/s?k=usb%20c%20travel%20charger%20100%20240v%20multiple%20port&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        },
+        {
+          "href": "https://www.amazon.com/s?k=travel%20voltage%20converter%20transformer%20high%20wattage&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        }
+      ],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Start with the device label, not the destination",
+          "Separate the four power jobs",
+          "Build the destination power card",
+          "Match load, ports, cables and heat",
+          "Treat earthing, polarity and socket retention as real constraints",
+          "Pack batteries under the current flight rules",
+          "Run a return-window commissioning test",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading",
+          "Useful things. Better reasons."
+        ],
+        "citedSources": [
+          "https://webstore.iec.ch/en/publication/31112",
+          "https://www.iec.ch/world-plugs",
+          "https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries",
+          "https://www.cpsc.gov/Recalls"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-20.mjs"
       ]
     },
     {

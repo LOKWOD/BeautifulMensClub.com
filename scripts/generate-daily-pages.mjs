@@ -87,12 +87,19 @@ function upsertReciprocalLink({ source, href, title }) {
   const full = join(root, source);
   let html = readFileSync(full, "utf8");
   const marker = `data-bmc-reciprocal="${esc(href)}"`;
+  const existingSection = new RegExp(`<section\\s+class="article-section bmc-reciprocal"\\s+${marker.replace(/[.*+?^${}()|[\\]\\]/g, "\\$&")}[^>]*>[\\s\\S]*?<\\/section>`, "g");
   const existing = new RegExp(`<a\\s+${marker.replace(/[.*+?^${}()|[\\]\\]/g, "\\$&")}[^>]*>[\\s\\S]*?<\\/a>`, "g");
-  html = html.replace(existing, "");
+  html = html.replace(existingSection, "").replace(existing, "");
   const card = `<a ${marker} href="${esc(href)}"><span>RELATED GUIDE</span><b>${esc(title)}</b></a>`;
   const target = '<div class="daily-related-grid">';
-  if (!html.includes(target)) throw new Error(`Missing related-guide surface in ${source}`);
-  html = html.replace(target, `${target}${card}`);
+  if (html.includes(target)) {
+    html = html.replace(target, `${target}${card}`);
+  } else if (html.includes("</article>")) {
+    const fallback = `<section class="article-section bmc-reciprocal" ${marker}><h2>Related guide</h2><p><a href="${esc(href)}"><strong>${esc(title)}</strong></a></p></section>`;
+    html = html.replace("</article>", `${fallback}</article>`);
+  } else {
+    throw new Error(`Missing article surface in ${source}`);
+  }
   writeFileSync(full, html);
 }
 

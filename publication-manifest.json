@@ -1,34 +1,33 @@
 {
-  "generatedAt": "2026-12-19",
+  "generatedAt": "2026-12-20",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Intentional image-free editorial layouts. The body-weight scale guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
+    "note": "Intentional image-free editorial layouts. The travel-power guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-12-16",
     "window": "2026-11-16 through 2026-12-13",
-    "signal": "BeautifulMensClub.com recorded eight impressions, zero clicks, 0% CTR and average position 5.75. Search Console returned no query rows. The homepage had seven impressions; every listed guide had only one to four impressions. The submitted sitemap showed 293 submitted and zero indexed URLs with no warnings or errors.",
-    "decision": "No page is labeled Data-led because there is no decision-grade query or page-cluster evidence. The credible discovery signal shaped distribution instead: all three pages are exposed from the homepage, Library and three department hubs, connected by twelve reciprocal contextual links, and added to the regenerated sitemap and complete inventory.",
-    "ignored": "Four impressions each for confident-conversation and first-date-style, plus isolated one-impression finance, safety, hospitality, fitness and socks URLs, were deliberately ignored as too small, mixed or already served to redirect the editorial portfolio."
+    "signal": "BeautifulMensClub.com recorded eight impressions, zero clicks, 0% CTR and average position 5.75. Search Console returned no query rows. The homepage had seven impressions; every listed guide had only one to four impressions. The submitted sitemap reported 293 submitted and zero indexed URLs with no warnings or errors.",
+    "decision": "The property-level discovery collapse, not a tiny query, shaped the Data-led role: the high-intent travel-power guide is linked from the homepage, Library, Life hub and four established travel, packing, battery and recovery pages. All three pages receive the same hub, sitemap, inventory and reciprocal-link treatment so none is isolated.",
+    "ignored": "Four impressions each for confident-conversation and first-date-style, plus isolated one-impression finance, safety, hospitality, fitness and socks URLs, were deliberately ignored as too small, mixed or already served to justify another page in those query families."
   },
   "monetization": {
     "affiliateLinksAdded": 3,
     "program": "Amazon Associates category search links",
     "trackingId": "beautifulmensclub-20",
-    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the body-weight scale guide. The tie-knot and household-handoff guides are noncommercial. No price, stock, rating, testing, ownership, warranty, accuracy or health-outcome claim is made."
+    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the travel-power guide. The guest-network and trouser-hemming guides are noncommercial. No price, stock, rating, testing, ownership, certification, safety or compatibility claim is made."
   },
   "authority": {
-    "action": "Created a citation-ready body-weight measurement and scale acceptance record that separates capacity, displayed increment, repeatability, placement, measurement conditions, body-composition estimates, privacy and clinician handoff. It includes a seven-reading return-window check and a trend log without treating a home device as calibrated medical or legal-for-trade equipment.",
-    "cluster": "Fitness measurement now connects scales with blood-pressure monitoring, fitness trackers, grip measurement and training records. Style connects knot geometry to tie construction, shirt collars, suit proportion and tie bars. Life connects chore ownership with kitchen closing, pantry rotation, entryway resets and house-sitter handoffs through twelve reciprocal links.",
-    "opportunity": "Two qualified correction-first opportunities are logged in authority-opportunities.md: NIDDK for the measurement-boundary asset and EPA Safer Choice for the household chemical-handoff section. No email, form, comment, account, call or submission was sent."
+    "action": "Created a citation-ready guest Wi-Fi commissioning and handoff record that separates the guest credential from router administration, maps device isolation and local-access behavior, records encryption and update status, tests onboarding and revocation, and provides a clean incident handoff without publishing the primary-network or administrator secrets.",
+    "cluster": "Home-network authority now connects the established Wi-Fi security checklist with guest access, houseguest, overnight-guest and house-sitter handoffs. Travel-power planning connects carry-on packing, toiletry packing, lithium-battery control and digital recovery. Style connects trouser fit, suit alterations, dress-shoe fit and garment measurement through twelve reciprocal links.",
+    "opportunity": "Two qualified correction-first opportunities are logged in authority-opportunities.md: the FTC consumer-security team for the guest-network handoff and CISA Secure Our World for the segmentation and visitor-access record. No email, form, comment, account, call or submission was sent."
   },
-  "diversity": "The batch answers three unrelated reader questions across Style, Fitness and Life in three formats: a proportion-led dressing method, a high-intent buying and measurement protocol, and an operating system for recurring household work. The scale guide is Authority-expansion; the tie-knot and household-handoff guides are Exploration. No Data-led page was forced from eight impressions and no query rows.",
+  "diversity": "The batch answers three unrelated questions across Life and Style in three different formats: a high-intent electrical compatibility and packing decision tree, a cybersecurity commissioning record, and a visual fitting and tailor-handoff brief. Travel power is Data-led from the property-level crawl signal, guest Wi-Fi is Authority-expansion, and trouser hemming is Exploration. No thin four-impression query was promoted into a topic mandate.",
   "surfaces": [
     "homepage",
     "Style hub",
-    "Fitness hub",
     "Life hub",
     "Library search index",
     "twelve reciprocal related-guide surfaces",
@@ -40,30 +39,30 @@
   ],
   "pages": [
     {
-      "slug": "mens-tie-knot-selection-fit-guide.html",
-      "title": "Men's Tie-Knot Selection and Fit Guide: Collar, Fabric, Scale and Dimple",
-      "category": "STYLE",
-      "department": "style.html",
-      "portfolioLabel": "Exploration",
-      "searchIntent": "best tie knot for shirt collar four in hand half windsor full windsor tie length dimple fabric width proportion guide",
-      "affiliateLinksExpected": 0
-    },
-    {
-      "slug": "body-weight-scale-buying-measurement-guide.html",
-      "title": "Body-Weight Scale Buying and Measurement Guide: Capacity, Repeatability, Privacy and Trends",
-      "category": "FITNESS",
-      "department": "fitness.html",
-      "portfolioLabel": "Authority-expansion",
-      "searchIntent": "best bathroom body weight scale buying guide capacity accuracy repeatability hard floor smart scale privacy body composition trend log",
+      "slug": "travel-plug-adapter-voltage-compatibility-guide.html",
+      "title": "Travel Plug Adapter and Voltage Compatibility Guide: Plug, Input, Power and Flight Pack",
+      "category": "LIFE",
+      "department": "life.html",
+      "portfolioLabel": "Data-led",
+      "searchIntent": "travel plug adapter buying guide voltage converter dual voltage usb c charger input label plug type grounded adapter power bank flight carry on",
       "affiliateLinksExpected": 3
     },
     {
-      "slug": "household-chore-ownership-handoff-system.html",
-      "title": "Household Chore Ownership and Handoff System: Standards, Triggers, Supplies and Closure",
+      "slug": "guest-wifi-access-home-network-handoff-plan.html",
+      "title": "Guest Wi-Fi Access and Home Network Handoff Plan: Separate, Share, Rotate and Revoke",
       "category": "LIFE",
       "department": "life.html",
+      "portfolioLabel": "Authority-expansion",
+      "searchIntent": "guest wifi network setup home router password handoff separate guest network WPA3 WPA2 device isolation access card rotate revoke house sitter visitors",
+      "affiliateLinksExpected": 0
+    },
+    {
+      "slug": "mens-trouser-hem-break-tailor-brief-guide.html",
+      "title": "Men's Trouser Hem and Break Guide: Shoe Pairing, Cuffs and a Tailor Brief",
+      "category": "STYLE",
+      "department": "style.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "household chore schedule for adults chore ownership division cleaning routine handoff checklist standards supplies recurring task system",
+      "searchIntent": "mens trouser hem break guide no break slight break full break cuff turn up tailor alteration pants length dress shoes loafers measurements",
       "affiliateLinksExpected": 0
     }
   ]

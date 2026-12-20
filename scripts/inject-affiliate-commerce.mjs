@@ -533,6 +533,11 @@ const catalog = {
     ["dual voltage travel garment steamer", "Travel garment steamers", "Verify dual voltage on the exact model; a plug adapter alone does not convert voltage."],
     ["standing garment steamer clothes", "Standing garment steamers", "Compare base stability, hose reach, tank handling, parts support and the space it occupies."],
   ],
+  travelPower: [
+    ["international travel plug adapter grounded type c g i", "Destination-matched travel plug adapters", "Verify the exact destination plug and socket, current and input limits, grounding path, retention, label, instructions, certification evidence, seller and written return terms. An adapter changes the plug interface; it does not convert voltage or frequency."],
+    ["usb c travel charger 100 240v multiple port", "International-input USB-C chargers", "Confirm the exact 100-240 V input label, per-port and shared output, cable requirements, grounded or polarized needs, certification evidence, recall status, seller and return terms. A multiport total is not the output available to every port at once."],
+    ["travel voltage converter transformer high wattage", "Voltage converters and transformers", "Consider this category only when an exact appliance and destination require conversion. Verify continuous and startup load, waveform, frequency and grounding limits, ventilation, instructions, seller and returns; do not infer compatibility from a wattage headline."],
+  ],
   style: [
     ["mens wooden suit hangers wide shoulder", "Wooden hangers", "Use fewer, sturdier hangers that support jackets and keep shirts from collapsing."],
     ["garment steamer travel handheld", "Handheld garment steamer", "A fast answer for wrinkles when the ironing board is not coming out."],
@@ -622,6 +627,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "travel-plug-adapter-voltage-compatibility-guide.html") return catalog.travelPower;
+  if (["guest-wifi-access-home-network-handoff-plan.html", "mens-trouser-hem-break-tailor-brief-guide.html"].includes(normalized)) return null;
   if (normalized === "body-weight-scale-buying-measurement-guide.html") return catalog.bodyWeightScales;
   if (["mens-tie-knot-selection-fit-guide.html", "household-chore-ownership-handoff-system.html"].includes(normalized)) return null;
   if (normalized === "stainless-steel-skillet-buying-use-guide.html") return catalog.stainlessSteelSkillets;
