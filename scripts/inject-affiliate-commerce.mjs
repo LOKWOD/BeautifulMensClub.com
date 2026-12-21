@@ -268,6 +268,11 @@ const catalog = {
     ["mens leather chukka dress boots", "Men’s chukka dress boots", "Check eyelet count, ankle and instep volume, last shape, full material disclosure, sole, construction, maker care, exact seller and return window."],
     ["mens leather lace up dress boots", "Men’s lace-up dress boots", "Match the toe, shaft and sole to the actual dress code and weather, then verify both-foot fit, last and width, upper and lining, construction, care and returns."],
   ],
+  dressShoelaces: [
+    ["mens waxed round dress shoe laces replacement", "Waxed round dress-shoe laces", "Measure the current lace tip to tip and verify the exact offered length, diameter, fiber and finish, aglet size, pair count, seller and written return terms against the actual eyelets and desired bow."],
+    ["mens waxed flat dress shoe laces replacement", "Waxed flat dress-shoe laces", "Compare the exact width, thickness, length, material, finish and aglets with the original lace and eyelet openings; a flat profile or dress label does not prove compatibility with every Oxford or Derby."],
+    ["thin round dress shoe laces assorted lengths", "Thin dress-lace size options", "Use the measured shoe record to choose one exact length and profile, then preserve clean return rights while testing both shoes indoors; an assortment is useful only when every included specification is disclosed."],
+  ],
   carryOnLuggage: [
     ["two wheel carry on luggage softside", "Two-wheel carry-on luggage", "Compare the exact overall dimensions including wheels and handles, empty weight, loaded balance, wheel and handle construction, materials, parts support, warranty, seller and return terms."],
     ["carry on spinner luggage four wheel", "Four-wheel spinner carry-ons", "Verify the complete exterior measurement, caster protection and replacement path, empty weight, handle stops, shell or textile care, exact seller and return window."],
@@ -741,6 +746,8 @@ function productsFor(path, text) {
   if (normalized === "gym-membership-contract-cancellation-checklist.html" || normalized === "mens-lip-balm-buying-guide.html") return null;
   if (normalized === "snow-blower-buying-safety-guide.html") return catalog.snowBlowers;
   if (normalized === "mens-dress-boots-buying-guide.html") return catalog.dressBoots;
+  if (normalized === "mens-dress-shoelace-buying-lacing-guide.html") return catalog.dressShoelaces;
+  if (["athletic-mouthguard-buying-fit-care-guide.html", "qr-code-payment-link-verification-recovery-guide.html"].includes(normalized)) return null;
   if (normalized === "household-warranty-product-registration-system.html" || normalized === "mouthwash-buying-guide.html") return null;
   if (normalized === "strength-training-rpe-reps-in-reserve-log.html" || normalized === "clothing-care-label-guide.html") return null;
   if (normalized === "mens-leather-jacket-buying-guide.html") return catalog.leatherJackets;
