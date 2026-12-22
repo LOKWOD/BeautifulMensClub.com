@@ -73,6 +73,11 @@ const catalog = {
     ["olympic barbell 15kg weightlifting bar", "Shorter and lighter Olympic-format barbells", "Verify the complete outside length, shaft and sleeve geometry, stated mass, grip marks, tensile or load claim and test method, rack and plate compatibility, warranty, recall status and seller; do not infer competition approval from color or a category name."],
     ["olympic barbell collars pair", "Barbell collars for compatible sleeves", "Match the collar to the exact sleeve diameter and surface, planned lifts and maker instructions; inspect locking action, contact surfaces and wear before every session, and never treat a collar as a substitute for controlled loading and safeties."],
   ],
+  barbellCollars: [
+    ["olympic barbell clamp collars pair 50mm", "Lever-clamp collars for compatible Olympic-format sleeves", "Verify the exact sleeve diameter, surface and maker compatibility before ordering. Compare closure access, contact pads, pair identity, care, seller and written return terms; a strong-looking lever is not a published load rating."],
+    ["olympic spring collars pair 2 inch barbell", "Spring collars for compatible Olympic-format sleeves", "Match the maker's stated sleeve size and surface, then compare handle geometry, wire condition, installation directions, seller and return terms. Retire a collar that is bent, cracked, corroded or no longer retains as documented."],
+    ["iwf competition barbell collars 2.5 kg pair", "Competition-format collars when the rules and platform require them", "Confirm the current federation rules, exact collar mass, sleeve interface, approval status if claimed, pair contents, seller and documentation. Do not buy competition hardware merely for its label when a simpler training collar fits the actual job."],
+  ],
   razorReplacement: [
     ["double edge safety razor blade sampler", "Double-edge razor blade samplers", "Buy only blades the razor maker identifies as compatible, keep every blade wrapped until use, load by the dull short edges as directed, record comfort without forcing extra shaves, and plan a rigid local-rule disposal container before opening the pack."],
     ["mens razor cartridge refills exact handle", "Exact-system cartridge refills", "Match the complete handle family and current maker compatibility chart, then verify sealed packaging, seller, count and return restrictions; a similar connector or shared brand name is not proof that a cartridge fits."],
@@ -661,6 +666,8 @@ function productsFor(path, text) {
   if (normalized === "mens-aftershave-buying-guide.html") return catalog.aftershave;
   if (normalized === "winter-tire-buying-changeover-record.html" || normalized === "mens-dress-shoe-repair-resole-guide.html") return null;
   if (normalized === "olympic-barbell-buying-rack-fit-guide.html") return catalog.barbells;
+  if (normalized === "barbell-collar-buying-compatibility-guide.html") return catalog.barbellCollars;
+  if (["home-garage-door-safety-manual-release-plan.html", "home-espresso-machine-buying-setup-guide.html"].includes(normalized)) return null;
   if (normalized === "razor-blade-shaver-head-replacement-disposal-guide.html") return catalog.razorReplacement;
   if (normalized === "sidewalk-ice-control-deicer-plan.html") return null;
   if (normalized === "mens-travel-toiletry-bag-packing-guide.html") return catalog.travelToiletryKits;

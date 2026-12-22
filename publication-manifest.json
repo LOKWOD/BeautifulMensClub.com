@@ -1,68 +1,68 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-22",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Intentional image-free editorial layouts. The shoelace guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
+    "note": "Intentional image-free editorial layouts. The barbell-collar guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-12-16",
     "window": "2026-11-16 through 2026-12-13",
     "signal": "BeautifulMensClub.com recorded eight impressions, zero clicks, 0% CTR and average position 5.75, down from 412 impressions in the comparison window. Search Console returned no query rows. The homepage had seven impressions, while every listed guide had only one to four impressions. The submitted sitemap reported 293 URLs and zero indexed, with no warnings or errors.",
-    "decision": "The property-level discovery collapse shaped one focused Data-led page rather than a speculative query chase. The dress-shoelace guide serves a clear purchase-and-fit question and is connected from the homepage, Library, Style hub and four established shoe-care pages. The other two pages expand separate oral-safety and fraud-prevention authority areas, and all three receive equal hub, sitemap and reciprocal-link treatment.",
-    "ignored": "Four impressions each for confident-conversation and first-date-style, plus one-impression rows for beneficiary designations, carbon-monoxide alarms, hospitality, kettlebells, layering and socks, were deliberately ignored as too small, mixed or already served to justify derivative pages."
+    "decision": "No query had enough evidence to justify a derivative page. One Data-led high-intent compatibility guide addresses the broader discovery problem by extending the established home-gym equipment cluster and receiving homepage, Library, Fitness-hub and reciprocal links. The other two pages deliberately expand unrelated home-safety and coffee-system authority areas.",
+    "ignored": "Four impressions each for confident-conversation and first-date-style, plus one-impression rows for beneficiary designations, carbon-monoxide alarms, hospitality, kettlebells, layering and socks, were deliberately ignored as too small, mixed or already served."
   },
   "monetization": {
     "affiliateLinksAdded": 3,
     "program": "Amazon Associates category search links",
     "trackingId": "beautifulmensclub-20",
-    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the dress-shoelace guide. The athletic-mouthguard and QR-payment guides are noncommercial. No price, stock, rating, testing, ownership, certification, protection or compatibility claim is made."
+    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the barbell-collar guide. The garage-door and espresso guides are noncommercial. No price, stock, rating, testing, ownership, certification, load-security or compatibility claim is made."
   },
   "authority": {
-    "action": "Created a citation-ready athletic-mouthguard selection and handoff asset that separates sport rules, fit, retention, braces, cleaning, replacement and dental escalation; also created a QR/payment verification and incident record grounded in current FTC and FBI guidance.",
-    "cluster": "Oral-safety authority now connects mouthguards with toothpaste, interdental cleaning, clinician preparation and gym hygiene. Fraud-prevention authority connects QR verification with account recovery, identity-theft response, public Wi-Fi and card-dispute records. Dress-shoe authority adds a measurable replacement-part workflow to fit, care, repair and loafer guidance through twelve reciprocal links.",
-    "opportunity": "No new outreach target was logged: the day's value is the stronger source-backed assets and reciprocal topic clusters. No email, form, comment, account, call or submission was sent."
+    "action": "Created a citation-ready garage-door monthly inspection, reversal-test, outage and technician-handoff record grounded in CPSC rules and exact-manual boundaries; also created a measured espresso-station specification and first-month operating log.",
+    "cluster": "Home-safety authority now connects the garage-door plan with outage, electrical-directory, emergency-communication and household-key systems. Home-coffee authority connects machine fit with grinder, ratio, scale and after-dinner service guidance. Home-gym compatibility now links collars to the exact bar, plates, rack and floor system.",
+    "opportunity": "No new outreach target was logged: the strongest authority action was publishing complete source-backed tools and reciprocal clusters. No email, form, comment, account, call or submission was sent."
   },
-  "diversity": "The batch answers three different questions in Style, Fitness and Life: a high-intent replacement-part buying and compatibility guide, a health-adjacent sports-safety fitting and care record, and a fraud-prevention decision tree. Shoelaces are Data-led from the site-level discovery need, the mouthguard asset is Authority-expansion, and QR/payment verification is Exploration. No tiny query sample dictated the portfolio.",
+  "diversity": "The batch answers three unrelated questions across Fitness and Life: how to buy collars that fit the exact bar and training job, how to test and document a garage-door system without unsafe DIY work, and how to choose and commission a home espresso setup around space, water, grinder and cleanup. Barbell collars are Data-led, garage-door readiness is Authority-expansion, and the espresso station is Exploration.",
   "surfaces": [
     "homepage",
-    "Style hub",
     "Fitness hub",
     "Life hub",
     "Library search index",
-    "twelve reciprocal related-guide surfaces",
+    "twelve new reciprocal related-guide surfaces",
+    "two preserved reciprocal surfaces from prior batches",
     "regenerated sitemap",
     "publication manifest",
     "affiliate catalog",
-    "complete content inventory"
+    "repaired complete content inventory"
   ],
   "pages": [
     {
-      "slug": "mens-dress-shoelace-buying-lacing-guide.html",
-      "title": "Men's Dress-Shoelace Buying and Lacing Guide: Length, Shape, Finish and Fit",
-      "category": "STYLE",
-      "department": "style.html",
+      "slug": "barbell-collar-buying-compatibility-guide.html",
+      "title": "Barbell Collar Buying and Compatibility Guide: Sleeve, Lock, Load and Inspection",
+      "category": "FITNESS",
+      "department": "fitness.html",
       "portfolioLabel": "Data-led",
-      "searchIntent": "men's dress shoe laces buying guide replacement lace length waxed round flat oxford derby eyelet pairs aglet color lacing fit measure",
+      "searchIntent": "barbell collar buying guide olympic bar sleeve diameter clamp lockjaw spring collar competition collar fit compatibility weight plates home gym",
       "affiliateLinksExpected": 3
     },
     {
-      "slug": "athletic-mouthguard-buying-fit-care-guide.html",
-      "title": "Athletic Mouthguard Buying, Fit and Care Guide: Sport, Retention, Braces and Replacement",
-      "category": "FITNESS",
-      "department": "fitness.html",
+      "slug": "home-garage-door-safety-manual-release-plan.html",
+      "title": "Home Garage-Door Safety and Manual-Release Plan: Inspect, Test, Exit and Document",
+      "category": "LIFE",
+      "department": "life.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "athletic sports mouthguard buying guide custom boil and bite stock fit retention braces cleaning case replace ADA seal dentist",
+      "searchIntent": "garage door safety monthly reversal test photo eye manual release power outage opener inspection technician handoff child safety plan",
       "affiliateLinksExpected": 0
     },
     {
-      "slug": "qr-code-payment-link-verification-recovery-guide.html",
-      "title": "QR Code and Payment-Link Verification Guide: Pause, Confirm, Pay and Recover",
+      "slug": "home-espresso-machine-buying-setup-guide.html",
+      "title": "Home Espresso Machine Buying and First-Month Setup Guide: Counter, Grinder, Water and Workflow",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "QR code scam payment link verification parking meter invoice package text email spoofed URL phishing fraud recovery FTC FBI IC3",
+      "searchIntent": "home espresso machine buying guide counter space grinder water boiler steam wand setup cleaning return test workflow manual semi automatic automatic",
       "affiliateLinksExpected": 0
     }
   ]
