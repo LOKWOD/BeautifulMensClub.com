@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-22T18:44:53.481Z",
+  "generatedAt": "2026-12-23T18:18:42.086Z",
   "site": "https://beautifulmensclub.com",
   "scope": "All root HTML pages, including Style, Grooming, Fitness, Life, Standards, Library, homepage and support/trust pages.",
-  "pageCount": 351,
+  "pageCount": 354,
   "departmentCounts": {
     "support": 2,
     "standards": 3,
     "fitness": 59,
-    "life": 153,
-    "grooming": 49,
+    "life": 155,
+    "grooming": 50,
     "style": 83,
     "index": 1,
     "library": 1
   },
-  "libraryPageCount": 343,
-  "sitemapPageCount": 350,
-  "affiliatePlacementCount": 411,
+  "libraryPageCount": 346,
+  "sitemapPageCount": 353,
+  "affiliatePlacementCount": 414,
   "imagePlacementCount": 1,
   "pages": [
     {
@@ -2679,6 +2679,62 @@
       ]
     },
     {
+      "slug": "electric-toothbrush-replacement-head-guide.html",
+      "canonical": "https://beautifulmensclub.com/electric-toothbrush-replacement-head-guide.html",
+      "title": "Electric Toothbrush Replacement-Head Guide: Model, Connector, Bristle and Seller Check — Beautiful Men's Club",
+      "h1": "Electric Toothbrush Replacement-Head Guide: Model, Connector, Bristle and Seller Check",
+      "department": "grooming",
+      "angle": "Match an electric-toothbrush replacement head by exact handle model, connector family, bristle, seller proof, care and replacement record.",
+      "searchIntent": "electric toothbrush replacement head compatibility guide Oral-B iO Pro Sonicare click-on screw-on model number soft bristle seller care replacement",
+      "published": "2026-12-23",
+      "modified": "2026-12-23",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [
+        {
+          "href": "https://www.amazon.com/s?k=Philips%20Sonicare%20genuine%20replacement%20brush%20heads%20click%20on&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        },
+        {
+          "href": "https://www.amazon.com/s?k=Oral-B%20iO%20genuine%20replacement%20brush%20heads%20soft&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        },
+        {
+          "href": "https://www.amazon.com/s?k=Oral-B%20replacement%20brush%20heads%20soft%20non%20iO&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        }
+      ],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Start with the handle identity, not the head photograph",
+          "Build a compatibility record before shopping",
+          "Choose bristle and head geometry for the real routine",
+          "Verify the package and seller without inventing certainty",
+          "Run a no-force acceptance and care check",
+          "Replace by condition and keep a simple rotation record",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading",
+          "Useful things. Better reasons."
+        ],
+        "citedSources": [
+          "https://www.ada.org/resources/ada-library/oral-health-topics/toothbrushes",
+          "https://www.usa.philips.com/c-f/XC000006597/which-brush-head-fits-my-sonicare-toothbrush",
+          "https://oralb.com/en-us/which-replacement-brush-head-fits-my-oral-b-toothbrush/",
+          "https://www.ada.org/resources/research/science-and-research-institute/ada-seal-of-acceptance/product-search/a065e000007A37kAAC/powered-toothbrushes"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-23.mjs"
+      ]
+    },
+    {
       "slug": "emergency-fund-system.html",
       "canonical": "https://beautifulmensclub.com/emergency-fund-system.html",
       "title": "The Emergency Fund System: Build the Buffer Before You Need It — Beautiful Men's Club",
@@ -3707,6 +3763,7 @@
           "Earwax and Ear-Cleaning Decision Guide: Leave It, Read the Label or See a Clinician",
           "Men's Bath Towel Buying and Care Guide: Size, Fiber, Weight, Drying and Laundry",
           "Men's Fingernail Clipper Buying and Hygiene Guide: Jaw Fit, Edge Alignment, Cleaning and Stop Rules",
+          "Electric Toothbrush Replacement-Head Guide: Model, Connector, Bristle and Seller Check",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -3951,6 +4008,45 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-09-21.mjs"
+      ]
+    },
+    {
+      "slug": "holiday-leftovers-cooling-freezing-reheating-file.html",
+      "canonical": "https://beautifulmensclub.com/holiday-leftovers-cooling-freezing-reheating-file.html",
+      "title": "Holiday Leftovers Safety File: Cool, Label, Freeze, Reheat or Discard — Beautiful Men's Club",
+      "h1": "Holiday Leftovers Safety File: Cool, Label, Freeze, Reheat or Discard",
+      "department": "life",
+      "angle": "Close holiday leftovers with a control-loss clock, shallow containers, labels, refrigeration or freezing, a use-by plan and 165°F reheating.",
+      "searchIntent": "holiday leftovers safety cool shallow containers refrigerate freeze label three four days reheat 165 discard USDA decision checklist",
+      "published": "2026-12-23",
+      "modified": "2026-12-23",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Assign the closeout before the meal starts",
+          "Run a control-loss clock for every dish",
+          "Divide, label and chill without a giant warm center",
+          "Choose refrigerator, freezer or immediate discard",
+          "Reheat the portion, not the whole uncertainty",
+          "Close the file with a decision anyone can audit",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely/",
+          "https://ask.fsis.usda.gov/article/How-do-I-reheat-leftovers-safely",
+          "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-23.mjs"
       ]
     },
     {
@@ -6741,6 +6837,7 @@
           "Match the power. Separate the guests. Mark the hem.",
           "Measure the lace. Fit the guard. Verify the destination.",
           "Lock the plates. Prove the door. Build the coffee station.",
+          "Match the head. Close the leftovers. Clear the winter door.",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -7053,7 +7150,7 @@
       "title": "Men's Field Library — Beautiful Men's Club",
       "h1": "Find the answer. Get on with your life.",
       "department": "library",
-      "angle": "Search 367 practical men",
+      "angle": "Search 370 practical men",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -7527,7 +7624,11 @@
           "Lock the plates. Prove the door. Build the coffee station.",
           "Barbell Collar Buying and Compatibility Guide: Sleeve, Lock, Load and Inspection",
           "Home Garage-Door Safety and Manual-Release Plan: Inspect, Test, Exit and Document",
-          "Home Espresso Machine Buying and First-Month Setup Guide: Counter, Grinder, Water and Workflow"
+          "Home Espresso Machine Buying and First-Month Setup Guide: Counter, Grinder, Water and Workflow",
+          "Match the head. Close the leftovers. Clear the winter door.",
+          "Electric Toothbrush Replacement-Head Guide: Model, Connector, Bristle and Seller Check",
+          "Holiday Leftovers Safety File: Cool, Label, Freeze, Reheat or Discard",
+          "Winter Guest Arrival Plan: Walkway, Coats, Wet Boots and a Clear Exit"
         ],
         "citedSources": []
       },
@@ -7728,6 +7829,8 @@
           "QR Code and Payment-Link Verification Guide: Pause, Confirm, Pay and Recover",
           "Home Garage-Door Safety and Manual-Release Plan: Inspect, Test, Exit and Document",
           "Home Espresso Machine Buying and First-Month Setup Guide: Counter, Grinder, Water and Workflow",
+          "Holiday Leftovers Safety File: Cool, Label, Freeze, Reheat or Discard",
+          "Winter Guest Arrival Plan: Walkway, Coats, Wet Boots and a Clear Exit",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -16601,6 +16704,45 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-11-01.mjs"
+      ]
+    },
+    {
+      "slug": "winter-guest-arrival-coat-boot-exit-plan.html",
+      "canonical": "https://beautifulmensclub.com/winter-guest-arrival-coat-boot-exit-plan.html",
+      "title": "Winter Guest Arrival Plan: Walkway, Coats, Wet Boots and a Clear Exit — Beautiful Men's Club",
+      "h1": "Winter Guest Arrival Plan: Walkway, Coats, Wet Boots and a Clear Exit",
+      "department": "life",
+      "angle": "Welcome winter guests with a treated approach, lit threshold, stable wet zone, coat plan, accessible seating, clear exit and deliberate departure check.",
+      "searchIntent": "winter guest arrival hosting plan icy walkway wet boots coats entryway non slip mat lighting clear exit departure ride check hospitality",
+      "published": "2026-12-23",
+      "modified": "2026-12-23",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Walk the complete arrival route as a guest would",
+          "Build a stable wet zone without creating a trip",
+          "Give coats, bags and mobility aids real capacity",
+          "Preserve the door, exit path and household response plan",
+          "Run a calm handoff at the threshold",
+          "Treat departure as a second arrival",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.weather.gov/top/winterprepare",
+          "https://www.weather.gov/wrn/infographics_winter",
+          "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Older-Adult-Safety",
+          "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-23.mjs"
       ]
     },
     {

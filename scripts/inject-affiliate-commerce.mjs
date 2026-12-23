@@ -493,6 +493,11 @@ const catalog = {
     ["electric toothbrush replacement heads soft bristle", "Soft replacement brush heads", "Verify the exact handle-and-head compatibility chart, seller, bristle type, pack count and recurring cost before ordering."],
     ["ventilated electric toothbrush travel case", "Ventilated toothbrush travel cases", "Match the case to the exact handle and head, and let the brush dry before enclosing it for travel."],
   ],
+  toothbrushReplacementHeads: [
+    ["Philips Sonicare genuine replacement brush heads click on", "Philips Sonicare click-on replacement-head categories", "Start with the complete handle model and Philips compatibility table, then verify the exact head identifier, connector family, soft-bristle option, sealed package, seller and return restrictions; Philips One and older screw-on models are separate families."],
+    ["Oral-B iO genuine replacement brush heads soft", "Oral-B iO replacement-head categories", "Use only for a documented Oral-B iO handle. Verify the exact head identifier, soft-bristle choice, sealed package, responsible company, seller and hygiene-return terms; iO heads are not the broader Oral-B connector family."],
+    ["Oral-B replacement brush heads soft non iO", "Compatible non-iO Oral-B replacement-head categories", "Match the complete handle to Oral-B's current chart and exclude iO and Pulsonic when the listing is for the broader family. Verify package identity, seller, soft bristles and return limits before opening."],
+  ],
   overcoats: [
     ["mens wool overcoat knee length", "Men's knee-length wool overcoats", "Verify fiber percentages, garment measurements over your real layers, construction, care instructions and return terms."],
     ["mens single breasted wool overcoat", "Men's single-breasted overcoats", "Compare closed-front fit, coat length, lining, pocket construction and the exact weather claims for each garment."],
@@ -668,6 +673,8 @@ function productsFor(path, text) {
   if (normalized === "olympic-barbell-buying-rack-fit-guide.html") return catalog.barbells;
   if (normalized === "barbell-collar-buying-compatibility-guide.html") return catalog.barbellCollars;
   if (["home-garage-door-safety-manual-release-plan.html", "home-espresso-machine-buying-setup-guide.html"].includes(normalized)) return null;
+  if (normalized === "electric-toothbrush-replacement-head-guide.html") return catalog.toothbrushReplacementHeads;
+  if (["holiday-leftovers-cooling-freezing-reheating-file.html", "winter-guest-arrival-coat-boot-exit-plan.html"].includes(normalized)) return null;
   if (normalized === "razor-blade-shaver-head-replacement-disposal-guide.html") return catalog.razorReplacement;
   if (normalized === "sidewalk-ice-control-deicer-plan.html") return null;
   if (normalized === "mens-travel-toiletry-bag-packing-guide.html") return catalog.travelToiletryKits;

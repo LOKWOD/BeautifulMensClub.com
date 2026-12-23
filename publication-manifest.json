@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2026-12-23",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Intentional image-free editorial layouts. The barbell-collar guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
+    "note": "Intentional image-free editorial layouts. The replacement-head guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
   },
   "searchConsole": {
-    "reportGeneratedAt": "2026-12-16",
-    "window": "2026-11-16 through 2026-12-13",
-    "signal": "BeautifulMensClub.com recorded eight impressions, zero clicks, 0% CTR and average position 5.75, down from 412 impressions in the comparison window. Search Console returned no query rows. The homepage had seven impressions, while every listed guide had only one to four impressions. The submitted sitemap reported 293 URLs and zero indexed, with no warnings or errors.",
-    "decision": "No query had enough evidence to justify a derivative page. One Data-led high-intent compatibility guide addresses the broader discovery problem by extending the established home-gym equipment cluster and receiving homepage, Library, Fitness-hub and reciprocal links. The other two pages deliberately expand unrelated home-safety and coffee-system authority areas.",
-    "ignored": "Four impressions each for confident-conversation and first-date-style, plus one-impression rows for beneficiary designations, carbon-monoxide alarms, hospitality, kettlebells, layering and socks, were deliberately ignored as too small, mixed or already served."
+    "reportGeneratedAt": "2026-12-23",
+    "window": "2026-11-23 through 2026-12-20",
+    "signal": "BeautifulMensClub.com recorded eight impressions, zero clicks, 0% CTR and average position 5.375. Search Console returned no query rows. The homepage had eight impressions; every listed guide had only one to four impressions. The submitted sitemap reported 293 URLs and zero indexed, with no warnings or errors.",
+    "decision": "No page is labeled Data-led because the export contains no query evidence and no non-homepage page has decision-grade volume. The indexing report makes discovery the actionable signal: all three unrelated pages receive homepage, Library, department-hub, sitemap and reciprocal contextual links.",
+    "ignored": "Four impressions each for confident-conversation and first-date-style, plus one-impression rows for beneficiary designations, carbon-monoxide alarms, hospitality, kettlebells, layering, socks and suit alterations, were deliberately ignored as too small, mixed or already served."
   },
   "monetization": {
     "affiliateLinksAdded": 3,
     "program": "Amazon Associates category search links",
     "trackingId": "beautifulmensclub-20",
-    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the barbell-collar guide. The garage-door and espresso guides are noncommercial. No price, stock, rating, testing, ownership, certification, load-security or compatibility claim is made."
+    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the electric-toothbrush replacement-head guide. The leftovers and winter-arrival pages are noncommercial. No price, stock, rating, testing, ownership, authenticity, compatibility or clinical-performance claim is made."
   },
   "authority": {
-    "action": "Created a citation-ready garage-door monthly inspection, reversal-test, outage and technician-handoff record grounded in CPSC rules and exact-manual boundaries; also created a measured espresso-station specification and first-month operating log.",
-    "cluster": "Home-safety authority now connects the garage-door plan with outage, electrical-directory, emergency-communication and household-key systems. Home-coffee authority connects machine fit with grinder, ratio, scale and after-dinner service guidance. Home-gym compatibility now links collars to the exact bar, plates, rack and floor system.",
-    "opportunity": "No new outreach target was logged: the strongest authority action was publishing complete source-backed tools and reciprocal clusters. No email, form, comment, account, call or submission was sent."
+    "action": "Created a citation-ready leftovers decision file that records the food, control-loss clock, container depth, refrigeration or freezing time, use-by decision, reheating method, measured temperature and discard reason against current USDA guidance.",
+    "cluster": "Oral-care authority now connects device selection to exact replacement-head compatibility, care and retirement. Food-safety authority connects refrigerator control, thermometer practice, brunch and holiday service to a dedicated leftovers closeout. Hospitality authority connects the entryway, guest room, houseguest and fire-escape systems.",
+    "opportunity": "No outreach target was logged: the highest-value action was publishing a reusable primary-source decision file and twelve reciprocal contextual links. No email, form, comment, account, call or submission was sent."
   },
-  "diversity": "The batch answers three unrelated questions across Fitness and Life: how to buy collars that fit the exact bar and training job, how to test and document a garage-door system without unsafe DIY work, and how to choose and commission a home espresso setup around space, water, grinder and cleanup. Barbell collars are Data-led, garage-door readiness is Authority-expansion, and the espresso station is Exploration.",
+  "diversity": "The batch answers three distinct questions across Grooming and Life: how to replace an electric-toothbrush head without guessing the interface, how to cool and close holiday leftovers safely, and how to receive wet winter guests while preserving comfort and an exit path. The replacement-head and leftovers pages are Authority-expansion; the winter-arrival plan is Exploration. Search data changes crawl architecture rather than dictating subjects because its sample is too weak.",
   "surfaces": [
     "homepage",
-    "Fitness hub",
+    "Grooming hub",
     "Life hub",
     "Library search index",
     "twelve new reciprocal related-guide surfaces",
@@ -35,34 +35,34 @@
     "regenerated sitemap",
     "publication manifest",
     "affiliate catalog",
-    "repaired complete content inventory"
+    "complete content inventory"
   ],
   "pages": [
     {
-      "slug": "barbell-collar-buying-compatibility-guide.html",
-      "title": "Barbell Collar Buying and Compatibility Guide: Sleeve, Lock, Load and Inspection",
-      "category": "FITNESS",
-      "department": "fitness.html",
-      "portfolioLabel": "Data-led",
-      "searchIntent": "barbell collar buying guide olympic bar sleeve diameter clamp lockjaw spring collar competition collar fit compatibility weight plates home gym",
+      "slug": "electric-toothbrush-replacement-head-guide.html",
+      "title": "Electric Toothbrush Replacement-Head Guide: Model, Connector, Bristle and Seller Check",
+      "category": "GROOMING",
+      "department": "grooming.html",
+      "portfolioLabel": "Authority-expansion",
+      "searchIntent": "electric toothbrush replacement head compatibility guide Oral-B iO Pro Sonicare click-on screw-on model number soft bristle seller care replacement",
       "affiliateLinksExpected": 3
     },
     {
-      "slug": "home-garage-door-safety-manual-release-plan.html",
-      "title": "Home Garage-Door Safety and Manual-Release Plan: Inspect, Test, Exit and Document",
+      "slug": "holiday-leftovers-cooling-freezing-reheating-file.html",
+      "title": "Holiday Leftovers Safety File: Cool, Label, Freeze, Reheat or Discard",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "garage door safety monthly reversal test photo eye manual release power outage opener inspection technician handoff child safety plan",
+      "searchIntent": "holiday leftovers safety cool shallow containers refrigerate freeze label three four days reheat 165 discard USDA decision checklist",
       "affiliateLinksExpected": 0
     },
     {
-      "slug": "home-espresso-machine-buying-setup-guide.html",
-      "title": "Home Espresso Machine Buying and First-Month Setup Guide: Counter, Grinder, Water and Workflow",
+      "slug": "winter-guest-arrival-coat-boot-exit-plan.html",
+      "title": "Winter Guest Arrival Plan: Walkway, Coats, Wet Boots and a Clear Exit",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "home espresso machine buying guide counter space grinder water boiler steam wand setup cleaning return test workflow manual semi automatic automatic",
+      "searchIntent": "winter guest arrival hosting plan icy walkway wet boots coats entryway non slip mat lighting clear exit departure ride check hospitality",
       "affiliateLinksExpected": 0
     }
   ]
