@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-23T18:18:42.086Z",
+  "generatedAt": "2026-12-24T18:19:25.273Z",
   "site": "https://beautifulmensclub.com",
   "scope": "All root HTML pages, including Style, Grooming, Fitness, Life, Standards, Library, homepage and support/trust pages.",
-  "pageCount": 354,
+  "pageCount": 357,
   "departmentCounts": {
     "support": 2,
     "standards": 3,
-    "fitness": 59,
-    "life": 155,
+    "fitness": 60,
+    "life": 156,
     "grooming": 50,
-    "style": 83,
+    "style": 84,
     "index": 1,
     "library": 1
   },
-  "libraryPageCount": 346,
-  "sitemapPageCount": 353,
+  "libraryPageCount": 349,
+  "sitemapPageCount": 356,
   "affiliatePlacementCount": 414,
   "imagePlacementCount": 1,
   "pages": [
@@ -3212,6 +3212,7 @@
           "Body-Weight Scale Buying and Measurement Guide: Capacity, Repeatability, Privacy and Trends",
           "Athletic Mouthguard Buying, Fit and Care Guide: Sport, Retention, Braces and Replacement",
           "Barbell Collar Buying and Compatibility Guide: Sleeve, Lock, Load and Inspection",
+          "How to Work In at the Gym: Share the Rack Without the Guesswork",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -3928,6 +3929,42 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-10-26.mjs"
+      ]
+    },
+    {
+      "slug": "gym-work-in-equipment-sharing-guide.html",
+      "canonical": "https://beautifulmensclub.com/gym-work-in-equipment-sharing-guide.html",
+      "title": "How to Work In at the Gym: Share the Rack Without the Guesswork — Beautiful Men's Club",
+      "h1": "How to Work In at the Gym: Share the Rack Without the Guesswork",
+      "department": "fitness",
+      "angle": "Know when to ask to work in, how to trade sets on a rack or machine, and when waiting or using an alternative is the better call.",
+      "searchIntent": "gym work in meaning ask to share squat rack cable machine weights between sets etiquette",
+      "published": "2026-12-24",
+      "modified": "2026-12-24",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Ask a question that allows three useful answers",
+          "Use the reset cost, not the machine name",
+          "Keep spotting separate from sharing",
+          "Have a Plan B that does not rewrite your workout",
+          "Put the handoff into one line",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://campusrecreation.ucdavis.edu/arc/policies",
+          "https://www.troy.edu/student-life-resources/campus-recreation/index.html"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "gym-work-in-equipment-sharing-guide.html"
       ]
     },
     {
@@ -6120,6 +6157,43 @@
       ]
     },
     {
+      "slug": "how-to-ask-for-a-professional-reference.html",
+      "canonical": "https://beautifulmensclub.com/how-to-ask-for-a-professional-reference.html",
+      "title": "How to Ask for a Professional Reference Without Putting Someone on the Spot — Beautiful Men's Club",
+      "h1": "How to Ask for a Professional Reference Without Putting Someone on the Spot",
+      "department": "life",
+      "angle": "Choose a professional reference, ask for permission with a short message, give them useful context and protect a confidential job search.",
+      "searchIntent": "how to ask someone to be a professional job reference email example former boss confidential search follow up",
+      "published": "2026-12-24",
+      "modified": "2026-12-24",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Give each reference a reason to be on the list",
+          "Send a short request with a real exit",
+          "Give a one-screen brief after they say yes",
+          "Handle a confidential search without making false claims",
+          "Close the loop, especially if nothing happens",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://cdo.mit.edu/how-to-ask-for-a-professional-reference/",
+          "https://www.colorado.edu/career/resumes-interviews/choose-request-references",
+          "https://careercenter.ucdavis.edu/resumes-and-materials/references"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "how-to-ask-for-a-professional-reference.html"
+      ]
+    },
+    {
       "slug": "how-to-ask-for-a-raise.html",
       "canonical": "https://beautifulmensclub.com/how-to-ask-for-a-raise.html",
       "title": "How to Ask for a Raise: Evidence, Timing, Number and Follow-Up — Beautiful Men's Club",
@@ -6838,6 +6912,7 @@
           "Measure the lace. Fit the guard. Verify the destination.",
           "Lock the plates. Prove the door. Build the coffee station.",
           "Match the head. Close the leftovers. Clear the winter door.",
+          "Save the jacket. Share the rack. Ask for the reference.",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -6883,6 +6958,43 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-09-12.mjs"
+      ]
+    },
+    {
+      "slug": "jacket-zipper-slider-replacement-guide.html",
+      "canonical": "https://beautifulmensclub.com/jacket-zipper-slider-replacement-guide.html",
+      "title": "Jacket Zipper Repair: Match the Slider or Replace the Zip — Beautiful Men's Club",
+      "h1": "Jacket Zipper Repair: Match the Slider or Replace the Zip",
+      "department": "style",
+      "angle": "Diagnose a jacket zipper, identify the replacement slider by tooth type and code, and know when the whole zipper needs professional repair.",
+      "searchIntent": "jacket zipper slider replacement matching size coil molded metal two-way separable zipper repair",
+      "published": "2026-12-24",
+      "modified": "2026-12-24",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Find the exact point where it fails",
+          "Read the teeth on both sides of the tape",
+          "Choose the smallest repair that restores the garment",
+          "Give the repair counter a clear handoff",
+          "Check the result without hiding a second problem",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.ifixit.com/Guide/Zipper+Identification/181404",
+          "https://www.ifixit.com/Guide/Plastic+Tooth+Zipper+Slider+Replacement/19448",
+          "https://www.ykk.com/english/newsroom/g_news/2024/20240925.html"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "jacket-zipper-slider-replacement-guide.html"
       ]
     },
     {
@@ -7150,7 +7262,7 @@
       "title": "Men's Field Library — Beautiful Men's Club",
       "h1": "Find the answer. Get on with your life.",
       "department": "library",
-      "angle": "Search 370 practical men",
+      "angle": "Search 373 practical men",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -7628,7 +7740,11 @@
           "Match the head. Close the leftovers. Clear the winter door.",
           "Electric Toothbrush Replacement-Head Guide: Model, Connector, Bristle and Seller Check",
           "Holiday Leftovers Safety File: Cool, Label, Freeze, Reheat or Discard",
-          "Winter Guest Arrival Plan: Walkway, Coats, Wet Boots and a Clear Exit"
+          "Winter Guest Arrival Plan: Walkway, Coats, Wet Boots and a Clear Exit",
+          "Save the jacket. Share the rack. Ask for the reference.",
+          "Jacket Zipper Repair: Match the Slider or Replace the Zip",
+          "How to Work In at the Gym: Share the Rack Without the Guesswork",
+          "How to Ask for a Professional Reference Without Putting Someone on the Spot"
         ],
         "citedSources": []
       },
@@ -7831,6 +7947,7 @@
           "Home Espresso Machine Buying and First-Month Setup Guide: Counter, Grinder, Water and Workflow",
           "Holiday Leftovers Safety File: Cool, Label, Freeze, Reheat or Discard",
           "Winter Guest Arrival Plan: Walkway, Coats, Wet Boots and a Clear Exit",
+          "How to Ask for a Professional Reference Without Putting Someone on the Spot",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -15910,6 +16027,7 @@
           "Men's Tie-Knot Selection and Fit Guide: Collar, Fabric, Scale and Dimple",
           "Men's Trouser Hem and Break Guide: Shoe Pairing, Cuffs and a Tailor Brief",
           "Men's Dress-Shoelace Buying and Lacing Guide: Length, Shape, Finish and Fit",
+          "Jacket Zipper Repair: Match the Slider or Replace the Zip",
           "Useful things. Better reasons."
         ],
         "citedSources": []

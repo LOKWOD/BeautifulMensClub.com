@@ -642,6 +642,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  // No category fallback for exact-part triage or non-shopping editorial.
+  if (["jacket-zipper-slider-replacement-guide.html", "gym-work-in-equipment-sharing-guide.html", "how-to-ask-for-a-professional-reference.html"].includes(normalized)) return null;
   if (normalized === "travel-plug-adapter-voltage-compatibility-guide.html") return catalog.travelPower;
   if (["guest-wifi-access-home-network-handoff-plan.html", "mens-trouser-hem-break-tailor-brief-guide.html"].includes(normalized)) return null;
   if (normalized === "body-weight-scale-buying-measurement-guide.html") return catalog.bodyWeightScales;

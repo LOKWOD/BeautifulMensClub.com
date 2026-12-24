@@ -1,68 +1,66 @@
 {
-  "generatedAt": "2026-12-23",
+  "generatedAt": "2026-12-24",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Intentional image-free editorial layouts. The replacement-head guide uses exact-category Amazon text links only; no editorial, affiliate or product image is added or changed."
+    "note": "Image-free article and card layouts; no new editorial or product photos."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-12-23",
     "window": "2026-11-23 through 2026-12-20",
-    "signal": "BeautifulMensClub.com recorded eight impressions, zero clicks, 0% CTR and average position 5.375. Search Console returned no query rows. The homepage had eight impressions; every listed guide had only one to four impressions. The submitted sitemap reported 293 URLs and zero indexed, with no warnings or errors.",
-    "decision": "No page is labeled Data-led because the export contains no query evidence and no non-homepage page has decision-grade volume. The indexing report makes discovery the actionable signal: all three unrelated pages receive homepage, Library, department-hub, sitemap and reciprocal contextual links.",
-    "ignored": "Four impressions each for confident-conversation and first-date-style, plus one-impression rows for beneficiary designations, carbon-monoxide alarms, hospitality, kettlebells, layering, socks and suit alterations, were deliberately ignored as too small, mixed or already served."
+    "signal": "Eight impressions, zero clicks, no query rows; the sitemap report showed 293 submitted URLs and zero reported indexed. That is a report snapshot, not proof that every URL is unindexed.",
+    "decision": "No Data-led topic was justified. Strengthen crawl routes through the homepage, Library, three department hubs, sitemap and reciprocal related links from nine established guides.",
+    "ignored": "Four impressions each for confident conversation and first-date style; isolated one-impression rows for kettlebells, socks and other guides were too weak to drive selection."
   },
   "monetization": {
-    "affiliateLinksAdded": 3,
-    "program": "Amazon Associates category search links",
-    "trackingId": "beautifulmensclub-20",
-    "placement": "Three disclosed sponsored/nofollow exact-category text links appear only on the electric-toothbrush replacement-head guide. The leftovers and winter-arrival pages are noncommercial. No price, stock, rating, testing, ownership, authenticity, compatibility or clinical-performance claim is made."
+    "affiliateLinksAdded": 0,
+    "program": "No new commercial placements",
+    "placement": "No generic replacement-slider searches: a useful link depends on the exact part code. Existing disclosures and pipeline are unchanged."
   },
   "authority": {
-    "action": "Created a citation-ready leftovers decision file that records the food, control-loss clock, container depth, refrigeration or freezing time, use-by decision, reheating method, measured temperature and discard reason against current USDA guidance.",
-    "cluster": "Oral-care authority now connects device selection to exact replacement-head compatibility, care and retirement. Food-safety authority connects refrigerator control, thermometer practice, brunch and holiday service to a dedicated leftovers closeout. Hospitality authority connects the entryway, guest room, houseguest and fire-escape systems.",
-    "opportunity": "No outreach target was logged: the highest-value action was publishing a reusable primary-source decision file and twelve reciprocal contextual links. No email, form, comment, account, call or submission was sent."
+    "action": "Published a repair-counter decision guide with a reusable zipper identification and handoff record, based on manufacturer documentation. Added nine reciprocal paths from established guides.",
+    "cluster": "Style repair and garment maintenance, shared gym equipment and exercise substitutions, and job-search preparation.",
+    "opportunity": "No outreach opportunities logged or contacted; authority work stayed on-site."
   },
-  "diversity": "The batch answers three distinct questions across Grooming and Life: how to replace an electric-toothbrush head without guessing the interface, how to cool and close holiday leftovers safely, and how to receive wet winter guests while preserving comfort and an exit path. The replacement-head and leftovers pages are Authority-expansion; the winter-arrival plan is Exploration. Search data changes crawl architecture rather than dictating subjects because its sample is too weak.",
+  "diversity": "A product-compatibility guide for repairing clothing, practical scripts and decision branches for sharing equipment, and a privacy-aware career communication guide answer three separate questions across Style, Fitness and Life.",
   "surfaces": [
     "homepage",
-    "Grooming hub",
+    "Style hub",
+    "Fitness hub",
     "Life hub",
     "Library search index",
-    "twelve new reciprocal related-guide surfaces",
-    "two preserved reciprocal surfaces from prior batches",
-    "regenerated sitemap",
+    "sitemap",
     "publication manifest",
-    "affiliate catalog",
-    "complete content inventory"
+    "content inventory",
+    "nine new reciprocal related-guide links"
   ],
   "pages": [
     {
-      "slug": "electric-toothbrush-replacement-head-guide.html",
-      "title": "Electric Toothbrush Replacement-Head Guide: Model, Connector, Bristle and Seller Check",
-      "category": "GROOMING",
-      "department": "grooming.html",
+      "slug": "jacket-zipper-slider-replacement-guide.html",
+      "title": "Jacket Zipper Repair: Match the Slider or Replace the Zip",
+      "category": "STYLE",
+      "department": "style.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "electric toothbrush replacement head compatibility guide Oral-B iO Pro Sonicare click-on screw-on model number soft bristle seller care replacement",
-      "affiliateLinksExpected": 3
-    },
-    {
-      "slug": "holiday-leftovers-cooling-freezing-reheating-file.html",
-      "title": "Holiday Leftovers Safety File: Cool, Label, Freeze, Reheat or Discard",
-      "category": "LIFE",
-      "department": "life.html",
-      "portfolioLabel": "Authority-expansion",
-      "searchIntent": "holiday leftovers safety cool shallow containers refrigerate freeze label three four days reheat 165 discard USDA decision checklist",
+      "searchIntent": "jacket zipper slider replacement matching size coil molded metal two-way separable zipper repair",
       "affiliateLinksExpected": 0
     },
     {
-      "slug": "winter-guest-arrival-coat-boot-exit-plan.html",
-      "title": "Winter Guest Arrival Plan: Walkway, Coats, Wet Boots and a Clear Exit",
+      "slug": "gym-work-in-equipment-sharing-guide.html",
+      "title": "How to Work In at the Gym: Share the Rack Without the Guesswork",
+      "category": "FITNESS",
+      "department": "fitness.html",
+      "portfolioLabel": "Authority-expansion",
+      "searchIntent": "gym work in meaning ask to share squat rack cable machine weights between sets etiquette",
+      "affiliateLinksExpected": 0
+    },
+    {
+      "slug": "how-to-ask-for-a-professional-reference.html",
+      "title": "How to Ask for a Professional Reference Without Putting Someone on the Spot",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "winter guest arrival hosting plan icy walkway wet boots coats entryway non slip mat lighting clear exit departure ride check hospitality",
+      "searchIntent": "how to ask someone to be a professional job reference email example former boss confidential search follow up",
       "affiliateLinksExpected": 0
     }
   ]
