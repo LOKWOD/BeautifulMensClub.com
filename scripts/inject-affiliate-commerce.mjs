@@ -8,6 +8,10 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  cordlessCurtainFit: [
+    ["hand drawn rod pocket curtain panels no operating cord", "Hand-drawn rod-pocket curtain panels", "Compare finished width per panel, number of panels, drop measured from the actual hanging point, pocket opening and care. Skip cord-operated results and do not assume a panel will block light at the edges."],
+    ["fixed wall mount curtain rod rod pocket curtains brackets", "Fixed wall-mounted curtain rods", "Check usable span without finials, diameter against the selected pocket, projection, support positions, substrate and documented load limits before choosing. A center bracket can change where the panels meet."]
+  ],
   bodyWeightScales: [
     ["digital body weight scale basic large display", "Basic digital body-weight scales", "Compare exact capacity, displayed increment, platform size, hard-floor requirements, power and battery access, unit control, readability, seller and written return terms. A finer display is not proof of better accuracy."],
     ["high capacity body weight scale wide platform", "Wide-platform and higher-capacity scales", "Verify the stated capacity, platform dimensions, low-step geometry, edge stability, display position, floor requirements, battery access, seller and return-window repeatability check for the intended user."],
@@ -642,6 +646,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "how-to-measure-for-curtains.html") return catalog.cordlessCurtainFit;
+  if (["adult-beginner-swim-lessons-guide.html", "how-to-ask-for-a-beard-trim.html"].includes(normalized)) return null;
   // No category fallback for exact-part triage or non-shopping editorial.
   if (["jacket-zipper-slider-replacement-guide.html", "gym-work-in-equipment-sharing-guide.html", "how-to-ask-for-a-professional-reference.html"].includes(normalized)) return null;
   if (normalized === "travel-plug-adapter-voltage-compatibility-guide.html") return catalog.travelPower;

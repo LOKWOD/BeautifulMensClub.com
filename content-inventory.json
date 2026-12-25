@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-24T18:19:25.273Z",
+  "generatedAt": "2026-12-25T18:56:03.084Z",
   "site": "https://beautifulmensclub.com",
   "scope": "All root HTML pages, including Style, Grooming, Fitness, Life, Standards, Library, homepage and support/trust pages.",
-  "pageCount": 357,
+  "pageCount": 360,
   "departmentCounts": {
     "support": 2,
     "standards": 3,
-    "fitness": 60,
-    "life": 156,
-    "grooming": 50,
+    "fitness": 61,
+    "life": 157,
+    "grooming": 51,
     "style": 84,
     "index": 1,
     "library": 1
   },
-  "libraryPageCount": 349,
-  "sitemapPageCount": 356,
-  "affiliatePlacementCount": 414,
+  "libraryPageCount": 352,
+  "sitemapPageCount": 359,
+  "affiliatePlacementCount": 416,
   "imagePlacementCount": 1,
   "pages": [
     {
@@ -168,6 +168,43 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-10-14.mjs"
+      ]
+    },
+    {
+      "slug": "adult-beginner-swim-lessons-guide.html",
+      "canonical": "https://beautifulmensclub.com/adult-beginner-swim-lessons-guide.html",
+      "title": "Adult Beginner Swim Lessons: How to Choose Your First Class — Beautiful Men's Club",
+      "h1": "Adult Beginner Swim Lessons: How to Choose Your First Class",
+      "department": "fitness",
+      "angle": "Choose an adult beginner swim class by your starting skills, supervision, depth, accessibility and what the instructor will teach first.",
+      "searchIntent": "adult beginner swim lessons choose class water confidence supervised first swimming lesson",
+      "published": "2026-12-25",
+      "modified": "2026-12-25",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Name a starting point, not an identity",
+          "Ask the facility what the first session actually looks like",
+          "Choose group or private by the obstacle",
+          "Use a brief on the first day",
+          "Don’t transfer pool confidence to a different environment",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.redcross.org/take-a-class/swimming/swim-lessons/adult-swim-lessons",
+          "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety/swim-safety.html",
+          "https://ymcanyc.org/programs/swimming-ymca/swim-lessons/adult-swim-lessons"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "adult-beginner-swim-lessons-guide.html"
       ]
     },
     {
@@ -581,6 +618,7 @@
           "Maintain tools and schedule",
           "The working checklist",
           "Frequently asked questions",
+          "Related guide",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -3213,6 +3251,7 @@
           "Athletic Mouthguard Buying, Fit and Care Guide: Sport, Retention, Braces and Replacement",
           "Barbell Collar Buying and Compatibility Guide: Sleeve, Lock, Load and Inspection",
           "How to Work In at the Gym: Share the Rack Without the Guesswork",
+          "Adult Beginner Swim Lessons: How to Choose Your First Class",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -3765,6 +3804,7 @@
           "Men's Bath Towel Buying and Care Guide: Size, Fiber, Weight, Drying and Laundry",
           "Men's Fingernail Clipper Buying and Hygiene Guide: Jaw Fit, Edge Alignment, Cleaning and Stop Rules",
           "Electric Toothbrush Replacement-Head Guide: Model, Connector, Bristle and Seller Check",
+          "How to Ask for a Beard Trim: Length, Neckline and What to Keep",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -6157,6 +6197,42 @@
       ]
     },
     {
+      "slug": "how-to-ask-for-a-beard-trim.html",
+      "canonical": "https://beautifulmensclub.com/how-to-ask-for-a-beard-trim.html",
+      "title": "How to Ask for a Beard Trim: Length, Neckline and What to Keep — Beautiful Men's Club",
+      "h1": "How to Ask for a Beard Trim: Length, Neckline and What to Keep",
+      "department": "grooming",
+      "angle": "Give your barber a precise beard-trim brief: what length stays, how to handle the neckline, and which changes need your approval.",
+      "searchIntent": "how to ask barber for beard trim instructions keep length neckline grow out mustache consultation",
+      "published": "2026-12-25",
+      "modified": "2026-12-25",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Tell the barber what the appointment is for",
+          "Bring one photo with a reason attached",
+          "Set three boundaries while looking straight ahead",
+          "Say what should trigger a check-in",
+          "Leave yourself a note for next time",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.aad.org/public/everyday-care/skin-care-secrets/face/healthy-beard",
+          "https://dos.ny.gov/system/files/documents/2024/05/barber.pdf"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "how-to-ask-for-a-beard-trim.html"
+      ]
+    },
+    {
       "slug": "how-to-ask-for-a-professional-reference.html",
       "canonical": "https://beautifulmensclub.com/how-to-ask-for-a-professional-reference.html",
       "title": "How to Ask for a Professional Reference Without Putting Someone on the Spot — Beautiful Men's Club",
@@ -6556,6 +6632,54 @@
       ]
     },
     {
+      "slug": "how-to-measure-for-curtains.html",
+      "canonical": "https://beautifulmensclub.com/how-to-measure-for-curtains.html",
+      "title": "How to Measure for Curtains: Rod Width, Panel Width and Drop — Beautiful Men's Club",
+      "h1": "How to Measure for Curtains: Rod Width, Panel Width and Drop",
+      "department": "life",
+      "angle": "Measure curtains by window width, usable rod span, finished panel width and drop. Use the worked example to check coverage before ordering.",
+      "searchIntent": "how to measure for curtains rod width panel width curtain drop rod pocket two panels",
+      "published": "2026-12-25",
+      "modified": "2026-12-25",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [
+        {
+          "href": "https://www.amazon.com/s?k=hand%20drawn%20rod%20pocket%20curtain%20panels%20no%20operating%20cord&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        },
+        {
+          "href": "https://www.amazon.com/s?k=fixed%20wall%20mount%20curtain%20rod%20rod%20pocket%20curtains%20brackets&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        }
+      ],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Decide what the curtains need to do",
+          "Measure the rod and the open position",
+          "Use the listing units: a worked example",
+          "Measure drop with the actual heading in mind",
+          "Do a return-window fit check before altering anything",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading",
+          "Useful things. Better reasons."
+        ],
+        "citedSources": [
+          "https://www.ikea.com/gb/en/rooms/bedroom/how-to/how-to-choose-curtain-lengths-pub60bc03d0/",
+          "https://www.cpsc.gov/gocordless"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "how-to-measure-for-curtains.html"
+      ]
+    },
+    {
       "slug": "how-to-order-wine-at-a-restaurant.html",
       "canonical": "https://beautifulmensclub.com/how-to-order-wine-at-a-restaurant.html",
       "title": "How to Order Wine at a Restaurant Without Bluffing — Beautiful Men's Club",
@@ -6913,6 +7037,7 @@
           "Lock the plates. Prove the door. Build the coffee station.",
           "Match the head. Close the leftovers. Clear the winter door.",
           "Save the jacket. Share the rack. Ask for the reference.",
+          "Measure the window. Find the right swim class. Brief the barber.",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -7262,7 +7387,7 @@
       "title": "Men's Field Library — Beautiful Men's Club",
       "h1": "Find the answer. Get on with your life.",
       "department": "library",
-      "angle": "Search 373 practical men",
+      "angle": "Search 376 practical men",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -7744,7 +7869,11 @@
           "Save the jacket. Share the rack. Ask for the reference.",
           "Jacket Zipper Repair: Match the Slider or Replace the Zip",
           "How to Work In at the Gym: Share the Rack Without the Guesswork",
-          "How to Ask for a Professional Reference Without Putting Someone on the Spot"
+          "How to Ask for a Professional Reference Without Putting Someone on the Spot",
+          "Measure the window. Find the right swim class. Brief the barber.",
+          "How to Measure for Curtains: Rod Width, Panel Width and Drop",
+          "Adult Beginner Swim Lessons: How to Choose Your First Class",
+          "How to Ask for a Beard Trim: Length, Neckline and What to Keep"
         ],
         "citedSources": []
       },
@@ -7948,6 +8077,7 @@
           "Holiday Leftovers Safety File: Cool, Label, Freeze, Reheat or Discard",
           "Winter Guest Arrival Plan: Walkway, Coats, Wet Boots and a Clear Exit",
           "How to Ask for a Professional Reference Without Putting Someone on the Spot",
+          "How to Measure for Curtains: Rod Width, Panel Width and Drop",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -10583,6 +10713,7 @@
           "Build the home routine",
           "The working checklist",
           "Frequently asked questions",
+          "Related guide",
           "Useful things. Better reasons."
         ],
         "citedSources": []

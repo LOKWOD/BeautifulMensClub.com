@@ -1,66 +1,67 @@
 {
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Image-free article and card layouts; no new editorial or product photos."
+    "note": "Image-free editorial and card layouts. The curtain guide uses only text commerce links."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-12-23",
     "window": "2026-11-23 through 2026-12-20",
-    "signal": "Eight impressions, zero clicks, no query rows; the sitemap report showed 293 submitted URLs and zero reported indexed. That is a report snapshot, not proof that every URL is unindexed.",
-    "decision": "No Data-led topic was justified. Strengthen crawl routes through the homepage, Library, three department hubs, sitemap and reciprocal related links from nine established guides.",
-    "ignored": "Four impressions each for confident conversation and first-date style; isolated one-impression rows for kettlebells, socks and other guides were too weak to drive selection."
+    "signal": "Eight impressions, zero clicks, no query rows. The sitemap snapshot shows 293 submitted and zero reported indexed; the sitemap last-download date was December 4.",
+    "decision": "No data-led topic. Address discoverability with nine reciprocal paths and regenerated homepage, Library, department and sitemap coverage; the snapshot does not establish current Google indexing.",
+    "ignored": "Four impressions each for first-date style and confident conversation, and single impressions for socks, suit alterations and kettlebells, were not enough to change topic selection."
   },
   "monetization": {
-    "affiliateLinksAdded": 0,
-    "program": "No new commercial placements",
-    "placement": "No generic replacement-slider searches: a useful link depends on the exact part code. Existing disclosures and pipeline are unchanged."
+    "affiliateLinksAdded": 2,
+    "program": "Existing Amazon Associates",
+    "trackingId": "beautifulmensclub-20",
+    "placement": "Two sponsored, disclosed, text-only category links on the curtain guide; fit and mounting must be checked before buying. The two service guides are noncommercial."
   },
   "authority": {
-    "action": "Published a repair-counter decision guide with a reusable zipper identification and handoff record, based on manufacturer documentation. Added nine reciprocal paths from established guides.",
-    "cluster": "Style repair and garment maintenance, shared gym equipment and exercise substitutions, and job-search preparation.",
-    "opportunity": "No outreach opportunities logged or contacted; authority work stayed on-site."
+    "action": "Published a worked curtain-sizing example and reusable four-measure worksheet that separate glass width, rod span, fabric width and hanging drop; added nine reciprocal topic links.",
+    "cluster": "Room layout and hardware, beginner movement and coaching, and barber-to-home grooming maintenance.",
+    "opportunity": "No qualified outreach opportunities logged or contacted."
   },
-  "diversity": "A product-compatibility guide for repairing clothing, practical scripts and decision branches for sharing equipment, and a privacy-aware career communication guide answer three separate questions across Style, Fitness and Life.",
+  "diversity": "A purchase worksheet, a coached-skill class selection guide and a service conversation brief cover three distinct reader questions across Life, Fitness and Grooming.",
   "surfaces": [
     "homepage",
-    "Style hub",
-    "Fitness hub",
-    "Life hub",
-    "Library search index",
+    "Life",
+    "Fitness",
+    "Grooming",
+    "Library search",
     "sitemap",
     "publication manifest",
     "content inventory",
-    "nine new reciprocal related-guide links"
+    "nine additional reciprocal links"
   ],
   "pages": [
     {
-      "slug": "jacket-zipper-slider-replacement-guide.html",
-      "title": "Jacket Zipper Repair: Match the Slider or Replace the Zip",
-      "category": "STYLE",
-      "department": "style.html",
-      "portfolioLabel": "Authority-expansion",
-      "searchIntent": "jacket zipper slider replacement matching size coil molded metal two-way separable zipper repair",
-      "affiliateLinksExpected": 0
-    },
-    {
-      "slug": "gym-work-in-equipment-sharing-guide.html",
-      "title": "How to Work In at the Gym: Share the Rack Without the Guesswork",
-      "category": "FITNESS",
-      "department": "fitness.html",
-      "portfolioLabel": "Authority-expansion",
-      "searchIntent": "gym work in meaning ask to share squat rack cable machine weights between sets etiquette",
-      "affiliateLinksExpected": 0
-    },
-    {
-      "slug": "how-to-ask-for-a-professional-reference.html",
-      "title": "How to Ask for a Professional Reference Without Putting Someone on the Spot",
+      "slug": "how-to-measure-for-curtains.html",
+      "title": "How to Measure for Curtains: Rod Width, Panel Width and Drop",
       "category": "LIFE",
       "department": "life.html",
+      "portfolioLabel": "Authority-expansion",
+      "searchIntent": "how to measure for curtains rod width panel width curtain drop rod pocket two panels",
+      "affiliateLinksExpected": 2
+    },
+    {
+      "slug": "adult-beginner-swim-lessons-guide.html",
+      "title": "Adult Beginner Swim Lessons: How to Choose Your First Class",
+      "category": "FITNESS",
+      "department": "fitness.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "how to ask someone to be a professional job reference email example former boss confidential search follow up",
+      "searchIntent": "adult beginner swim lessons choose class water confidence supervised first swimming lesson",
+      "affiliateLinksExpected": 0
+    },
+    {
+      "slug": "how-to-ask-for-a-beard-trim.html",
+      "title": "How to Ask for a Beard Trim: Length, Neckline and What to Keep",
+      "category": "GROOMING",
+      "department": "grooming.html",
+      "portfolioLabel": "Authority-expansion",
+      "searchIntent": "how to ask barber for beard trim instructions keep length neckline grow out mustache consultation",
       "affiliateLinksExpected": 0
     }
   ]
