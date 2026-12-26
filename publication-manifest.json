@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Image-free editorial and card layouts. The curtain guide uses only text commerce links."
+    "note": "Image-free editorial layouts and text-only affiliate category links."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-12-23",
     "window": "2026-11-23 through 2026-12-20",
-    "signal": "Eight impressions, zero clicks, no query rows. The sitemap snapshot shows 293 submitted and zero reported indexed; the sitemap last-download date was December 4.",
-    "decision": "No data-led topic. Address discoverability with nine reciprocal paths and regenerated homepage, Library, department and sitemap coverage; the snapshot does not establish current Google indexing.",
-    "ignored": "Four impressions each for first-date style and confident conversation, and single impressions for socks, suit alterations and kettlebells, were not enough to change topic selection."
+    "signal": "Eight impressions, zero clicks, no query rows. The sitemap snapshot showed 293 submitted and zero reported indexed; last downloaded December 4.",
+    "decision": "No query-led guide. Prioritize hub, sitemap, Library and contextual crawl paths. The snapshot is not a current site-wide index count.",
+    "ignored": "First-date style and confident conversation each had four impressions; the one-impression category and trust-adjacent page rows were also too small to redirect the batch."
   },
   "monetization": {
     "affiliateLinksAdded": 2,
     "program": "Existing Amazon Associates",
     "trackingId": "beautifulmensclub-20",
-    "placement": "Two sponsored, disclosed, text-only category links on the curtain guide; fit and mounting must be checked before buying. The two service guides are noncommercial."
+    "placement": "Two disclosed, sponsored text-only cap category comparisons. No shopping links on the label decoder or book club guide."
   },
   "authority": {
-    "action": "Published a worked curtain-sizing example and reusable four-measure worksheet that separate glass width, rod span, fabric width and hanging drop; added nine reciprocal topic links.",
-    "cluster": "Room layout and hardware, beginner movement and coaching, and barber-to-home grooming maintenance.",
-    "opportunity": "No qualified outreach opportunities logged or contacted."
+    "action": "Published an original 60-minute book-club agenda, facilitator scripts and a reusable opening-and-closing template; added nine reciprocal discovery links.",
+    "cluster": "Hosting and facilitation, practical garment fit, and grooming label transparency.",
+    "opportunity": "No new outreach opportunities logged or contacted."
   },
-  "diversity": "A purchase worksheet, a coached-skill class selection guide and a service conversation brief cover three distinct reader questions across Life, Fitness and Grooming.",
+  "diversity": "A pre-purchase fit decision, a grooming claim-verification workflow, and a minute-by-minute hosting plan answer different questions in three departments.",
   "surfaces": [
     "homepage",
-    "Life",
-    "Fitness",
+    "Style",
     "Grooming",
+    "Life",
     "Library search",
     "sitemap",
     "publication manifest",
@@ -38,30 +38,30 @@
   ],
   "pages": [
     {
-      "slug": "how-to-measure-for-curtains.html",
-      "title": "How to Measure for Curtains: Rod Width, Panel Width and Drop",
-      "category": "LIFE",
-      "department": "life.html",
+      "slug": "mens-baseball-cap-fitting-buying-guide.html",
+      "title": "Baseball Cap Fit: How to Measure Your Head and Choose a Crown",
+      "category": "STYLE",
+      "department": "style.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "how to measure for curtains rod width panel width curtain drop rod pocket two panels",
+      "searchIntent": "how to measure baseball cap size fitted adjustable baseball hat low profile crown depth glasses cap fit sizing",
       "affiliateLinksExpected": 2
     },
     {
-      "slug": "adult-beginner-swim-lessons-guide.html",
-      "title": "Adult Beginner Swim Lessons: How to Choose Your First Class",
-      "category": "FITNESS",
-      "department": "fitness.html",
-      "portfolioLabel": "Exploration",
-      "searchIntent": "adult beginner swim lessons choose class water confidence supervised first swimming lesson",
-      "affiliateLinksExpected": 0
-    },
-    {
-      "slug": "how-to-ask-for-a-beard-trim.html",
-      "title": "How to Ask for a Beard Trim: Length, Neckline and What to Keep",
+      "slug": "fragrance-free-vs-unscented-grooming-labels.html",
+      "title": "Fragrance-Free vs. Unscented: How to Read Grooming Labels",
       "category": "GROOMING",
       "department": "grooming.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "how to ask barber for beard trim instructions keep length neckline grow out mustache consultation",
+      "searchIntent": "fragrance free vs unscented grooming cosmetics label masking fragrance ingredients fragrance allergy manufacturer verification",
+      "affiliateLinksExpected": 0
+    },
+    {
+      "slug": "how-to-host-a-first-book-club-meeting.html",
+      "title": "How to Host Your First Book Club Meeting: A 60-Minute Plan",
+      "category": "LIFE",
+      "department": "life.html",
+      "portfolioLabel": "Exploration",
+      "searchIntent": "how to host first book club meeting sixty minute agenda discussion prompts facilitation spoilers group reading",
       "affiliateLinksExpected": 0
     }
   ]

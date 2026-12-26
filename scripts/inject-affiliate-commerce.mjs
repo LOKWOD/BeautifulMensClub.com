@@ -8,6 +8,10 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  baseballCapFit: [
+    ["adult fitted baseball cap closed back sized", "Closed-back fitted baseball caps", "Check the exact model’s size chart, crown depth, band shape, and return conditions. Skip results that don’t specify the fitted size series."],
+    ["adult low profile adjustable baseball cap strapback", "Low-profile adjustable strapback caps", "Confirm the circumference range, rear closure, stated crown profile and brim clearance with glasses before ordering."]
+  ],
   cordlessCurtainFit: [
     ["hand drawn rod pocket curtain panels no operating cord", "Hand-drawn rod-pocket curtain panels", "Compare finished width per panel, number of panels, drop measured from the actual hanging point, pocket opening and care. Skip cord-operated results and do not assume a panel will block light at the edges."],
     ["fixed wall mount curtain rod rod pocket curtains brackets", "Fixed wall-mounted curtain rods", "Check usable span without finials, diameter against the selected pocket, projection, support positions, substrate and documented load limits before choosing. A center bracket can change where the panels meet."]
@@ -646,6 +650,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "mens-baseball-cap-fitting-buying-guide.html") return catalog.baseballCapFit;
+  if (["fragrance-free-vs-unscented-grooming-labels.html", "how-to-host-a-first-book-club-meeting.html"].includes(normalized)) return null;
   if (normalized === "how-to-measure-for-curtains.html") return catalog.cordlessCurtainFit;
   if (["adult-beginner-swim-lessons-guide.html", "how-to-ask-for-a-beard-trim.html"].includes(normalized)) return null;
   // No category fallback for exact-part triage or non-shopping editorial.

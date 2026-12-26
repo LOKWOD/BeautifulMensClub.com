@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-25T18:56:03.084Z",
+  "generatedAt": "2026-12-26T18:24:16.764Z",
   "site": "https://beautifulmensclub.com",
   "scope": "All root HTML pages, including Style, Grooming, Fitness, Life, Standards, Library, homepage and support/trust pages.",
-  "pageCount": 360,
+  "pageCount": 363,
   "departmentCounts": {
     "support": 2,
     "standards": 3,
     "fitness": 61,
-    "life": 157,
-    "grooming": 51,
-    "style": 84,
+    "life": 158,
+    "grooming": 52,
+    "style": 85,
     "index": 1,
     "library": 1
   },
-  "libraryPageCount": 352,
-  "sitemapPageCount": 359,
-  "affiliatePlacementCount": 416,
+  "libraryPageCount": 355,
+  "sitemapPageCount": 362,
+  "affiliatePlacementCount": 418,
   "imagePlacementCount": 1,
   "pages": [
     {
@@ -3411,6 +3411,43 @@
       ]
     },
     {
+      "slug": "fragrance-free-vs-unscented-grooming-labels.html",
+      "canonical": "https://beautifulmensclub.com/fragrance-free-vs-unscented-grooming-labels.html",
+      "title": "Fragrance-Free vs. Unscented: How to Read Grooming Labels — Beautiful Men's Club",
+      "h1": "Fragrance-Free vs. Unscented: How to Read Grooming Labels",
+      "department": "grooming",
+      "angle": "Distinguish fragrance-free, unscented and naturally scented grooming claims, then verify the exact formula and know when to seek help.",
+      "searchIntent": "fragrance free vs unscented grooming cosmetics label masking fragrance ingredients fragrance allergy manufacturer verification",
+      "published": "2026-12-26",
+      "modified": "2026-12-26",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Decide whether the problem is odor or an ingredient",
+          "Translate the words on the front without overreading them",
+          "Verify the exact formula, not the product family",
+          "Make one change and keep a short record",
+          "Know when the front label is enough",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.fda.gov/cosmetics/cosmetic-ingredients/fragrances-cosmetics",
+          "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin",
+          "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "fragrance-free-vs-unscented-grooming-labels.html"
+      ]
+    },
+    {
       "slug": "frozen-pipe-prevention-thawing-guide.html",
       "canonical": "https://beautifulmensclub.com/frozen-pipe-prevention-thawing-guide.html",
       "title": "Frozen Pipe Prevention and Thawing Guide: Map, Shut Off and Respond — Beautiful Men's Club",
@@ -3805,6 +3842,7 @@
           "Men's Fingernail Clipper Buying and Hygiene Guide: Jaw Fit, Edge Alignment, Cleaning and Stop Rules",
           "Electric Toothbrush Replacement-Head Guide: Model, Connector, Bristle and Seller Check",
           "How to Ask for a Beard Trim: Length, Neckline and What to Keep",
+          "Fragrance-Free vs. Unscented: How to Read Grooming Labels",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -6555,6 +6593,42 @@
       ]
     },
     {
+      "slug": "how-to-host-a-first-book-club-meeting.html",
+      "canonical": "https://beautifulmensclub.com/how-to-host-a-first-book-club-meeting.html",
+      "title": "How to Host Your First Book Club Meeting: A 60-Minute Plan — Beautiful Men's Club",
+      "h1": "How to Host Your First Book Club Meeting: A 60-Minute Plan",
+      "department": "life",
+      "angle": "Host a first book club meeting with an invitation template, spoiler boundary, timed agenda, practical prompts and a simple handoff.",
+      "searchIntent": "how to host first book club meeting sixty minute agenda discussion prompts facilitation spoilers group reading",
+      "published": "2026-12-26",
+      "modified": "2026-12-26",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Choose the first book for access as well as interest",
+          "Give the hour a shape",
+          "Ask for evidence instead of an approval rating",
+          "Make room without calling people out",
+          "End with a decision that can survive the group chat",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.hclib.org/en/programs/books-reading/book-clubs",
+          "https://www.ala.org/sites/default/files/tools/content/PPO_LTC_Fac_Guide%20-%20revised%20v3_0.pdf"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "how-to-host-a-first-book-club-meeting.html"
+      ]
+    },
+    {
       "slug": "how-to-host-a-game-night.html",
       "canonical": "https://beautifulmensclub.com/how-to-host-a-game-night.html",
       "title": "How to Host a Game Night: Guests, Games, Food, Timing and a Clean Finish — Beautiful Men's Club",
@@ -7038,6 +7112,7 @@
           "Match the head. Close the leftovers. Clear the winter door.",
           "Save the jacket. Share the rack. Ask for the reference.",
           "Measure the window. Find the right swim class. Brief the barber.",
+          "Fit the cap. Read the label. Lead the discussion.",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -7387,7 +7462,7 @@
       "title": "Men's Field Library — Beautiful Men's Club",
       "h1": "Find the answer. Get on with your life.",
       "department": "library",
-      "angle": "Search 376 practical men",
+      "angle": "Search 379 practical men",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -7873,7 +7948,11 @@
           "Measure the window. Find the right swim class. Brief the barber.",
           "How to Measure for Curtains: Rod Width, Panel Width and Drop",
           "Adult Beginner Swim Lessons: How to Choose Your First Class",
-          "How to Ask for a Beard Trim: Length, Neckline and What to Keep"
+          "How to Ask for a Beard Trim: Length, Neckline and What to Keep",
+          "Fit the cap. Read the label. Lead the discussion.",
+          "Baseball Cap Fit: How to Measure Your Head and Choose a Crown",
+          "Fragrance-Free vs. Unscented: How to Read Grooming Labels",
+          "How to Host Your First Book Club Meeting: A 60-Minute Plan"
         ],
         "citedSources": []
       },
@@ -8078,6 +8157,7 @@
           "Winter Guest Arrival Plan: Walkway, Coats, Wet Boots and a Clear Exit",
           "How to Ask for a Professional Reference Without Putting Someone on the Spot",
           "How to Measure for Curtains: Rod Width, Panel Width and Drop",
+          "How to Host Your First Book Club Meeting: A 60-Minute Plan",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -8609,6 +8689,55 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-10-25.mjs"
+      ]
+    },
+    {
+      "slug": "mens-baseball-cap-fitting-buying-guide.html",
+      "canonical": "https://beautifulmensclub.com/mens-baseball-cap-fitting-buying-guide.html",
+      "title": "Baseball Cap Fit: How to Measure Your Head and Choose a Crown — Beautiful Men's Club",
+      "h1": "Baseball Cap Fit: How to Measure Your Head and Choose a Crown",
+      "department": "style",
+      "angle": "Measure for a baseball cap, separate band size from crown depth, and choose fitted, stretch-fit or adjustable with a practical try-on.",
+      "searchIntent": "how to measure baseball cap size fitted adjustable baseball hat low profile crown depth glasses cap fit sizing",
+      "published": "2026-12-26",
+      "modified": "2026-12-26",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [
+        {
+          "href": "https://www.amazon.com/s?k=adult%20fitted%20baseball%20cap%20closed%20back%20sized&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        },
+        {
+          "href": "https://www.amazon.com/s?k=adult%20low%20profile%20adjustable%20baseball%20cap%20strapback&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        }
+      ],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Measure where the band will rest",
+          "Choose how much adjustment you need",
+          "Diagnose the crown and shape separately",
+          "Run a five-minute fit check before committing",
+          "Care for the band and keep a useful fit record",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading",
+          "Useful things. Better reasons."
+        ],
+        "citedSources": [
+          "https://www.neweracap.com/pages/sizing-chart",
+          "https://www.neweracap.com/blogs/stories/find-your-fit-which-new-era-cap-is-right-for-you",
+          "https://help.neweracap.com/hc/en-us/articles/4420830186765-Product"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "mens-baseball-cap-fitting-buying-guide.html"
       ]
     },
     {
@@ -16159,6 +16288,7 @@
           "Men's Trouser Hem and Break Guide: Shoe Pairing, Cuffs and a Tailor Brief",
           "Men's Dress-Shoelace Buying and Lacing Guide: Length, Shape, Finish and Fit",
           "Jacket Zipper Repair: Match the Slider or Replace the Zip",
+          "Baseball Cap Fit: How to Measure Your Head and Choose a Crown",
           "Useful things. Better reasons."
         ],
         "citedSources": []
