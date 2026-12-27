@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2026-12-27",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "Image-free editorial layouts and text-only affiliate category links."
+    "note": "All three articles and their cards are image-free. One clearly disclosed category text link; no product images."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-12-23",
     "window": "2026-11-23 through 2026-12-20",
-    "signal": "Eight impressions, zero clicks, no query rows. The sitemap snapshot showed 293 submitted and zero reported indexed; last downloaded December 4.",
-    "decision": "No query-led guide. Prioritize hub, sitemap, Library and contextual crawl paths. The snapshot is not a current site-wide index count.",
-    "ignored": "First-date style and confident conversation each had four impressions; the one-impression category and trust-adjacent page rows were also too small to redirect the batch."
+    "signal": "Eight impressions and zero clicks, with no query rows. Sitemap last downloaded December 4; snapshot reported 293 submitted and zero indexed.",
+    "decision": "No data-led article. Strengthen homepage, hub, Library and sitemap paths and add nine contextual links. A historical sitemap snapshot does not establish current site-wide indexing.",
+    "ignored": "The four-impression rows for confident conversation and first-date style, plus the single-impression kettlebell and clothing-fit rows, were not enough to choose or retitle topics."
   },
   "monetization": {
-    "affiliateLinksAdded": 2,
+    "affiliateLinksAdded": 1,
     "program": "Existing Amazon Associates",
     "trackingId": "beautifulmensclub-20",
-    "placement": "Two disclosed, sponsored text-only cap category comparisons. No shopping links on the label decoder or book club guide."
+    "placement": "One sponsored, disclosed text-only external USB backup-drive category link on the archive guide. Helmet and video-interview guidance remain noncommercial."
   },
   "authority": {
-    "action": "Published an original 60-minute book-club agenda, facilitator scripts and a reusable opening-and-closing template; added nine reciprocal discovery links.",
-    "cluster": "Hosting and facilitation, practical garment fit, and grooming label transparency.",
-    "opportunity": "No new outreach opportunities logged or contacted."
+    "action": "Published a family-photo restore drill with a transferable handoff record, plus a bike-helmet fit and inspection card. Added nine reciprocal links from established pages.",
+    "cluster": "Family records and recovery, outdoor safety and fit, and job-interview preparation.",
+    "opportunity": "No qualified outreach opportunities logged or contacted."
   },
-  "diversity": "A pre-purchase fit decision, a grooming claim-verification workflow, and a minute-by-minute hosting plan answer different questions in three departments.",
+  "diversity": "A high-intent safety equipment fit decision, a digital preservation workflow, and a camera-specific outfit rehearsal answer different questions across three departments.",
   "surfaces": [
     "homepage",
-    "Style",
-    "Grooming",
+    "Fitness",
     "Life",
+    "Style",
     "Library search",
     "sitemap",
     "publication manifest",
@@ -38,30 +38,30 @@
   ],
   "pages": [
     {
-      "slug": "mens-baseball-cap-fitting-buying-guide.html",
-      "title": "Baseball Cap Fit: How to Measure Your Head and Choose a Crown",
-      "category": "STYLE",
-      "department": "style.html",
+      "slug": "adult-bike-helmet-buying-fit-guide.html",
+      "title": "Adult Bicycle Helmet Fit: What to Check Before You Buy",
+      "category": "FITNESS",
+      "department": "fitness.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "how to measure baseball cap size fitted adjustable baseball hat low profile crown depth glasses cap fit sizing",
-      "affiliateLinksExpected": 2
-    },
-    {
-      "slug": "fragrance-free-vs-unscented-grooming-labels.html",
-      "title": "Fragrance-Free vs. Unscented: How to Read Grooming Labels",
-      "category": "GROOMING",
-      "department": "grooming.html",
-      "portfolioLabel": "Authority-expansion",
-      "searchIntent": "fragrance free vs unscented grooming cosmetics label masking fragrance ingredients fragrance allergy manufacturer verification",
+      "searchIntent": "adult bicycle helmet fit sizing CPSC label how to buy bike helmet chin strap commuting glasses replace after crash",
       "affiliateLinksExpected": 0
     },
     {
-      "slug": "how-to-host-a-first-book-club-meeting.html",
-      "title": "How to Host Your First Book Club Meeting: A 60-Minute Plan",
+      "slug": "family-photo-archive-backup-restore-guide.html",
+      "title": "Build a Family Photo Archive You Can Actually Restore",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "how to host first book club meeting sixty minute agenda discussion prompts facilitation spoilers group reading",
+      "searchIntent": "organize family photos digital archive originals multiple copies photo backup test restore naming captions maintenance",
+      "affiliateLinksExpected": 1
+    },
+    {
+      "slug": "what-to-wear-for-a-video-interview.html",
+      "title": "What to Wear for a Video Interview: The 90-Second Camera Test",
+      "category": "STYLE",
+      "department": "style.html",
+      "portfolioLabel": "Authority-expansion",
+      "searchIntent": "what to wear for a video interview men camera clothes formal business casual patterns glasses on screen test",
       "affiliateLinksExpected": 0
     }
   ]

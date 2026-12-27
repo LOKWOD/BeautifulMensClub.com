@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-26T18:24:16.764Z",
+  "generatedAt": "2026-12-27T18:41:39.942Z",
   "site": "https://beautifulmensclub.com",
   "scope": "All root HTML pages, including Style, Grooming, Fitness, Life, Standards, Library, homepage and support/trust pages.",
-  "pageCount": 363,
+  "pageCount": 366,
   "departmentCounts": {
     "support": 2,
     "standards": 3,
-    "fitness": 61,
-    "life": 158,
+    "fitness": 62,
+    "life": 159,
     "grooming": 52,
-    "style": 85,
+    "style": 86,
     "index": 1,
     "library": 1
   },
-  "libraryPageCount": 355,
-  "sitemapPageCount": 362,
-  "affiliatePlacementCount": 418,
+  "libraryPageCount": 358,
+  "sitemapPageCount": 365,
+  "affiliatePlacementCount": 419,
   "imagePlacementCount": 1,
   "pages": [
     {
@@ -205,6 +205,44 @@
       },
       "generatorOrSourceFiles": [
         "adult-beginner-swim-lessons-guide.html"
+      ]
+    },
+    {
+      "slug": "adult-bike-helmet-buying-fit-guide.html",
+      "canonical": "https://beautifulmensclub.com/adult-bike-helmet-buying-fit-guide.html",
+      "title": "Adult Bicycle Helmet Fit: What to Check Before You Buy — Beautiful Men's Club",
+      "h1": "Adult Bicycle Helmet Fit: What to Check Before You Buy",
+      "department": "fitness",
+      "angle": "Check the U.S. bicycle helmet label, fit by head shape and straps, and choose useful features without buying a helmet you cannot verify.",
+      "searchIntent": "adult bicycle helmet fit sizing CPSC label how to buy bike helmet chin strap commuting glasses replace after crash",
+      "published": "2026-12-27",
+      "modified": "2026-12-27",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Check the intended activity and label first",
+          "Get a size range, then try the shell shape",
+          "Check forehead coverage, straps and retention",
+          "Pay for features you’ll use, not a claim you can’t verify",
+          "Write the retirement rule before the first ride",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.cpsc.gov/FAQ/Bicycle-Helmets",
+          "https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-07/bike-safety-fitting-helmet.pdf",
+          "https://www.cpsc.gov/Recalls",
+          "https://www.cdc.gov/heads-up/safety/"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "adult-bike-helmet-buying-fit-guide.html"
       ]
     },
     {
@@ -860,6 +898,7 @@
           "Create a five-day rotation",
           "The working checklist",
           "Frequently asked questions",
+          "Related guide",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -3061,6 +3100,50 @@
       ]
     },
     {
+      "slug": "family-photo-archive-backup-restore-guide.html",
+      "canonical": "https://beautifulmensclub.com/family-photo-archive-backup-restore-guide.html",
+      "title": "Build a Family Photo Archive You Can Actually Restore — Beautiful Men's Club",
+      "h1": "Build a Family Photo Archive You Can Actually Restore",
+      "department": "life",
+      "angle": "Create a family photo archive with original files, searchable captions, independent copies and a restore drill another person can repeat.",
+      "searchIntent": "organize family photos digital archive originals multiple copies photo backup test restore naming captions maintenance",
+      "published": "2026-12-27",
+      "modified": "2026-12-27",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [
+        {
+          "href": "https://www.amazon.com/s?k=external%20USB%20hard%20drive%20for%20local%20computer%20backup&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        }
+      ],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Choose a first box or folder you can finish",
+          "Make the file usable outside the photo app",
+          "Give each copy a different job",
+          "Restore into an empty folder, not over the original",
+          "Separate permission to store from permission to share",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading",
+          "Useful things. Better reasons."
+        ],
+        "citedSources": [
+          "https://www.archives.gov/preservation/family-archives/digitizing",
+          "https://blogs.loc.gov/thesignal/2011/06/confessions-of-an-imperfect-personal-digital-archivist/",
+          "https://blogs.loc.gov/thesignal/2011/11/photo-sharing-sites-as-digital-preservation-tools/"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "family-photo-archive-backup-restore-guide.html"
+      ]
+    },
+    {
       "slug": "first-date-style.html",
       "canonical": "https://beautifulmensclub.com/first-date-style.html",
       "title": "The First-Date Style Guide for Men — Beautiful Men's Club",
@@ -3252,6 +3335,7 @@
           "Barbell Collar Buying and Compatibility Guide: Sleeve, Lock, Load and Inspection",
           "How to Work In at the Gym: Share the Rack Without the Guesswork",
           "Adult Beginner Swim Lessons: How to Choose Your First Class",
+          "Adult Bicycle Helmet Fit: What to Check Before You Buy",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -7113,6 +7197,7 @@
           "Save the jacket. Share the rack. Ask for the reference.",
           "Measure the window. Find the right swim class. Brief the barber.",
           "Fit the cap. Read the label. Lead the discussion.",
+          "Fit the helmet. Restore the photos. Check the frame.",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -7462,7 +7547,7 @@
       "title": "Men's Field Library — Beautiful Men's Club",
       "h1": "Find the answer. Get on with your life.",
       "department": "library",
-      "angle": "Search 379 practical men",
+      "angle": "Search 382 practical men",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -7952,7 +8037,11 @@
           "Fit the cap. Read the label. Lead the discussion.",
           "Baseball Cap Fit: How to Measure Your Head and Choose a Crown",
           "Fragrance-Free vs. Unscented: How to Read Grooming Labels",
-          "How to Host Your First Book Club Meeting: A 60-Minute Plan"
+          "How to Host Your First Book Club Meeting: A 60-Minute Plan",
+          "Fit the helmet. Restore the photos. Check the frame.",
+          "Adult Bicycle Helmet Fit: What to Check Before You Buy",
+          "Build a Family Photo Archive You Can Actually Restore",
+          "What to Wear for a Video Interview: The 90-Second Camera Test"
         ],
         "citedSources": []
       },
@@ -8158,6 +8247,7 @@
           "How to Ask for a Professional Reference Without Putting Someone on the Spot",
           "How to Measure for Curtains: Rod Width, Panel Width and Drop",
           "How to Host Your First Book Club Meeting: A 60-Minute Plan",
+          "Build a Family Photo Archive You Can Actually Restore",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -16289,6 +16379,7 @@
           "Men's Dress-Shoelace Buying and Lacing Guide: Length, Shape, Finish and Fit",
           "Jacket Zipper Repair: Match the Slider or Replace the Zip",
           "Baseball Cap Fit: How to Measure Your Head and Choose a Crown",
+          "What to Wear for a Video Interview: The 90-Second Camera Test",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -17083,6 +17174,42 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-11-01.mjs"
+      ]
+    },
+    {
+      "slug": "what-to-wear-for-a-video-interview.html",
+      "canonical": "https://beautifulmensclub.com/what-to-wear-for-a-video-interview.html",
+      "title": "What to Wear for a Video Interview: The 90-Second Camera Test — Beautiful Men's Club",
+      "h1": "What to Wear for a Video Interview: The 90-Second Camera Test",
+      "department": "style",
+      "angle": "Choose a video-interview outfit for the role and test collar, jacket, patterns and glare in the actual frame before the call.",
+      "searchIntent": "what to wear for a video interview men camera clothes formal business casual patterns glasses on screen test",
+      "published": "2026-12-27",
+      "modified": "2026-12-27",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Match the outfit to the appointment",
+          "Look for separation, not a universal best color",
+          "Run the 90-second recording",
+          "Fix glare and movement without buying more gear",
+          "Do the last check and move on to the interview",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.ewu.edu/careercenter/interviewing/",
+          "https://communicationprogram.wharton.upenn.edu/library/video-interviews/"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "what-to-wear-for-a-video-interview.html"
       ]
     },
     {

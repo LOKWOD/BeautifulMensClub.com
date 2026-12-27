@@ -8,6 +8,9 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  familyPhotoBackup: [
+    ["external USB hard drive for local computer backup", "External USB hard drives for an independent copy", "Compare usable capacity, connector and power needs, file-system support on the recovery computer, and seller return terms. An external drive is one copy, not a complete backup plan."]
+  ],
   baseballCapFit: [
     ["adult fitted baseball cap closed back sized", "Closed-back fitted baseball caps", "Check the exact model’s size chart, crown depth, band shape, and return conditions. Skip results that don’t specify the fitted size series."],
     ["adult low profile adjustable baseball cap strapback", "Low-profile adjustable strapback caps", "Confirm the circumference range, rear closure, stated crown profile and brim clearance with glasses before ordering."]
@@ -650,6 +653,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "family-photo-archive-backup-restore-guide.html") return catalog.familyPhotoBackup;
+  if (["adult-bike-helmet-buying-fit-guide.html", "what-to-wear-for-a-video-interview.html"].includes(normalized)) return null;
   if (normalized === "mens-baseball-cap-fitting-buying-guide.html") return catalog.baseballCapFit;
   if (["fragrance-free-vs-unscented-grooming-labels.html", "how-to-host-a-first-book-club-meeting.html"].includes(normalized)) return null;
   if (normalized === "how-to-measure-for-curtains.html") return catalog.cordlessCurtainFit;
