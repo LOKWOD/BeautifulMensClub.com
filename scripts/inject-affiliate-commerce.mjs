@@ -653,6 +653,9 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  // Exact-fit appointments, florist-selected attachments and callback scripts
+  // should not acquire unrelated category links from the keyword fallback.
+  if (["adult-hockey-skate-fit-buying-guide.html", "how-to-wear-a-boutonniere.html", "how-to-leave-a-useful-voicemail.html"].includes(normalized)) return null;
   if (normalized === "family-photo-archive-backup-restore-guide.html") return catalog.familyPhotoBackup;
   if (["adult-bike-helmet-buying-fit-guide.html", "what-to-wear-for-a-video-interview.html"].includes(normalized)) return null;
   if (normalized === "mens-baseball-cap-fitting-buying-guide.html") return catalog.baseballCapFit;

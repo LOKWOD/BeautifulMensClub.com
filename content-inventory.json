@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-27T18:41:39.942Z",
+  "generatedAt": "2026-12-28T18:48:50.543Z",
   "site": "https://beautifulmensclub.com",
   "scope": "All root HTML pages, including Style, Grooming, Fitness, Life, Standards, Library, homepage and support/trust pages.",
-  "pageCount": 366,
+  "pageCount": 369,
   "departmentCounts": {
     "support": 2,
     "standards": 3,
-    "fitness": 62,
-    "life": 159,
+    "fitness": 63,
+    "life": 160,
     "grooming": 52,
-    "style": 86,
+    "style": 87,
     "index": 1,
     "library": 1
   },
-  "libraryPageCount": 358,
-  "sitemapPageCount": 365,
+  "libraryPageCount": 361,
+  "sitemapPageCount": 368,
   "affiliatePlacementCount": 419,
   "imagePlacementCount": 1,
   "pages": [
@@ -243,6 +243,42 @@
       },
       "generatorOrSourceFiles": [
         "adult-bike-helmet-buying-fit-guide.html"
+      ]
+    },
+    {
+      "slug": "adult-hockey-skate-fit-buying-guide.html",
+      "canonical": "https://beautifulmensclub.com/adult-hockey-skate-fit-buying-guide.html",
+      "title": "Adult Hockey Skate Fit: What to Check Before You Buy — Beautiful Men's Club",
+      "h1": "Adult Hockey Skate Fit: What to Check Before You Buy",
+      "department": "fitness",
+      "angle": "Try adult player hockey skates by heel hold, toe room and boot volume. Compare two pairs and check sharpening, service parts and returns before buying.",
+      "searchIntent": "adult hockey skate fit buying guide skate size foot volume heel lock used skates pro shop runner replacement sharpening",
+      "published": "2026-12-28",
+      "modified": "2026-12-28",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Start with the ice time you actually have",
+          "Measure both feet, then test the shape",
+          "Give each option one reason to win",
+          "Agree on the first service and the return point",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.bauer.com/blogs/learn/ultimate-skate-buying-guide",
+          "https://www.bauer.com/pages/beginner-skates-guide",
+          "https://www.usahockey.com/news_article/show/971864-tips-for-buying-equipment-as-an-adult"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "adult-hockey-skate-fit-buying-guide.html"
       ]
     },
     {
@@ -3336,6 +3372,7 @@
           "How to Work In at the Gym: Share the Rack Without the Guesswork",
           "Adult Beginner Swim Lessons: How to Choose Your First Class",
           "Adult Bicycle Helmet Fit: What to Check Before You Buy",
+          "Adult Hockey Skate Fit: What to Check Before You Buy",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -6790,6 +6827,41 @@
       ]
     },
     {
+      "slug": "how-to-leave-a-useful-voicemail.html",
+      "canonical": "https://beautifulmensclub.com/how-to-leave-a-useful-voicemail.html",
+      "title": "How to Leave a Voicemail Someone Can Act On — Beautiful Men's Club",
+      "h1": "How to Leave a Voicemail Someone Can Act On",
+      "department": "life",
+      "angle": "Leave a short voicemail with your name, one clear request, a callback number and an honest deadline. Includes three scripts and a privacy check.",
+      "searchIntent": "how to leave a professional voicemail example callback voicemail script request deadline reference repair service privacy",
+      "published": "2026-12-28",
+      "modified": "2026-12-28",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Decide what the next person should do",
+          "Talk at the speed someone can write",
+          "Adapt one of these three messages",
+          "Close the loop without starting a pile of messages",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://case.edu/studentlife/careercenter/career-development/career-resources/tips-job-seekers/correspondence/phone-etiquette",
+          "https://www.saic.edu/capx/career-resources/professional-etiquette"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "how-to-leave-a-useful-voicemail.html"
+      ]
+    },
+    {
       "slug": "how-to-measure-for-curtains.html",
       "canonical": "https://beautifulmensclub.com/how-to-measure-for-curtains.html",
       "title": "How to Measure for Curtains: Rod Width, Panel Width and Drop — Beautiful Men's Club",
@@ -6956,6 +7028,41 @@
       ]
     },
     {
+      "slug": "how-to-wear-a-boutonniere.html",
+      "canonical": "https://beautifulmensclub.com/how-to-wear-a-boutonniere.html",
+      "title": "How to Wear a Boutonnière Without Fighting the Lapel — Beautiful Men's Club",
+      "h1": "How to Wear a Boutonnière Without Fighting the Lapel",
+      "department": "style",
+      "angle": "Choose a boutonnière that suits the jacket, identify a functional lapel buttonhole, and check pin placement, rentals and wedding-day handoff.",
+      "searchIntent": "how to wear pin a boutonniere left lapel real buttonhole sewn shut pocket square suit tuxedo florist wedding rental",
+      "published": "2026-12-28",
+      "modified": "2026-12-28",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Find out whether you’re meant to wear one",
+          "Identify the jacket’s attachment options",
+          "If it’s a pin-on piece, fit it before anyone wears the jacket",
+          "Make the florist-to-wearer handoff easy",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://ethosfloralevents.com/pin-a-boutonniere/",
+          "https://www.oliverwicks.com/article/how-to-put-on-boutonniere"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "how-to-wear-a-boutonniere.html"
+      ]
+    },
+    {
       "slug": "how-to-write-a-thank-you-note.html",
       "canonical": "https://beautifulmensclub.com/how-to-write-a-thank-you-note.html",
       "title": "How to Write a Thank-You Note: Gifts, Hosts, Work and Follow-Through — Beautiful Men's Club",
@@ -7085,6 +7192,7 @@
           "Seven rules. No secret handshake.",
           "Get in before it gets crowded.",
           "Buy fewer things. Choose them better.",
+          "Fit the skates. Pin the flower. Leave the message.",
           "Three better systems.",
           "A stronger room, a drier coat, a calmer table.",
           "A cleaner shave, a calmer account, a better-fitting shoe.",
@@ -7547,7 +7655,7 @@
       "title": "Men's Field Library — Beautiful Men's Club",
       "h1": "Find the answer. Get on with your life.",
       "department": "library",
-      "angle": "Search 382 practical men",
+      "angle": "Search 385 practical men",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -7590,6 +7698,10 @@
           "Know what the next issue should cover?",
           "Six guides worth saving.",
           "Ten systems that make the man easier to run.",
+          "Fit the skates. Pin the flower. Leave the message.",
+          "Adult Hockey Skate Fit: What to Check Before You Buy",
+          "How to Wear a Boutonnière Without Fighting the Lapel",
+          "How to Leave a Voicemail Someone Can Act On",
           "Three questions. Three useful answers.",
           "The Garment Steamer Buying Guide: Handheld, Travel or Standing?",
           "Dandruff or Dry Scalp? A Practical Way to Choose Your Next Step",
@@ -8248,6 +8360,7 @@
           "How to Measure for Curtains: Rod Width, Panel Width and Drop",
           "How to Host Your First Book Club Meeting: A 60-Minute Plan",
           "Build a Family Photo Archive You Can Actually Restore",
+          "How to Leave a Voicemail Someone Can Act On",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -16380,6 +16493,7 @@
           "Jacket Zipper Repair: Match the Slider or Replace the Zip",
           "Baseball Cap Fit: How to Measure Your Head and Choose a Crown",
           "What to Wear for a Video Interview: The 90-Second Camera Test",
+          "How to Wear a Boutonnière Without Fighting the Lapel",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -16995,6 +17109,7 @@
           "Change only when the event requires it",
           "The working checklist",
           "Frequently asked questions",
+          "Related guide",
           "Useful things. Better reasons."
         ],
         "citedSources": []

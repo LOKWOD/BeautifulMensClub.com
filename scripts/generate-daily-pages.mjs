@@ -72,14 +72,20 @@ function render(page) {
 </body></html>`;
 }
 
-function upsert(path, marker, block) {
+function upsert(path, marker, block, { beforeDailyArchive = false } = {}) {
   const full = join(root, path);
   let html = readFileSync(full, "utf8");
   const start = `<!-- ${marker} START -->`;
   const end = `<!-- ${marker} END -->`;
   const wrapped = `${start}\n${block}\n${end}`;
   const pattern = new RegExp(`${start.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}[\\s\\S]*?${end.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`);
-  html = pattern.test(html) ? html.replace(pattern, wrapped) : html.replace("</main>", `${wrapped}\n</main>`);
+  if (pattern.test(html)) {
+    html = html.replace(pattern, () => wrapped);
+  } else if (beforeDailyArchive && /<!-- BMC DAILY \d{4}-\d{2}-\d{2} START -->/.test(html)) {
+    html = html.replace(/<!-- BMC DAILY \d{4}-\d{2}-\d{2} START -->/, (first) => `${wrapped}\n${first}`);
+  } else {
+    html = html.replace("</main>", () => `${wrapped}\n</main>`);
+  }
   writeFileSync(full, html);
 }
 
@@ -107,14 +113,14 @@ for (const page of dailyBatch.pages) writeFileSync(join(root, page.slug), render
 for (const link of dailyBatch.reciprocalLinks || []) upsertReciprocalLink(link);
 
 const cards = dailyBatch.pages.map((page) => `<a class="library-card" href="${page.slug}" data-guide data-category="${page.category.toLowerCase()}" data-title="${esc(page.title)}" data-keywords="${esc(page.searchIntent)}"><small>${page.category} · NEW FIELD MANUAL</small><h2>${esc(page.title)}</h2><p>${esc(page.description)}</p><b>Read the guide →</b></a>`).join("");
-upsert("library.html", `BMC DAILY ${dailyBatch.date}`, `<section class="section" id="${esc(dailyBatch.libraryId)}"><div class="section-head"><p class="section-tag">${esc(dailyBatch.libraryTag)}</p><h2>${esc(dailyBatch.libraryTitle)}</h2><p>${esc(dailyBatch.libraryIntro)}</p></div><div class="guide-library">${cards}</div></section>`);
+upsert("library.html", `BMC DAILY ${dailyBatch.date}`, `<section class="section" id="${esc(dailyBatch.libraryId)}"><div class="section-head"><p class="section-tag">${esc(dailyBatch.libraryTag)}</p><h2>${esc(dailyBatch.libraryTitle)}</h2><p>${esc(dailyBatch.libraryIntro)}</p></div><div class="guide-library">${cards}</div></section>`, { beforeDailyArchive: true });
 
 for (const page of dailyBatch.pages) {
   const card = `<section class="section"><div class="section-head"><p class="section-tag">NEW FIELD MANUAL</p><h2>${esc(page.title)}</h2><p>${esc(page.description)}</p><a class="button outline" href="${page.slug}">Read the guide →</a></div></section>`;
   upsert(page.department, `BMC DAILY ${page.slug}`, card);
 }
 
-upsert("index.html", `BMC DAILY ${dailyBatch.date}`, `<section class="section"><div class="section-head split-head"><div><p class="section-tag">NEW FIELD MANUALS</p><h2>${esc(dailyBatch.homeTitle)}</h2></div><p class="section-intro">${esc(dailyBatch.homeIntro)}</p></div><div class="cards">${dailyBatch.pages.map((page, index) => `<article class="card reveal"><div class="card-number">0${index + 1} / ${page.category}</div><div class="card-body"><span>${esc(page.searchIntent.toUpperCase())}</span><h3>${esc(page.title)}</h3><p>${esc(page.description)}</p><a href="${page.slug}">Read the field manual →</a></div></article>`).join("")}</div></section>`);
+upsert("index.html", `BMC DAILY ${dailyBatch.date}`, `<section class="section"><div class="section-head split-head"><div><p class="section-tag">NEW FIELD MANUALS</p><h2>${esc(dailyBatch.homeTitle)}</h2></div><p class="section-intro">${esc(dailyBatch.homeIntro)}</p></div><div class="cards">${dailyBatch.pages.map((page, index) => `<article class="card reveal"><div class="card-number">0${index + 1} / ${page.category}</div><div class="card-body"><span>${esc(page.homeLabel || page.category)}</span><h3>${esc(page.title)}</h3><p>${esc(page.description)}</p><a href="${page.slug}">Read the field manual →</a></div></article>`).join("")}</div></section>`, { beforeDailyArchive: true });
 
 let library = readFileSync(join(root, "library.html"), "utf8");
 const libraryCount = (library.match(/<a\b[^>]*\bdata-guide\b/g) || []).length;
@@ -152,6 +158,10 @@ for (const page of dailyBatch.pages) {
 }
 const entries = dailyBatch.pages.map((page) => `<url><loc>${siteUrl}/${page.slug}</loc><lastmod>${dailyBatch.date}</lastmod><changefreq>monthly</changefreq><priority>0.82</priority></url>`).join("");
 sitemap = sitemap.replace("</urlset>", `${entries}</urlset>`);
+const changedHubs = new Set(["", "library.html", ...dailyBatch.pages.map((page) => page.department)]);
+sitemap = sitemap.replace(/<url>\s*<loc>https:\/\/beautifulmensclub\.com\/([^<]*)<\/loc>[\s\S]*?<\/url>/g, (entry, path) =>
+  changedHubs.has(path) ? entry.replace(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/, `<lastmod>${dailyBatch.date}</lastmod>`) : entry
+);
 writeFileSync(sitemapPath, sitemap);
 
 writeFileSync(join(root, "publication-manifest.json"), `${JSON.stringify({ generatedAt: dailyBatch.date, site: siteUrl, imageQa: dailyBatch.imageQa, searchConsole: dailyBatch.searchConsole, monetization: dailyBatch.monetization, authority: dailyBatch.authority, diversity: dailyBatch.diversity, surfaces: dailyBatch.surfaces, pages: dailyBatch.pages.map(({ slug, title, category, department, portfolioLabel, searchIntent, affiliateLinksExpected }) => ({ slug, title, category, department, portfolioLabel, searchIntent, affiliateLinksExpected })) }, null, 2)}\n`);

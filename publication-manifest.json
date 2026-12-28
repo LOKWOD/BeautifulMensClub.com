@@ -1,67 +1,66 @@
 {
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2026-12-28",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "All three articles and their cards are image-free. One clearly disclosed category text link; no product images."
+    "note": "All new guides and cards are image-free; existing site artwork is unchanged."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-12-23",
     "window": "2026-11-23 through 2026-12-20",
-    "signal": "Eight impressions and zero clicks, with no query rows. Sitemap last downloaded December 4; snapshot reported 293 submitted and zero indexed.",
-    "decision": "No data-led article. Strengthen homepage, hub, Library and sitemap paths and add nine contextual links. A historical sitemap snapshot does not establish current site-wide indexing.",
-    "ignored": "The four-impression rows for confident conversation and first-date style, plus the single-impression kettlebell and clothing-fit rows, were not enough to choose or retitle topics."
+    "signal": "The property showed eight impressions, no clicks and no query rows. The sitemap snapshot listed 293 submitted and zero indexed, last downloaded December 4.",
+    "decision": "No new page was data-led. Put the batch ahead of archived daily modules on the homepage and Library, freshen the updated hub lastmod dates, and link the pages from nine established guides. The dated sitemap snapshot is not a current indexing diagnosis.",
+    "ignored": "Four impressions each for confident conversation and first-date style, and single impressions on socks, suit alterations and kettlebells, were too few to retitle or commission coverage."
   },
   "monetization": {
-    "affiliateLinksAdded": 1,
-    "program": "Existing Amazon Associates",
-    "trackingId": "beautifulmensclub-20",
-    "placement": "One sponsored, disclosed text-only external USB backup-drive category link on the archive guide. Helmet and video-interview guidance remain noncommercial."
+    "affiliateLinksAdded": 0,
+    "program": "Existing Amazon Associates unchanged",
+    "placement": "No links added. Skate fit and lapel attachment are better verified in person or with the exact provider before checkout."
   },
   "authority": {
-    "action": "Published a family-photo restore drill with a transferable handoff record, plus a bike-helmet fit and inspection card. Added nine reciprocal links from established pages.",
-    "cluster": "Family records and recovery, outdoor safety and fit, and job-interview preparation.",
+    "action": "Added a reusable two-pair hockey skate fit and service record, a florist-to-wearer attachment check, and scenario-based voicemail scripts with privacy limits. Added nine reciprocal links.",
+    "cluster": "Equipment fit and maintenance; formalwear and event preparation; practical communication.",
     "opportunity": "No qualified outreach opportunities logged or contacted."
   },
-  "diversity": "A high-intent safety equipment fit decision, a digital preservation workflow, and a camera-specific outfit rehearsal answer different questions across three departments.",
+  "diversity": "A high-intent equipment purchase, an occasion-specific garment task, and a channel-specific communication skill serve three distinct decisions in three departments.",
   "surfaces": [
     "homepage",
     "Fitness",
-    "Life",
     "Style",
+    "Life",
     "Library search",
     "sitemap",
     "publication manifest",
     "content inventory",
-    "nine additional reciprocal links"
+    "nine reciprocal links"
   ],
   "pages": [
     {
-      "slug": "adult-bike-helmet-buying-fit-guide.html",
-      "title": "Adult Bicycle Helmet Fit: What to Check Before You Buy",
+      "slug": "adult-hockey-skate-fit-buying-guide.html",
+      "title": "Adult Hockey Skate Fit: What to Check Before You Buy",
       "category": "FITNESS",
       "department": "fitness.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "adult bicycle helmet fit sizing CPSC label how to buy bike helmet chin strap commuting glasses replace after crash",
+      "searchIntent": "adult hockey skate fit buying guide skate size foot volume heel lock used skates pro shop runner replacement sharpening",
       "affiliateLinksExpected": 0
     },
     {
-      "slug": "family-photo-archive-backup-restore-guide.html",
-      "title": "Build a Family Photo Archive You Can Actually Restore",
-      "category": "LIFE",
-      "department": "life.html",
-      "portfolioLabel": "Exploration",
-      "searchIntent": "organize family photos digital archive originals multiple copies photo backup test restore naming captions maintenance",
-      "affiliateLinksExpected": 1
-    },
-    {
-      "slug": "what-to-wear-for-a-video-interview.html",
-      "title": "What to Wear for a Video Interview: The 90-Second Camera Test",
+      "slug": "how-to-wear-a-boutonniere.html",
+      "title": "How to Wear a Boutonnière Without Fighting the Lapel",
       "category": "STYLE",
       "department": "style.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "what to wear for a video interview men camera clothes formal business casual patterns glasses on screen test",
+      "searchIntent": "how to wear pin a boutonniere left lapel real buttonhole sewn shut pocket square suit tuxedo florist wedding rental",
+      "affiliateLinksExpected": 0
+    },
+    {
+      "slug": "how-to-leave-a-useful-voicemail.html",
+      "title": "How to Leave a Voicemail Someone Can Act On",
+      "category": "LIFE",
+      "department": "life.html",
+      "portfolioLabel": "Exploration",
+      "searchIntent": "how to leave a professional voicemail example callback voicemail script request deadline reference repair service privacy",
       "affiliateLinksExpected": 0
     }
   ]
