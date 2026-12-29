@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "All new guides and cards are image-free; existing site artwork is unchanged."
+    "note": "No new or changed editorial or commercial images. The new pages and cards are image-free."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-12-23",
     "window": "2026-11-23 through 2026-12-20",
-    "signal": "The property showed eight impressions, no clicks and no query rows. The sitemap snapshot listed 293 submitted and zero indexed, last downloaded December 4.",
-    "decision": "No new page was data-led. Put the batch ahead of archived daily modules on the homepage and Library, freshen the updated hub lastmod dates, and link the pages from nine established guides. The dated sitemap snapshot is not a current indexing diagnosis.",
-    "ignored": "Four impressions each for confident conversation and first-date style, and single impressions on socks, suit alterations and kettlebells, were too few to retitle or commission coverage."
+    "signal": "Eight impressions, zero clicks and no query rows; the December 4 sitemap snapshot showed 293 submitted and zero indexed.",
+    "decision": "No ranking-driven item. Strengthen paths from nine established guides, current home and Library modules and updated sitemap entries. A dated sitemap snapshot does not establish present indexing.",
+    "ignored": "The four-impression confident-conversation and first-date pages, and the one-impression kettlebell row, were too weak to select or retitle topics."
   },
   "monetization": {
     "affiliateLinksAdded": 0,
     "program": "Existing Amazon Associates unchanged",
-    "placement": "No links added. Skate fit and lapel attachment are better verified in person or with the exact provider before checkout."
+    "placement": "No new links. The racket guide favors a local demo, and the other pages are about workplace fit and borrowing."
   },
   "authority": {
-    "action": "Added a reusable two-pair hockey skate fit and service record, a florist-to-wearer attachment check, and scenario-based voicemail scripts with privacy limits. Added nine reciprocal links.",
-    "cluster": "Equipment fit and maintenance; formalwear and event preparation; practical communication.",
-    "opportunity": "No qualified outreach opportunities logged or contacted."
+    "action": "Published a two-racket demo scorecard with a separate complete-cost check, plus a fit-test appointment card and a copyable tool-loan record. Linked the three resources from nine established guides.",
+    "cluster": "Recreational equipment fit, practical grooming and workplace safety, and home equipment stewardship.",
+    "opportunity": "No outreach opportunities logged or contacted."
   },
-  "diversity": "A high-intent equipment purchase, an occasion-specific garment task, and a channel-specific communication skill serve three distinct decisions in three departments.",
+  "diversity": "Workplace grooming and safety, a first court-sport purchase, and a neighbor or library handoff cover distinct decisions across Grooming, Fitness and Life.",
   "surfaces": [
     "homepage",
+    "Grooming",
     "Fitness",
-    "Style",
     "Life",
     "Library search",
-    "sitemap",
+    "aggregate sitemap",
     "publication manifest",
     "content inventory",
     "nine reciprocal links"
   ],
   "pages": [
     {
-      "slug": "adult-hockey-skate-fit-buying-guide.html",
-      "title": "Adult Hockey Skate Fit: What to Check Before You Buy",
+      "slug": "facial-hair-respirator-fit-test-guide.html",
+      "title": "Facial Hair and Respirator Fit: What to Check Before Your Test",
+      "category": "GROOMING",
+      "department": "grooming.html",
+      "portfolioLabel": "Authority-expansion",
+      "searchIntent": "beard facial hair stubble respirator fit test OSHA clean shaven sealing surface mustache loose fitting hood workplace",
+      "affiliateLinksExpected": 0
+    },
+    {
+      "slug": "first-squash-racket-buying-guide.html",
+      "title": "First Squash Racket Buying Guide: Compare Grip, Balance and Control",
       "category": "FITNESS",
       "department": "fitness.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "adult hockey skate fit buying guide skate size foot volume heel lock used skates pro shop runner replacement sharpening",
+      "searchIntent": "first squash racket buying guide beginner squash racquet grip balance strung weight demo choose head light loaner",
       "affiliateLinksExpected": 0
     },
     {
-      "slug": "how-to-wear-a-boutonniere.html",
-      "title": "How to Wear a Boutonnière Without Fighting the Lapel",
-      "category": "STYLE",
-      "department": "style.html",
-      "portfolioLabel": "Authority-expansion",
-      "searchIntent": "how to wear pin a boutonniere left lapel real buttonhole sewn shut pocket square suit tuxedo florist wedding rental",
-      "affiliateLinksExpected": 0
-    },
-    {
-      "slug": "how-to-leave-a-useful-voicemail.html",
-      "title": "How to Leave a Voicemail Someone Can Act On",
+      "slug": "how-to-borrow-and-return-a-tool.html",
+      "title": "How to Borrow a Tool and Return It Without Chasing",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "how to leave a professional voicemail example callback voicemail script request deadline reference repair service privacy",
+      "searchIntent": "how to borrow a tool from a neighbor tool lending library return checklist pickup due date condition accessories damage repair",
       "affiliateLinksExpected": 0
     }
   ]

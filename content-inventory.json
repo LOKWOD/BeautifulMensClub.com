@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-28T18:48:50.543Z",
+  "generatedAt": "2026-12-29T18:46:16.741Z",
   "site": "https://beautifulmensclub.com",
   "scope": "All root HTML pages, including Style, Grooming, Fitness, Life, Standards, Library, homepage and support/trust pages.",
-  "pageCount": 369,
+  "pageCount": 372,
   "departmentCounts": {
     "support": 2,
     "standards": 3,
-    "fitness": 63,
-    "life": 160,
-    "grooming": 52,
+    "fitness": 64,
+    "life": 161,
+    "grooming": 53,
     "style": 87,
     "index": 1,
     "library": 1
   },
-  "libraryPageCount": 361,
-  "sitemapPageCount": 368,
+  "libraryPageCount": 364,
+  "sitemapPageCount": 371,
   "affiliatePlacementCount": 419,
   "imagePlacementCount": 1,
   "pages": [
@@ -692,6 +692,7 @@
           "Maintain tools and schedule",
           "The working checklist",
           "Frequently asked questions",
+          "Related guide",
           "Related guide",
           "Useful things. Better reasons."
         ],
@@ -3097,6 +3098,43 @@
       ]
     },
     {
+      "slug": "facial-hair-respirator-fit-test-guide.html",
+      "canonical": "https://beautifulmensclub.com/facial-hair-respirator-fit-test-guide.html",
+      "title": "Facial Hair and Respirator Fit: What to Check Before Your Test — Beautiful Men's Club",
+      "h1": "Facial Hair and Respirator Fit: What to Check Before Your Test",
+      "department": "grooming",
+      "angle": "Get ready for a workplace respirator fit test: confirm the exact facepiece, ask where it seals, and discuss approved options before changing your beard.",
+      "searchIntent": "beard facial hair stubble respirator fit test OSHA clean shaven sealing surface mustache loose fitting hood workplace",
+      "published": "2026-12-29",
+      "modified": "2026-12-29",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Ask which facepiece the job actually uses",
+          "Separate three checks that do different jobs",
+          "Bring the real equipment and the real concern",
+          "Skip shortcuts that change the interface",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134",
+          "https://www.cdc.gov/niosh/ppe/respirators/fit-testing.html",
+          "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134AppB1",
+          "https://www.cdc.gov/niosh/bulletin/2024/beards-and-respirators.html"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "facial-hair-respirator-fit-test-guide.html"
+      ]
+    },
+    {
       "slug": "family-emergency-communication-plan.html",
       "canonical": "https://beautifulmensclub.com/family-emergency-communication-plan.html",
       "title": "Family Emergency Communication Plan: Contacts, Meeting Places, Check-Ins and Drills — Beautiful Men's Club",
@@ -3224,6 +3262,42 @@
       },
       "generatorOrSourceFiles": [
         "scripts/generate-expansion.mjs"
+      ]
+    },
+    {
+      "slug": "first-squash-racket-buying-guide.html",
+      "canonical": "https://beautifulmensclub.com/first-squash-racket-buying-guide.html",
+      "title": "First Squash Racket Buying Guide: Compare Grip, Balance and Control — Beautiful Men's Club",
+      "h1": "First Squash Racket Buying Guide: Compare Grip, Balance and Control",
+      "department": "fitness",
+      "angle": "Compare two beginner squash rackets on the same court. Check grip, ready-to-play weight, balance, repeatable control, service and return terms.",
+      "searchIntent": "first squash racket buying guide beginner squash racquet grip balance strung weight demo choose head light loaner",
+      "published": "2026-12-29",
+      "modified": "2026-12-29",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Choose the session before the racket",
+          "Read the spec sheet without buying the spec sheet",
+          "Run the same small test with two candidates",
+          "Compare the playable total and the exit plan",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://ussquash.org/squash-equipment/",
+          "https://www.englandsquash.com/get-involved/play/equipment",
+          "https://dunlopsports.com/en-gb/squash/rackets/soniccore-revelation-125"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "first-squash-racket-buying-guide.html"
       ]
     },
     {
@@ -3373,6 +3447,7 @@
           "Adult Beginner Swim Lessons: How to Choose Your First Class",
           "Adult Bicycle Helmet Fit: What to Check Before You Buy",
           "Adult Hockey Skate Fit: What to Check Before You Buy",
+          "First Squash Racket Buying Guide: Compare Grip, Balance and Control",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -3964,6 +4039,7 @@
           "Electric Toothbrush Replacement-Head Guide: Model, Connector, Bristle and Seller Check",
           "How to Ask for a Beard Trim: Length, Neckline and What to Keep",
           "Fragrance-Free vs. Unscented: How to Read Grooming Labels",
+          "Facial Hair and Respirator Fit: What to Check Before Your Test",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -6508,6 +6584,42 @@
       ]
     },
     {
+      "slug": "how-to-borrow-and-return-a-tool.html",
+      "canonical": "https://beautifulmensclub.com/how-to-borrow-and-return-a-tool.html",
+      "title": "How to Borrow a Tool and Return It Without Chasing — Beautiful Men's Club",
+      "h1": "How to Borrow a Tool and Return It Without Chasing",
+      "department": "life",
+      "angle": "Decide whether to borrow, rent or buy a tool. Agree on the exact kit, condition, due date and damage plan so the return doesn’t become someone else’s job.",
+      "searchIntent": "how to borrow a tool from a neighbor tool lending library return checklist pickup due date condition accessories damage repair",
+      "published": "2026-12-29",
+      "modified": "2026-12-29",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Borrow the capability, not just the first tool offered",
+          "Make an ask the other person can answer in one line",
+          "Do a kit and condition check at pickup",
+          "Return it yourself and report what changed",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.berkeleypubliclibrary.org/locations/tool-lending-library/tools-faq",
+          "https://www.ccohs.ca/oshanswers/safety_haz/power_tools/saf_elec.html",
+          "https://www.ccohs.ca/oshanswers/safety_haz/hand_tools/general.html"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "how-to-borrow-and-return-a-tool.html"
+      ]
+    },
+    {
       "slug": "how-to-buy-a-suit.html",
       "canonical": "https://beautifulmensclub.com/how-to-buy-a-suit.html",
       "title": "How to Buy a Suit That Still Looks Right in Five Years — Beautiful Men's Club",
@@ -7192,6 +7304,7 @@
           "Seven rules. No secret handshake.",
           "Get in before it gets crowded.",
           "Buy fewer things. Choose them better.",
+          "Check the seal. Demo the racket. Return the tool.",
           "Fit the skates. Pin the flower. Leave the message.",
           "Three better systems.",
           "A stronger room, a drier coat, a calmer table.",
@@ -7655,7 +7768,7 @@
       "title": "Men's Field Library — Beautiful Men's Club",
       "h1": "Find the answer. Get on with your life.",
       "department": "library",
-      "angle": "Search 385 practical men",
+      "angle": "Search 388 practical men",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -7698,6 +7811,10 @@
           "Know what the next issue should cover?",
           "Six guides worth saving.",
           "Ten systems that make the man easier to run.",
+          "Check the seal. Demo the racket. Return the tool.",
+          "Facial Hair and Respirator Fit: What to Check Before Your Test",
+          "First Squash Racket Buying Guide: Compare Grip, Balance and Control",
+          "How to Borrow a Tool and Return It Without Chasing",
           "Fit the skates. Pin the flower. Leave the message.",
           "Adult Hockey Skate Fit: What to Check Before You Buy",
           "How to Wear a Boutonnière Without Fighting the Lapel",
@@ -8361,6 +8478,7 @@
           "How to Host Your First Book Club Meeting: A 60-Minute Plan",
           "Build a Family Photo Archive You Can Actually Restore",
           "How to Leave a Voicemail Someone Can Act On",
+          "How to Borrow a Tool and Return It Without Chasing",
           "Useful things. Better reasons."
         ],
         "citedSources": []
