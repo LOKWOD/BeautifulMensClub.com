@@ -5,11 +5,19 @@ const root = process.cwd();
 const htmlFiles = readdirSync(root).filter((name) => name.endsWith(".html")).sort();
 const scriptFiles = readdirSync(join(root, "scripts")).filter((name) => name.endsWith(".mjs")).sort();
 const scriptText = new Map(scriptFiles.map((name) => [name, readFileSync(join(root, "scripts", name), "utf8")]));
+const batchSources = new Map();
+for (const name of scriptFiles.filter((file) => /^daily-pages-\d{4}-\d{2}-\d{2}\.mjs$/.test(file))) {
+  const { dailyBatch } = await import(`./${name}`);
+  for (const { slug } of dailyBatch?.pages || []) {
+    if (!batchSources.has(slug)) batchSources.set(slug, []);
+    batchSources.get(slug).push(`scripts/${name}`);
+  }
+}
 const sitemap = readFileSync(join(root, "sitemap.xml"), "utf8");
 const library = readFileSync(join(root, "library.html"), "utf8");
 const unescape = (value = "") => value.replaceAll("&amp;", "&").replaceAll("&quot;", '"').replaceAll("&#39;", "'").replaceAll("&lt;", "<").replaceAll("&gt;", ">");
 const strip = (value = "") => unescape(value.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim());
-const attr = (tag, name) => unescape((new RegExp(`\\b${name}=["']([^"']*)`, "i").exec(tag) || [])[1] || "");
+const attr = (tag, name) => unescape(new RegExp(`(?:^|\\s)${name}=(["'])(.*?)\\1`, "is").exec(tag)?.[2] || "");
 
 const libraryData = new Map();
 for (const match of library.matchAll(/<a\b[^>]*\bdata-guide\b[^>]*>/gi)) {
@@ -38,7 +46,8 @@ const inventory = htmlFiles.map((file) => {
   const affiliatePlacements = [...html.matchAll(/<a\b[^>]*>/gi)].map((match) => match[0]).filter((tag) => /\bsponsored\b/i.test(attr(tag, "rel")) || /[?&]tag=beautifulmensclub-20\b/i.test(attr(tag, "href"))).map((tag) => ({ href: attr(tag, "href"), rel: attr(tag, "rel"), network: attr(tag, "data-affiliate-network") || "amazon" }));
   const citedSources = [...new Set([...html.matchAll(/<a\b[^>]*href=["'](https?:\/\/[^"']+)["'][^>]*>/gi)].map((match) => unescape(match[1])).filter((url) => !url.startsWith("https://beautifulmensclub.com") && !/amazon\.com/.test(url) && !/fonts\.(googleapis|gstatic)\.com/.test(url) && !/cloudflareinsights|workers\.dev/.test(url)))];
   const claimSections = [...html.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/gi)].map((match) => strip(match[1])).filter(Boolean);
-  const sourceFiles = scriptFiles.filter((name) => scriptText.get(name).includes(`slug: "${file}"`) || scriptText.get(name).includes(`slug: '${file}'`)).map((name) => `scripts/${name}`);
+  const literalSources = scriptFiles.filter((name) => scriptText.get(name).includes(`slug: "${file}"`) || scriptText.get(name).includes(`slug: '${file}'`)).map((name) => `scripts/${name}`);
+  const sourceFiles = [...new Set([...(batchSources.get(file) || []), ...literalSources])];
   if (!sourceFiles.length) sourceFiles.push(file);
   return {
     slug: file,

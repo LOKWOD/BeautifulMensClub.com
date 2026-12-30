@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-29T18:46:16.741Z",
+  "generatedAt": "2026-12-30T18:58:28.021Z",
   "site": "https://beautifulmensclub.com",
   "scope": "All root HTML pages, including Style, Grooming, Fitness, Life, Standards, Library, homepage and support/trust pages.",
-  "pageCount": 372,
+  "pageCount": 375,
   "departmentCounts": {
     "support": 2,
     "standards": 3,
     "fitness": 64,
-    "life": 161,
-    "grooming": 53,
-    "style": 87,
+    "life": 162,
+    "grooming": 54,
+    "style": 88,
     "index": 1,
     "library": 1
   },
-  "libraryPageCount": 364,
-  "sitemapPageCount": 371,
+  "libraryPageCount": 367,
+  "sitemapPageCount": 374,
   "affiliatePlacementCount": 419,
   "imagePlacementCount": 1,
   "pages": [
@@ -24,7 +24,7 @@
       "title": "Page Not Found — Beautiful Men's Club",
       "h1": "404",
       "department": "support",
-      "angle": "That page is not in the club. Return to Beautiful Men",
+      "angle": "That page is not in the club. Return to Beautiful Men's Club or browse the Field Library.",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -49,7 +49,7 @@
       "title": "About & Editorial Standards — Beautiful Men's Club",
       "h1": "Good taste. Better judgment.",
       "department": "standards",
-      "angle": "Learn what Beautiful Men",
+      "angle": "Learn what Beautiful Men's Club publishes, how its editorial standards work, how recommendations are selected and how advertising or affiliate relationships are disclosed.",
       "searchIntent": "about mission editorial disclosure affiliate independence",
       "published": "",
       "modified": "",
@@ -204,7 +204,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "adult-beginner-swim-lessons-guide.html"
+        "scripts/daily-pages-2026-12-25.mjs"
       ]
     },
     {
@@ -242,7 +242,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "adult-bike-helmet-buying-fit-guide.html"
+        "scripts/daily-pages-2026-12-27.mjs"
       ]
     },
     {
@@ -278,7 +278,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "adult-hockey-skate-fit-buying-guide.html"
+        "scripts/daily-pages-2026-12-28.mjs"
       ]
     },
     {
@@ -901,8 +901,8 @@
       "title": "Business Casual Without Looking Half-Dressed — Beautiful Men's Club",
       "h1": "Business Casual Without Looking Half-Dressed",
       "department": "style",
-      "angle": "A practical men",
-      "searchIntent": "A practical men",
+      "angle": "A practical men's business-casual system for offices, client meetings and dinners using fit, layers, trousers, shoes and a repeatable weekly rotation.",
+      "searchIntent": "A practical men's business-casual system for offices, client meetings and dinners using fit, layers, trousers, shoes and a repeatable weekly rotation.",
       "published": "",
       "modified": "",
       "isHub": false,
@@ -991,8 +991,8 @@
       "title": "The Men's Capsule Wardrobe That Actually Works — Beautiful Men's Club",
       "h1": "The Men's Capsule Wardrobe That Actually Works",
       "department": "style",
-      "angle": "Build a compact men",
-      "searchIntent": "Build a compact men",
+      "angle": "Build a compact men's wardrobe that covers work, weekends, dinners and travel without buying a closet full of near-duplicates.",
+      "searchIntent": "Build a compact men's wardrobe that covers work, weekends, dinners and travel without buying a closet full of near-duplicates.",
       "published": "",
       "modified": "",
       "isHub": false,
@@ -1212,8 +1212,8 @@
       "title": "The Men's Carry-On Packing System — Beautiful Men's Club",
       "h1": "The Men's Carry-On Packing System",
       "department": "life",
-      "angle": "Pack a men",
-      "searchIntent": "Pack a men",
+      "angle": "Pack a men's carry-on capsule for business or leisure using outfit formulas, layers, shoes, toiletries, laundry and an arrival-ready personal item.",
+      "searchIntent": "Pack a men's carry-on capsule for business or leisure using outfit formulas, layers, shoes, toiletries, laundry and an arrival-ready personal item.",
       "published": "",
       "modified": "",
       "isHub": false,
@@ -1384,7 +1384,7 @@
       "h1": "Chef’s Knife Buying Guide: Blade Shape, Hand Fit and Maintenance",
       "department": "life",
       "angle": "Choose a chef’s knife by blade profile, hand fit, balance, steel claims, edge geometry, sharpening plan, cleaning, storage and returns.",
-      "searchIntent": "Choose a chef",
+      "searchIntent": "Choose a chef's knife by blade length and profile, handle and pinch-grip fit, balance, steel disclosure, edge geometry, cutting board compatibility, sharpening plan, cleaning, storage and return terms",
       "published": "2026-10-14",
       "modified": "2026-10-14",
       "isHub": false,
@@ -1574,7 +1574,7 @@
       "h1": "Clothing Care Label Guide: Fiber, Wash, Dry, Iron and Dry Clean",
       "department": "style",
       "angle": "Read clothing labels as one care system: fiber content, wash, bleach, dry, iron and professional cleaning, with a first-care record.",
-      "searchIntent": "Read a garment",
+      "searchIntent": "Read a garment's permanent fiber and care labels, translate the full cleaning sequence, resolve conflicts and create a low-risk first-care record",
       "published": "2026-10-23",
       "modified": "2026-10-23",
       "isHub": false,
@@ -1615,7 +1615,7 @@
       "h1": "Clothing Stain Removal Field Guide: Fabric, Stain Type, Pretreatment and Stop Rules",
       "department": "style",
       "angle": "Remove clothing stains with a fabric-first decision record: identify the mark, obey the care label, test gently, rinse fully and stop before damage spreads.",
-      "searchIntent": "Remove stains from men",
+      "searchIntent": "Remove stains from men's clothing by garment identity fiber content care label colorfastness stain source wet or dry handling blotting pretreatment product label wash temperature inspection drying repeat attempt professional cleaner damage stop rules and treatment record",
       "published": "2026-11-26",
       "modified": "2026-11-26",
       "isHub": false,
@@ -1775,8 +1775,8 @@
       "title": "Confident Conversation Without Performing — Beautiful Men's Club",
       "h1": "Confident Conversation Without Performing",
       "department": "life",
-      "angle": "A practical men",
-      "searchIntent": "A practical men",
+      "angle": "A practical men's conversation guide built around attention, questions, stories, disagreement, boundaries and clean exits from social situations.",
+      "searchIntent": "A practical men's conversation guide built around attention, questions, stories, disagreement, boundaries and clean exits from social situations.",
       "published": "",
       "modified": "",
       "isHub": false,
@@ -2604,6 +2604,43 @@
       ]
     },
     {
+      "slug": "dress-shoe-overshoes-rain-fit-buying-guide.html",
+      "canonical": "https://beautifulmensclub.com/dress-shoe-overshoes-rain-fit-buying-guide.html",
+      "title": "Rain Overshoes for Dress Shoes: How to Buy a Pair That Fits — Beautiful Men's Club",
+      "h1": "Rain Overshoes for Dress Shoes: How to Buy a Pair That Fits",
+      "department": "style",
+      "angle": "Choose rain overshoes by outsole length, width, heel hold and coverage. Test them over your dress shoes and know when to carry shoes instead.",
+      "searchIntent": "rubber overshoes for men's dress shoes rain galoshes sizing wide dress shoes outsole dimensions slip on commuter fit coverage",
+      "published": "2026-12-30",
+      "modified": "2026-12-30",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Choose the coverage your route actually needs",
+          "Measure the shoe, not just your foot",
+          "Test both shoes where you can still return the covers",
+          "Keep the route, the cover and the leather separate",
+          "Make the purchase decision with one honest comparison",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://eu.swims.com/gb/classic-galosh-new-black",
+          "https://tingleyrubber.com/products/dress-rubber-overshoe-commuter",
+          "https://www.swims.com/collections/overshoes/products/classic-galosh-in-brown"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-30.mjs"
+      ]
+    },
+    {
       "slug": "dry-mouth-symptom-medicine-oral-care-guide.html",
       "canonical": "https://beautifulmensclub.com/dry-mouth-symptom-medicine-oral-care-guide.html",
       "title": "Dry Mouth Field Guide: Symptoms, Medicines, Oral Care and the Dentist Handoff — Beautiful Men's Club",
@@ -3131,7 +3168,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "facial-hair-respirator-fit-test-guide.html"
+        "scripts/daily-pages-2026-12-29.mjs"
       ]
     },
     {
@@ -3214,7 +3251,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "family-photo-archive-backup-restore-guide.html"
+        "scripts/daily-pages-2026-12-27.mjs"
       ]
     },
     {
@@ -3265,6 +3302,44 @@
       ]
     },
     {
+      "slug": "first-salon-manicure-plain-nails-hygiene-guide.html",
+      "canonical": "https://beautifulmensclub.com/first-salon-manicure-plain-nails-hygiene-guide.html",
+      "title": "Your First Salon Manicure: The Plain-Nail Brief — Beautiful Men's Club",
+      "h1": "Your First Salon Manicure: The Plain-Nail Brief",
+      "department": "grooming",
+      "angle": "Book a simple manicure with no polish, agree on length, leave cuticles alone, and ask how the salon handles files and reusable tools.",
+      "searchIntent": "first manicure for men salon plain nails no polish no buffing no cuticle cutting nail salon clean tools hygiene what to ask",
+      "published": "2026-12-30",
+      "modified": "2026-12-30",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Book a task instead of a package name",
+          "Check the station before you put your hands down",
+          "Show the length on one nail first",
+          "Make it easy to say no without making it personal",
+          "Take home a brief you can reuse",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "https://www.barbercosmo.ca.gov/laws_regs/art12.shtml",
+          "https://dos.ny.gov/frequently-asked-questions-appearance-enhancement-business"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-30.mjs"
+      ]
+    },
+    {
       "slug": "first-squash-racket-buying-guide.html",
       "canonical": "https://beautifulmensclub.com/first-squash-racket-buying-guide.html",
       "title": "First Squash Racket Buying Guide: Compare Grip, Balance and Control — Beautiful Men's Club",
@@ -3297,7 +3372,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "first-squash-racket-buying-guide.html"
+        "scripts/daily-pages-2026-12-29.mjs"
       ]
     },
     {
@@ -3346,7 +3421,7 @@
       "title": "Men's Fitness Guide — Beautiful Men's Club",
       "h1": "Train for the life you actually live.",
       "department": "fitness",
-      "angle": "A practical men",
+      "angle": "A practical men's fitness guide for strength, posture, energy, conditioning and a sustainable 45-minute training plan.",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -3640,7 +3715,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "fragrance-free-vs-unscented-grooming-labels.html"
+        "scripts/daily-pages-2026-12-26.mjs"
       ]
     },
     {
@@ -3944,7 +4019,7 @@
       "title": "Men's Grooming Guide — Beautiful Men's Club",
       "h1": "Clean. Intentional. Never overdone.",
       "department": "grooming",
-      "angle": "A straightforward men",
+      "angle": "A straightforward men's grooming guide for hair, skincare, shaving, beard care, fragrance and a polished five-minute daily routine.",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -4040,6 +4115,7 @@
           "How to Ask for a Beard Trim: Length, Neckline and What to Keep",
           "Fragrance-Free vs. Unscented: How to Read Grooming Labels",
           "Facial Hair and Respirator Fit: What to Check Before Your Test",
+          "Your First Salon Manicure: The Plain-Nail Brief",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -4239,7 +4315,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "gym-work-in-equipment-sharing-guide.html"
+        "scripts/daily-pages-2026-12-24.mjs"
       ]
     },
     {
@@ -5885,7 +5961,7 @@
       "h1": "The Home Water Shutoff Plan: Main Valve, Fixtures, Meter and Leak Response",
       "department": "life",
       "angle": "Map the home’s main and fixture water shutoffs, document the utility boundary, read the meter, stage a safe leak response and keep an incident record.",
-      "searchIntent": "Find and document a home",
+      "searchIntent": "Find and document a home's water main and fixture shutoffs, read the meter, prepare for leaks and record the response",
       "published": "2026-09-20",
       "modified": "2026-09-20",
       "isHub": false,
@@ -6398,7 +6474,7 @@
       "h1": "How to Apologize Without Making It About You",
       "department": "life",
       "angle": "A practical apology framework: name the action and impact, accept responsibility, offer a proportionate repair, stop demanding reassurance and follow through.",
-      "searchIntent": "Give a clear apology that names the action and impact, accepts responsibility, offers repair and respects the other person",
+      "searchIntent": "Give a clear apology that names the action and impact, accepts responsibility, offers repair and respects the other person's response",
       "published": "2026-09-20",
       "modified": "2026-09-20",
       "isHub": false,
@@ -6464,7 +6540,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "how-to-ask-for-a-beard-trim.html"
+        "scripts/daily-pages-2026-12-25.mjs"
       ]
     },
     {
@@ -6501,7 +6577,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "how-to-ask-for-a-professional-reference.html"
+        "scripts/daily-pages-2026-12-24.mjs"
       ]
     },
     {
@@ -6616,7 +6692,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "how-to-borrow-and-return-a-tool.html"
+        "scripts/daily-pages-2026-12-29.mjs"
       ]
     },
     {
@@ -6625,8 +6701,8 @@
       "title": "How to Buy a Suit That Still Looks Right in Five Years — Beautiful Men's Club",
       "h1": "How to Buy a Suit That Still Looks Right in Five Years",
       "department": "style",
-      "angle": "A complete men",
-      "searchIntent": "A complete men",
+      "angle": "A complete men's suit-buying guide covering use, fabric, fit, construction, alterations, shoes and the final fitting.",
+      "searchIntent": "A complete men's suit-buying guide covering use, fabric, fit, construction, alterations, shoes and the final fitting.",
       "published": "",
       "modified": "",
       "isHub": false,
@@ -6858,7 +6934,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "how-to-host-a-first-book-club-meeting.html"
+        "scripts/daily-pages-2026-12-26.mjs"
       ]
     },
     {
@@ -6898,6 +6974,42 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-09-28.mjs"
+      ]
+    },
+    {
+      "slug": "how-to-host-an-album-listening-night.html",
+      "canonical": "https://beautifulmensclub.com/how-to-host-an-album-listening-night.html",
+      "title": "How to Host an Album Listening Night Without Buying Gear — Beautiful Men's Club",
+      "h1": "How to Host an Album Listening Night Without Buying Gear",
+      "department": "life",
+      "angle": "Invite a few people, play one uninterrupted album side and use a 55-minute plan with a short replay and space for conversation.",
+      "searchIntent": "how to host an album listening party at home living room record listening night one album side agenda prompts volume playlist",
+      "published": "2026-12-30",
+      "modified": "2026-12-30",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Invite people to listen, not to prove what they know",
+          "Set up for the least convenient seat in the room",
+          "Use this 55-minute run sheet",
+          "Give the conversation one audible thing to work with",
+          "Keep the parts that worked for the next host",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.loc.gov/static/programs/teachers/getting-started-with-primary-sources/documents/Analyzing_Sound_Recordings.pdf",
+          "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-30.mjs"
       ]
     },
     {
@@ -6970,7 +7082,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "how-to-leave-a-useful-voicemail.html"
+        "scripts/daily-pages-2026-12-28.mjs"
       ]
     },
     {
@@ -7018,7 +7130,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "how-to-measure-for-curtains.html"
+        "scripts/daily-pages-2026-12-25.mjs"
       ]
     },
     {
@@ -7171,7 +7283,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "how-to-wear-a-boutonniere.html"
+        "scripts/daily-pages-2026-12-28.mjs"
       ]
     },
     {
@@ -7259,7 +7371,7 @@
       "title": "Beautiful Men's Club — Style, Grooming, Fitness & Living Well",
       "h1": "Being handsome is the easy part.",
       "department": "index",
-      "angle": "Beautiful Men",
+      "angle": "Beautiful Men's Club is an independent men's lifestyle publication for sharper style, better grooming, useful strength, real confidence and a well-run life.",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -7304,6 +7416,7 @@
           "Seven rules. No secret handshake.",
           "Get in before it gets crowded.",
           "Buy fewer things. Choose them better.",
+          "Keep the shoes dry. Keep the cuticles. Play the whole side.",
           "Check the seal. Demo the racket. Return the tool.",
           "Fit the skates. Pin the flower. Leave the message.",
           "Three better systems.",
@@ -7500,7 +7613,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "jacket-zipper-slider-replacement-guide.html"
+        "scripts/daily-pages-2026-12-24.mjs"
       ]
     },
     {
@@ -7590,7 +7703,7 @@
       "title": "Join Beautiful Men's Club — Founding Readers",
       "h1": "Get in before it gets crowded.",
       "department": "standards",
-      "angle": "Become a founding reader of Beautiful Men",
+      "angle": "Become a founding reader of Beautiful Men's Club, get early issues and help shape a useful men's publication about style, grooming, fitness and living well.",
       "searchIntent": "member founding reader email community join",
       "published": "",
       "modified": "",
@@ -7768,7 +7881,7 @@
       "title": "Men's Field Library — Beautiful Men's Club",
       "h1": "Find the answer. Get on with your life.",
       "department": "library",
-      "angle": "Search 388 practical men",
+      "angle": "Search 391 practical men's guides covering style, grooming, fitness, confidence, home, money, hospitality and personal standards.",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -7811,6 +7924,10 @@
           "Know what the next issue should cover?",
           "Six guides worth saving.",
           "Ten systems that make the man easier to run.",
+          "Keep the shoes dry. Keep the cuticles. Play the whole side.",
+          "Rain Overshoes for Dress Shoes: How to Buy a Pair That Fits",
+          "Your First Salon Manicure: The Plain-Nail Brief",
+          "How to Host an Album Listening Night Without Buying Gear",
           "Check the seal. Demo the racket. Return the tool.",
           "Facial Hair and Respirator Fit: What to Check Before Your Test",
           "First Squash Racket Buying Guide: Compare Grip, Balance and Control",
@@ -8284,7 +8401,7 @@
       "title": "A Better Life for Men — Beautiful Men's Club",
       "h1": "A good life looks prepared.",
       "department": "life",
-      "angle": "Practical guidance for men",
+      "angle": "Practical guidance for men's confidence, home, money, hospitality, relationships, travel and the details of living well.",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -8479,6 +8596,7 @@
           "Build a Family Photo Archive You Can Actually Restore",
           "How to Leave a Voicemail Someone Can Act On",
           "How to Borrow a Tool and Return It Without Chasing",
+          "How to Host an Album Listening Night Without Buying Gear",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -8726,7 +8844,7 @@
       "title": "Medical Bill and EOB Review File: Match, Appeal and Close Out — Beautiful Men's Club",
       "h1": "Medical Bill and EOB Review File: Match, Appeal and Close Out",
       "department": "life",
-      "angle": "Match an EOB to the provider bill and payment ledger, isolate claim mismatches, preserve denial evidence, follow the plan",
+      "angle": "Match an EOB to the provider bill and payment ledger, isolate claim mismatches, preserve denial evidence, follow the plan's appeal route and close every balance cleanly.",
       "searchIntent": "Compare an explanation of benefits with provider bills and payments, identify a coding payment network or denial mismatch, request an itemized bill, preserve claim evidence, follow the plan-specific appeal route and close the file only when every balance and notice agrees",
       "published": "2026-11-10",
       "modified": "2026-11-10",
@@ -8962,7 +9080,7 @@
       "h1": "Men’s Base Layer Buying Guide: Merino, Synthetic, Fit, Weight and Care",
       "department": "style",
       "angle": "Choose men’s base layers by activity, sweat, fit, fiber label, fabric weight, seams, layering compatibility, care and returns.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's base layers and long underwear by activity, temperature, sweat, fit, fiber label, fabric weight, seams, layering compatibility, care and return terms",
       "published": "2026-10-25",
       "modified": "2026-10-25",
       "isHub": false,
@@ -9058,7 +9176,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "mens-baseball-cap-fitting-buying-guide.html"
+        "scripts/daily-pages-2026-12-26.mjs"
       ]
     },
     {
@@ -9068,7 +9186,7 @@
       "h1": "Men's Bath Towel Buying and Care Guide: Size, Fiber, Weight, Drying and Laundry",
       "department": "grooming",
       "angle": "Choose a bath towel by measured size, fiber label, construction, usable weight, drying space, laundry capacity, care instructions and a clean return-window check.",
-      "searchIntent": "men",
+      "searchIntent": "men's bath towel buying guide, towel size, cotton fiber, weight, drying and laundry care",
       "published": "2026-12-12",
       "modified": "2026-12-12",
       "isHub": false,
@@ -9124,7 +9242,7 @@
       "h1": "Men’s Bathrobe Buying Guide: Fit, Fabric, Warmth, Absorbency and Care",
       "department": "style",
       "angle": "Choose a men’s bathrobe by use, room temperature, fabric, absorbency, exact fit, belt security, care burden and current recall status.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's bathrobe by use, room temperature, absorbency, fabric disclosure, length, sleeve and belt fit, pocket construction, care, flammability recall status and return terms",
       "published": "2026-10-27",
       "modified": "2026-10-27",
       "isHub": false,
@@ -9180,7 +9298,7 @@
       "h1": "Men’s Beanie and Winter Hat Buying Guide: Warmth, Fit, Fiber and Care",
       "department": "style",
       "angle": "Choose a men’s beanie or winter hat by activity, weather, coverage, fit, fiber label, construction, care and compatibility with other gear.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's beanie or winter hat by activity, wind and precipitation, coverage, fit, fiber disclosure, knit, lining, helmet compatibility, care, durability and return terms",
       "published": "2026-10-26",
       "modified": "2026-10-26",
       "isHub": false,
@@ -9235,7 +9353,7 @@
       "h1": "Men's Beard Trimmer Buying Guide: Lengths, Blades, Power and Care",
       "department": "grooming",
       "angle": "Choose a beard trimmer by usable length steps, blade and guard fit, edge visibility, power, cleaning, parts support and a controlled return-window test.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's beard trimmer by actual facial-hair task minimum and maximum cutting length guard increments blade geometry edge visibility corded or cordless power wet or dry limits cleaning oil replacement parts travel fit warranty recalls and return-window test",
       "published": "2026-11-13",
       "modified": "2026-11-13",
       "isHub": false,
@@ -9293,7 +9411,7 @@
       "h1": "Men’s Belt Buying Guide: Width, Leather, Buckle and Fit",
       "department": "style",
       "angle": "Choose a belt by purpose, loop width, measured fit, leather disclosure, buckle construction, maintenance and return terms.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's belt by width, material, buckle, construction and measured fit",
       "published": "2026-09-09",
       "modified": "2026-09-09",
       "isHub": false,
@@ -9348,7 +9466,7 @@
       "h1": "Men’s Body Groomer Buying Guide: Guards, Skin Zones, Wet/Dry and Care",
       "department": "grooming",
       "angle": "Choose a body groomer by intended zones, guards, wet/dry limits, handling, cleaning, power, replacement parts and return terms.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's body groomer by intended skin zones, guard system, wet or dry use, cleaning, power, replacement parts, seller and return terms",
       "published": "2026-10-03",
       "modified": "2026-10-03",
       "isHub": false,
@@ -9404,7 +9522,7 @@
       "h1": "Men's Body Wash Buying Guide: Cleanser Type, Fragrance, Skin Feel and Use",
       "department": "grooming",
       "angle": "Choose body wash for men by cleansing job, label, fragrance, ingredient tolerance, rinse behavior, package hygiene and a controlled trial.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's body wash or cleansing bar by ordinary cleansing job, cosmetic versus drug labeling, full ingredient declaration, fragrance and known-allergen history, dry or irritation-prone skin, lather and rinse behavior, package hygiene, shower routine, stop rules, manufacturer contact and controlled one-product trial",
       "published": "2026-11-09",
       "modified": "2026-11-09",
       "isHub": false,
@@ -9445,7 +9563,7 @@
       "h1": "Men’s Casual Jacket Buying Guide: Field, Bomber, Harrington or Chore?",
       "department": "style",
       "angle": "Compare field, bomber, Harrington and chore jackets by use, fit, length, fabric, weather limits, construction, care, seller and returns.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's casual jacket by use, silhouette, layer room, length, fabric, weather limits, construction, care, seller and returns",
       "published": "2026-10-02",
       "modified": "2026-10-02",
       "isHub": false,
@@ -9500,7 +9618,7 @@
       "h1": "Men's Casual Shorts Buying Guide: Rise, Inseam, Fabric and Fit",
       "department": "style",
       "angle": "Choose casual shorts for men by use, rise, finished measurements, inseam, fabric, pockets, care and a controlled return-window fit test.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's casual shorts by use finished waist rise seat thigh inseam hem opening fabric pockets construction care exact size chart return test and seller rather than generic length labels",
       "published": "2026-11-16",
       "modified": "2026-11-16",
       "isHub": false,
@@ -9558,7 +9676,7 @@
       "h1": "Men's Chain Necklace Buying Guide: Length, Metal, Link, Clasp and Seller Proof",
       "department": "style",
       "angle": "Choose a chain necklace by measured length, link geometry, metal disclosure, quality marks, clasp, finish, seller proof and care.",
-      "searchIntent": "men",
+      "searchIntent": "men's chain necklace buying guide length width gold silver stainless steel plated metal link clasp markings seller proof and care",
       "published": "2026-12-14",
       "modified": "2026-12-14",
       "isHub": false,
@@ -9614,7 +9732,7 @@
       "h1": "Men’s Chino Buying Guide: Rise, Seat, Thigh, Break and Fabric",
       "department": "style",
       "angle": "Choose men’s chinos by rise, seat, thigh, leg shape, fabric, construction, care and alterations—not a brand’s fit-name shorthand.",
-      "searchIntent": "Buy men",
+      "searchIntent": "Buy men's chinos by rise, waist, seat, thigh, taper, hem, fabric, care label, alterations and return terms",
       "published": "2026-09-15",
       "modified": "2026-09-15",
       "isHub": false,
@@ -9670,7 +9788,7 @@
       "h1": "Men's Clothing Hanger Buying Guide: Shoulder Fit, Support, Grip and Storage",
       "department": "style",
       "angle": "Choose clothing hangers for men by garment structure, shoulder width, jacket support, trouser retention, closet clearance and storage limits.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's clothing hangers by garment construction and condition, shoulder width and contour, jacket support, trouser bar or clips, shirt profile, knit and heavy-garment flat-storage boundaries, surface finish, closet clearance, load, care and return test",
       "published": "2026-11-08",
       "modified": "2026-11-08",
       "isHub": false,
@@ -9726,7 +9844,7 @@
       "h1": "Men's Clothing Repair Kit Buying Guide: Needles, Thread, Fasteners, Patches and Storage",
       "department": "style",
       "angle": "Build a clothing-repair kit around real garments, repair types, compatible needles, thread, fasteners, patches, safe storage and tailor boundaries.",
-      "searchIntent": "Buy and build a men",
+      "searchIntent": "Buy and build a men's clothing repair sewing kit by actual garments and repairs hand needles thread colors weights buttons snaps seam ripper fabric scissors pins clips marking ruler thimble patches care label compatibility safety storage tailor boundary and return test",
       "published": "2026-11-21",
       "modified": "2026-11-21",
       "isHub": false,
@@ -9840,7 +9958,7 @@
       "h1": "Men’s Comb and Hairbrush Buying Guide: Hair Type, Teeth, Bristles and Cleaning",
       "department": "grooming",
       "angle": "Choose a comb or hairbrush by hair length, curl pattern, density, wet-or-dry task, tooth spacing, bristle geometry, heat permissions and cleaning.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's comb or hairbrush by hair length, curl pattern, density, wet or dry task, tooth spacing, bristle geometry, handle control, heat permissions and cleaning",
       "published": "2026-10-30",
       "modified": "2026-10-30",
       "isHub": false,
@@ -9879,7 +9997,7 @@
       "h1": "Men's Cufflinks Buying Guide: Cuff Compatibility, Closure, Metal and Scale",
       "department": "style",
       "angle": "Choose cufflinks by the actual shirt cuff, post and closure geometry, face scale, metal disclosure, dress code, care and return test.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's cufflinks by French or convertible cuff compatibility, buttonhole and fabric geometry, closure, post length, face scale, weight, metal or plating disclosure, dress code, shirt and jacket fit, care and return test",
       "published": "2026-11-07",
       "modified": "2026-11-07",
       "isHub": false,
@@ -9935,7 +10053,7 @@
       "h1": "Men’s Dress Boots Buying Guide: Chelsea, Chukka, Lace-Up, Fit and Care",
       "department": "style",
       "angle": "Choose men’s dress boots by use, Chelsea, chukka or lace-up format, last, width, both-foot fit, materials, construction, sole and care.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's dress boots by dress code, Chelsea chukka or lace-up format, last and width, both-foot fit, materials, construction, sole, care, repair and returns",
       "published": "2026-10-24",
       "modified": "2026-10-24",
       "isHub": false,
@@ -9993,7 +10111,7 @@
       "h1": "Men’s Dress Shirt Buying Guide: Collar, Shoulder, Sleeve and Fabric",
       "department": "style",
       "angle": "Choose a men’s dress shirt by collar, shoulder, chest, sleeve, length, fabric, construction, care instructions and real return terms.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's dress shirt by collar, shoulder, chest, sleeve, length, fabric, construction, care and return terms",
       "published": "2026-09-13",
       "modified": "2026-09-13",
       "isHub": false,
@@ -10048,7 +10166,7 @@
       "h1": "Men’s Dress Shoe Fit Guide: Width, Heel Hold and the Break-In Myth",
       "department": "style",
       "angle": "Fit men’s dress shoes by length, width, ball position, heel hold and last shape, with practical store, online and break-in checks.",
-      "searchIntent": "Judge men",
+      "searchIntent": "Judge men's dress shoe size and fit before buying",
       "published": "2026-09-03",
       "modified": "2026-09-03",
       "isHub": false,
@@ -10126,7 +10244,7 @@
       "h1": "Men's Dress-Shoelace Buying and Lacing Guide: Length, Shape, Finish and Fit",
       "department": "style",
       "angle": "Replace dress-shoe laces by measuring the original, matching eyelets and material, testing bow length, and preserving the shoe finish.",
-      "searchIntent": "men",
+      "searchIntent": "men's dress shoe laces buying guide replacement lace length waxed round flat oxford derby eyelet pairs aglet color lacing fit measure",
       "published": "2026-12-21",
       "modified": "2026-12-21",
       "isHub": false,
@@ -10183,7 +10301,7 @@
       "h1": "Men’s Dress Trousers Fit and Buying Guide: Rise, Seat, Pleats and Break",
       "department": "style",
       "angle": "Choose men’s dress trousers by rise, waistband, seat, thigh, pleats, taper, break, fiber label, care, alterations, returns and real ownership cost.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's dress trousers by use case, rise, waistband, seat, thigh, pleats, taper, break, fiber label, care, alterations, returns and ownership cost",
       "published": "2026-10-19",
       "modified": "2026-10-19",
       "isHub": false,
@@ -10279,7 +10397,7 @@
       "h1": "Men's Eyebrow Grooming and Trimmer Guide: Shape, Tools, Lighting and Safety",
       "department": "grooming",
       "angle": "Groom eyebrows with a natural-shape brief, task-matched tools, controlled lighting, hygiene, conservative trimming and clear eye-area stop rules.",
-      "searchIntent": "Groom men",
+      "searchIntent": "Groom men's eyebrows by preserving natural shape, choosing spoolie scissors tweezers or guarded trimmer by task, controlling lighting and hand support, cleaning tools, avoiding eye-area dyes and injury, maintaining results and using professional or medical stop rules",
       "published": "2026-11-07",
       "modified": "2026-11-07",
       "isHub": false,
@@ -10335,7 +10453,7 @@
       "h1": "Men’s Eyeglasses Buying Guide: Prescription, Frame Fit, Lenses and Returns",
       "department": "style",
       "angle": "Choose men’s prescription eyeglasses by prescription, frame measurements, bridge and temple fit, lens tradeoffs, adjustment access and returns.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's prescription eyeglasses by current prescription, pupillary distance, frame measurements, bridge and temple fit, lens options, adjustment access and return terms",
       "published": "2026-09-26",
       "modified": "2026-09-26",
       "isHub": false,
@@ -10393,7 +10511,7 @@
       "h1": "Men's Face Moisturizer Buying Guide: Texture, Ingredients, Routine and SPF",
       "department": "grooming",
       "angle": "Choose a facial moisturizer by job, texture, ingredient panel, fragrance, packaging, routine fit, sunscreen status and a controlled tolerance trial.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's facial moisturizer by cosmetic or sunscreen job skin feel vehicle ingredient list fragrance claims packaging routine tolerance trial and clinician stop rules without invented medical promises",
       "published": "2026-11-17",
       "modified": "2026-11-17",
       "isHub": false,
@@ -10434,7 +10552,7 @@
       "h1": "Men’s Facial Cleanser Buying Guide: Label, Routine, Irritation and Cost",
       "department": "grooming",
       "angle": "Choose a men’s facial cleanser by job, cosmetic or Drug Facts label, ingredients, fragrance, tolerance, routine fit, hygiene and cost per use.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's facial cleanser by exact job, cosmetic or drug label, ingredient declaration, fragrance, directions, tolerance, container hygiene, routine fit and cost per use",
       "published": "2026-10-31",
       "modified": "2026-10-31",
       "isHub": false,
@@ -10474,7 +10592,7 @@
       "h1": "Men’s Fall Layering Guide: Base, Mid and Outer Layers Without Bulk",
       "department": "style",
       "angle": "Build a men’s fall layering system with a moisture-managing base, useful midlayer and weather shell that works without unnecessary bulk.",
-      "searchIntent": "Build a men",
+      "searchIntent": "Build a men's fall layering system with base layers, midlayers and weather shells without unnecessary bulk",
       "published": "2026-09-18",
       "modified": "2026-09-18",
       "isHub": false,
@@ -10528,7 +10646,7 @@
       "h1": "Men’s Fingernail Care Guide: Clippers, Files, Cuticles and Clean Tools",
       "department": "grooming",
       "angle": "Build a simple men’s fingernail-care kit, trim and file cleanly, protect cuticles, sanitize tools and recognize changes that need a dermatologist.",
-      "searchIntent": "Choose a simple men",
+      "searchIntent": "Choose a simple men's fingernail kit and use clippers, files, brushes and moisturizer without damaging nails or cuticles",
       "published": "2026-09-14",
       "modified": "2026-09-14",
       "isHub": false,
@@ -10638,7 +10756,7 @@
       "h1": "Men’s Flannel Shirt Buying Guide: Fit, Fiber, Weave, Warmth and Care",
       "department": "style",
       "angle": "Choose a men’s flannel shirt by layer, garment measurements, fiber label, fabric weight, weave, construction, shrinkage risk and care.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's flannel shirt by intended layer, garment measurements, fiber label, fabric weight, weave, nap, pattern, construction, shrinkage risk and care",
       "published": "2026-10-29",
       "modified": "2026-10-29",
       "isHub": false,
@@ -10677,7 +10795,7 @@
       "h1": "Men’s Foot Care Guide: Wash, Dry, Trim and Know the Warning Signs",
       "department": "grooming",
       "angle": "Build a practical men’s foot-care routine for washing, drying, nail trimming, moisture, shoe rotation, tool hygiene and medical warning signs.",
-      "searchIntent": "Build a daily men",
+      "searchIntent": "Build a daily men's foot-care routine for washing, drying, nail trimming, shoes, moisture and warning signs",
       "published": "2026-09-11",
       "modified": "2026-09-11",
       "isHub": false,
@@ -10715,7 +10833,7 @@
       "h1": "Men’s Fragrance Buying Guide: Concentration, Skin Fit, Authenticity and Storage",
       "department": "grooming",
       "angle": "A practical men’s fragrance buying guide for concentration labels, sampling on skin, sensitivity, seller checks, projection, storage and returns.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's fragrance by use case, concentration label, skin sampling, ingredient information, seller authenticity, projection, storage and returns",
       "published": "2026-09-30",
       "modified": "2026-09-30",
       "isHub": false,
@@ -10826,7 +10944,7 @@
       "h1": "Men's Garment Measurement and Size Comparison Guide: Shirts, Jackets and Trousers",
       "department": "style",
       "angle": "Measure shirts, jackets and trousers that already fit, document the method and compare finished garment dimensions across inconsistent size charts.",
-      "searchIntent": "Measure men",
+      "searchIntent": "Measure men's shirts jackets knitwear and trousers at home compare finished garment measurements with seller size charts separate body from garment measurements record fit ease method tolerances materials care alterations and return terms",
       "published": "2026-11-14",
       "modified": "2026-11-14",
       "isHub": false,
@@ -10922,7 +11040,7 @@
       "h1": "Men’s Hair Clipper Buying Guide: Blades, Guards, Power and Care",
       "department": "grooming",
       "angle": "Choose men’s hair clippers by blade and guard system, taper control, power, hand fit, cleaning, warranty and replacement-part support.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's hair clippers by haircut job, blade system, guard sizes, taper lever, power, hand fit, maintenance, warranty and parts support",
       "published": "2026-09-25",
       "modified": "2026-09-25",
       "isHub": false,
@@ -10980,7 +11098,7 @@
       "h1": "Men’s Hair Dryer Buying Guide: Airflow, Heat, Attachments and Safety",
       "department": "grooming",
       "angle": "Choose a men’s hair dryer by airflow, heat control, attachments, electrical safety, travel compatibility, maintenance and return terms.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's hair dryer by hair length, airflow, heat controls, attachments, electrical safety, travel compatibility and upkeep",
       "published": "2026-09-12",
       "modified": "2026-09-12",
       "isHub": false,
@@ -11075,7 +11193,7 @@
       "h1": "Men's Hair Styling Product Guide: Clay, Paste, Pomade, Cream or Gel?",
       "department": "grooming",
       "angle": "Choose clay, paste, pomade, cream or gel by hair length, density, texture, finish, hold, application, washout and exact label.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's hair styling product by hair length, density, texture, desired finish, hold, application, washout, ingredient label, claims, seller and return terms",
       "published": "2026-10-10",
       "modified": "2026-10-10",
       "isHub": false,
@@ -11129,8 +11247,8 @@
       "title": "How to Choose and Maintain a Men's Haircut — Beautiful Men's Club",
       "h1": "How to Choose and Maintain a Men's Haircut",
       "department": "grooming",
-      "angle": "Choose a men",
-      "searchIntent": "Choose a men",
+      "angle": "Choose a men's haircut using hair type, growth pattern, face proportions, maintenance tolerance and clear barber communication.",
+      "searchIntent": "Choose a men's haircut using hair type, growth pattern, face proportions, maintenance tolerance and clear barber communication.",
       "published": "",
       "modified": "",
       "isHub": false,
@@ -11179,7 +11297,7 @@
       "h1": "Men’s Heated Jacket and Vest Buying Guide: Fit, Battery, Care and Safety",
       "department": "style",
       "angle": "Choose a men’s heated jacket or vest by use, layered fit, heat zones, battery compatibility, care, recall status, warranty and return test.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's battery-heated jacket or vest by use case, layered fit, heat zones, exact battery and charger compatibility, care instructions, warranty, recall status and return test",
       "published": "2026-10-21",
       "modified": "2026-10-21",
       "isHub": false,
@@ -11220,7 +11338,7 @@
       "h1": "Men's Henley Buying Guide: Neckline, Placket, Fit, Fabric and Layering",
       "department": "style",
       "angle": "Choose a henley by its job, garment measurements, neckline, placket, knit, fiber label, care and clean return-window fit check.",
-      "searchIntent": "Buy a men",
+      "searchIntent": "Buy a men's henley shirt by short or long sleeve neckline placket garment measurements jersey waffle thermal fabric fiber care layering seller return policy",
       "published": "2026-11-29",
       "modified": "2026-11-29",
       "isHub": false,
@@ -11275,7 +11393,7 @@
       "h1": "Men’s Hiking Pants Buying Guide: Fit, Weather, Pockets and Care",
       "department": "style",
       "angle": "Choose men’s hiking pants by route, weather, movement, measured fit, fiber label, pocket security, care burden and exact-product trial terms.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's hiking pants by route, weather, movement, rise, thigh and knee geometry, textile label, pocket retention, weather limits, care and return terms",
       "published": "2026-10-31",
       "modified": "2026-10-31",
       "isHub": false,
@@ -11371,7 +11489,7 @@
       "h1": "Men’s Hoodie Buying Guide: Fit, Fabric, Construction and Care",
       "department": "style",
       "angle": "Choose a men’s hoodie by garment measurements, layer room, fiber label, knit, interior, hood, ribbing, seams, zipper, care and return terms.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's pullover or zip hoodie by finished measurements, intended layer, fiber label, knit and interior, hood geometry, rib recovery, seams, zipper, care burden, recall status and return terms",
       "published": "2026-11-01",
       "modified": "2026-11-01",
       "isHub": false,
@@ -11427,7 +11545,7 @@
       "h1": "Men’s Jeans Fit Guide: Rise, Seat, Thigh, Leg and Hem",
       "department": "style",
       "angle": "Choose men’s jeans by measured rise, seat, thigh, leg shape, hem, fiber content, construction, care and return terms.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's jeans by measured rise, seat, thigh, leg shape, hem, fabric and real try-on fit",
       "published": "2026-09-10",
       "modified": "2026-09-10",
       "isHub": false,
@@ -11482,7 +11600,7 @@
       "h1": "Men's Knitwear Storage and Clothes-Moth Prevention Guide: Clean, Inspect, Fold and Monitor",
       "department": "style",
       "angle": "Store sweaters and vulnerable knitwear by care label, cleaning, condition record, folded support, sealed zones, monitoring and a written pest response.",
-      "searchIntent": "men",
+      "searchIntent": "men's sweater knitwear storage clothes moth prevention wool cashmere clean fold sealed container inspect monitor mothballs pesticide label",
       "published": "2026-12-16",
       "modified": "2026-12-16",
       "isHub": false,
@@ -11521,7 +11639,7 @@
       "h1": "Men's Laundry Detergent Buying and Dosing Guide: Formula, Fabric, Washer and Rinse",
       "department": "style",
       "angle": "Choose laundry detergent by garment label, washer, soil, dose and rinse result—then test one change without turning scent or suds into proof.",
-      "searchIntent": "Choose and dose laundry detergent for men",
+      "searchIntent": "Choose and dose laundry detergent for men's clothing by garment care label washer manual HE compatibility load size soil water hardness detergent format fragrance ingredient disclosure measuring device rinse result residue storage child safety product identity and controlled wash test",
       "published": "2026-11-22",
       "modified": "2026-11-22",
       "isHub": false,
@@ -11579,7 +11697,7 @@
       "h1": "Men’s Leather Jacket Buying Guide: Fit, Hide, Construction and Care",
       "department": "style",
       "angle": "Choose a men’s leather jacket by silhouette, layered fit, material disclosure, construction, care, repairability and a disciplined return-window test.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's leather jacket by silhouette, real layered fit, complete material disclosure, construction, care, repair path and return-window test",
       "published": "2026-10-22",
       "modified": "2026-10-22",
       "isHub": false,
@@ -11637,7 +11755,7 @@
       "h1": "Men's Lighted Grooming Mirror Buying Guide: View, Light, Mount and Power",
       "department": "grooming",
       "angle": "Choose a lighted grooming mirror by task, true-size and magnified view, working distance, light, mount, power, safety and a controlled return test.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's lighted grooming mirror by shaving beard eyebrow skin or hair task true-size and magnified view diameter working distance lighting controls tabletop wall or travel mount power exact manual safety cleaning support and return test",
       "published": "2026-11-14",
       "modified": "2026-11-14",
       "isHub": false,
@@ -11733,7 +11851,7 @@
       "h1": "Men’s Loafer Buying Guide: Penny, Tassel, Bit, Fit and Care",
       "department": "style",
       "angle": "Choose men’s loafers by penny, tassel or bit style, dress code, heel and instep fit, material, sole, construction, care and return terms.",
-      "searchIntent": "Buy men",
+      "searchIntent": "Buy men's loafers by penny, tassel or bit style, dress code, last and heel fit, leather or alternative material, sole, construction, care and return terms",
       "published": "2026-10-20",
       "modified": "2026-10-20",
       "isHub": false,
@@ -11791,7 +11909,7 @@
       "h1": "Men’s Nose and Ear Hair Trimmer Buying Guide: Heads, Reach, Power and Care",
       "department": "grooming",
       "angle": "Choose a men’s nose and ear hair trimmer by permitted use, cutter design, reach, grip, power, cleaning method, parts support and travel needs.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's nose and ear hair trimmer by permitted use, cutter design, reach, visibility, grip, power, cleaning, parts support and travel needs",
       "published": "2026-10-05",
       "modified": "2026-10-05",
       "isHub": false,
@@ -11886,7 +12004,7 @@
       "h1": "Men's OTC Acne Routine Guide: Labels, Ingredients, Tolerance and Stop Rules",
       "department": "grooming",
       "angle": "Build a restrained OTC acne routine from the Drug Facts label, one active ingredient, a tolerance record and clear dermatologist stop rules.",
-      "searchIntent": "Build a simple men",
+      "searchIntent": "Build a simple men's over the counter acne routine by identifying acne pattern skin tolerance cleanser moisturizer sunscreen Drug Facts active ingredient benzoyl peroxide salicylic acid adapalene directions warnings controlled trial irritation record and dermatologist stop rules",
       "published": "2026-11-24",
       "modified": "2026-11-24",
       "isHub": false,
@@ -11927,7 +12045,7 @@
       "h1": "Men’s Overcoat Buying Guide: Length, Wool, Fit and Weather",
       "department": "style",
       "angle": "Choose a menswear overcoat by use, length, fiber label, construction, layer fit, weather limits, care requirements and return terms.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's overcoat by length, fiber, fit and climate",
       "published": "2026-09-07",
       "modified": "2026-09-07",
       "isHub": false,
@@ -11982,7 +12100,7 @@
       "h1": "Men’s Pajamas Buying Guide: Fit, Fabric, Temperature and Care",
       "department": "style",
       "angle": "Choose men’s pajamas by bedroom temperature, sleep movement, garment measurements, fiber label, construction, care and return terms.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's pajamas and sleepwear by bedroom temperature, sleep movement, garment measurements, textile label, construction, care, seller and return terms",
       "published": "2026-10-11",
       "modified": "2026-10-11",
       "isHub": false,
@@ -12027,7 +12145,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "mens-pajamas-buying-guide.html"
+        "scripts/daily-pages-2026-10-11.mjs"
       ]
     },
     {
@@ -12037,7 +12155,7 @@
       "h1": "Men's Pocket Square Buying and Folding Guide: Size, Fabric, Fold and Care",
       "department": "style",
       "angle": "Choose a pocket square by jacket-pocket fit, fabric, edge, pattern, fold behavior, dress code, care and a return-window test with the actual outfit.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's pocket square by jacket pocket dimensions square size linen cotton silk blend edge construction pattern scale color relationship fold behavior dress code care seller disclosure and return-window test",
       "published": "2026-11-12",
       "modified": "2026-11-12",
       "isHub": false,
@@ -12094,7 +12212,7 @@
       "h1": "Men’s Polo Shirt Buying Guide: Fit, Knit, Collar and Care",
       "department": "style",
       "angle": "Choose a men’s polo by garment measurements, knit, fiber label, collar, placket, hem, care instructions and return terms.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's polo shirt by garment measurements, body and sleeve fit, knit construction, fiber label, collar, placket, hem, care and return terms",
       "published": "2026-10-07",
       "modified": "2026-10-07",
       "isHub": false,
@@ -12150,7 +12268,7 @@
       "h1": "The Men’s Raincoat Buying Guide: Trench, Mac or Technical Shell?",
       "department": "style",
       "angle": "Choose a men’s raincoat by weather, dress level, length, construction, layer fit, ventilation and care—not silhouette alone.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's raincoat for weather and wardrobe",
       "published": "2026-09-02",
       "modified": "2026-09-02",
       "isHub": false,
@@ -12206,7 +12324,7 @@
       "h1": "Men's Running Shoe Buying Guide: Fit, Surface, Rotation and Returns",
       "department": "fitness",
       "angle": "Choose running shoes for men by real fit, route, sock and insert compatibility, construction, trial evidence, return terms and wear condition.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's running shoes by foot measurements, sock and insert fit, running surface, weekly use, shoe geometry, try-on evidence, return terms and replacement condition",
       "published": "2026-10-12",
       "modified": "2026-10-12",
       "isHub": false,
@@ -12261,7 +12379,7 @@
       "h1": "Men’s Scarf Buying Guide: Warmth, Length, Fibers, Weave and Care",
       "department": "style",
       "angle": "Choose a men’s scarf by climate, dimensions, fiber label, weave, outerwear compatibility, care requirements and return terms.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's scarf by climate, outerwear, dimensions, fiber label, construction, skin feel, care requirements, seller and return terms",
       "published": "2026-10-04",
       "modified": "2026-10-04",
       "isHub": false,
@@ -12317,7 +12435,7 @@
       "h1": "Men's Shampoo Buying Guide: Scalp, Hair, Label, Routine and Cost",
       "department": "grooming",
       "angle": "Choose a non-medicated shampoo for men by scalp, hair, label, fragrance, routine and cost—without confusing cosmetic claims with dandruff treatment.",
-      "searchIntent": "Choose a non-medicated men",
+      "searchIntent": "Choose a non-medicated men's shampoo by scalp oil and sensitivity, hair texture and treatment, ingredient label, fragrance, cleansing routine, container hygiene and cost per wash",
       "published": "2026-11-05",
       "modified": "2026-11-05",
       "isHub": false,
@@ -12356,7 +12474,7 @@
       "h1": "Men's Shaving Brush Buying and Care Guide: Knot, Handle, Lather and Drying",
       "department": "grooming",
       "angle": "Choose and maintain a shaving brush by fiber, knot, loft, handle, lather medium, skin tolerance, drying, shedding and replacement criteria.",
-      "searchIntent": "Choose and maintain a men",
+      "searchIntent": "Choose and maintain a men's shaving brush by synthetic or animal fiber knot diameter loft density backbone tip feel handle grip lather product bowl or face use drying stand storage shedding replacement and skin stop rules",
       "published": "2026-11-11",
       "modified": "2026-11-11",
       "isHub": false,
@@ -12435,7 +12553,7 @@
       "h1": "Men's Shaving Irritation and Razor-Bump Plan: Prep, Technique, Products and Stop Rules",
       "department": "grooming",
       "angle": "Reduce shaving irritation and razor bumps with a controlled prep, direction, pressure, closeness, product and stop-rule plan—not a diagnosis.",
-      "searchIntent": "Reduce men",
+      "searchIntent": "Reduce men's shaving irritation razor burn razor bumps and ingrown hairs by mapping hair growth softening hair using lubrication shaving with the grain controlling closeness pressure passes blade or electric razor cleaning aftercare product label trial record and dermatologist stop rules",
       "published": "2026-11-21",
       "modified": "2026-11-21",
       "isHub": false,
@@ -12510,6 +12628,7 @@
           "The working checklist",
           "Frequently asked questions",
           "Related guide",
+          "Related guide",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -12525,7 +12644,7 @@
       "h1": "Men's Shoe Tree Buying Guide: Size, Shape, Tension and Care",
       "department": "style",
       "angle": "Choose shoe trees by the actual shoe: size, width, toe shape, heel geometry, tension, material, travel use and a careful return-window fit test.",
-      "searchIntent": "Choose a shoe tree for men",
+      "searchIntent": "Choose a shoe tree for men's dress shoes loafers or boots by exact shoe size width toe shape heel geometry spring range material ventilation travel needs return policy and a controlled fit test without overstretching the upper",
       "published": "2026-11-10",
       "modified": "2026-11-10",
       "isHub": false,
@@ -12583,7 +12702,7 @@
       "h1": "Men's Shoehorn Buying and Use Guide: Length, Edge, Handle, Travel and Heel Protection",
       "department": "style",
       "angle": "Choose and use a shoehorn by shoe opening, heel-counter shape, reach, length, edge finish, material, grip, storage and return-window inspection.",
-      "searchIntent": "men",
+      "searchIntent": "men's shoehorn buying guide, long handle, travel shoe horn, material, smooth edge and heel counter protection",
       "published": "2026-12-13",
       "modified": "2026-12-13",
       "isHub": false,
@@ -12677,8 +12796,8 @@
       "title": "A Simple Men's Skincare Routine — Beautiful Men's Club",
       "h1": "A Simple Men's Skincare Routine",
       "department": "grooming",
-      "angle": "A practical men",
-      "searchIntent": "A practical men",
+      "angle": "A practical men's skincare routine built around cleansing, moisturizing, sun protection and consistency rather than a shelf full of products.",
+      "searchIntent": "A practical men's skincare routine built around cleansing, moisturizing, sun protection and consistency rather than a shelf full of products.",
       "published": "",
       "modified": "",
       "isHub": false,
@@ -12725,7 +12844,7 @@
       "h1": "Men’s Slipper Buying Guide: Fit, Soles, Linings and Indoor Safety",
       "department": "style",
       "angle": "Choose men’s slippers by indoor route, heel retention, toe room, sock and orthotic fit, sole, lining claims, care, seller and return terms.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's slippers by indoor route, heel retention, toe room, sock and orthotic fit, sole construction, upper and lining claims, care, seller and return terms",
       "published": "2026-10-06",
       "modified": "2026-10-06",
       "isHub": false,
@@ -12781,7 +12900,7 @@
       "h1": "Men’s Socks Buying Guide: Height, Fit, Cushion, Fibers and Shoes",
       "department": "style",
       "angle": "Choose men’s socks by shoe, occasion, height, fit, cushion, fiber label, construction, care and the space available inside the footwear.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's socks by shoe, occasion, height, fit, cushion, fiber label, construction and care",
       "published": "2026-09-19",
       "modified": "2026-09-19",
       "isHub": false,
@@ -12838,7 +12957,7 @@
       "h1": "Men’s Suit Alterations Guide: What a Tailor Can and Cannot Fix",
       "department": "style",
       "angle": "Triage a men’s suit before tailoring: assess shoulders, collar, chest, jacket and trouser balance, alteration limits, timing, care and the fitting record.",
-      "searchIntent": "Decide whether a men",
+      "searchIntent": "Decide whether a men's suit is worth altering by evaluating shoulders, collar, chest, jacket and trouser balance, seam allowance, pattern matching, care, timing and written scope",
       "published": "2026-10-17",
       "modified": "2026-10-17",
       "isHub": false,
@@ -12876,7 +12995,7 @@
       "h1": "Men's Suit Fabric Buying Guide: Fiber, Weave, Weight, Lining and Season",
       "department": "style",
       "angle": "Choose suit cloth by use, climate, fiber label, weave, weight, lining, construction, care and a real swatch or garment trial—not prestige shorthand.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's suit fabric by use climate fiber content wool blend weave twill hopsack flannel weight Super number color pattern lining construction care label tailor swatch and return terms",
       "published": "2026-11-19",
       "modified": "2026-11-19",
       "isHub": false,
@@ -12915,7 +13034,7 @@
       "h1": "Men's Sunglasses Buying Guide: UV Label, Lens, Polarization, Fit and Returns",
       "department": "style",
       "angle": "Choose sunglasses for men by verified UV protection, lens job, polarization, coverage, frame fit, prescription needs and a controlled return-window test.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's sunglasses by verified UV400 or 100 percent UV protection label lens tint polarization prescription frame coverage bridge temple fit optical quality screen compatibility impact claim warranty and return test",
       "published": "2026-11-20",
       "modified": "2026-11-20",
       "isHub": false,
@@ -13027,7 +13146,7 @@
       "h1": "Men’s Suspenders Buying Guide: Attachment, Fit, Width and Trouser Compatibility",
       "department": "style",
       "angle": "Choose men’s suspenders by trouser rise, button or clip attachment, X or Y back, strap width, adjustment, movement, care and jacket use.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's suspenders by trouser rise, button or clip attachment, X or Y back, strap width and material, adjuster range, leather tabs, jacket use, movement, care and return terms",
       "published": "2026-11-02",
       "modified": "2026-11-02",
       "isHub": false,
@@ -13082,7 +13201,7 @@
       "h1": "Men’s Sweater Buying Guide: Merino, Lambswool, Cashmere or Cotton?",
       "department": "style",
       "angle": "Choose a menswear sweater by fiber label, knit construction, fit, layering room, care demands and the evidence available before purchase.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's sweater by fiber, fit, construction and care",
       "published": "2026-09-05",
       "modified": "2026-09-05",
       "isHub": false,
@@ -13138,7 +13257,7 @@
       "h1": "Men's Swim Trunks Buying Guide: Fit, Inseam, Liner, Pockets and Care",
       "department": "style",
       "angle": "Choose swim trunks by water use, finished measurements, waistband, liner, pockets, fabric, care and a dry return-window fit test.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's swim trunks or board shorts by pool beach lap swim boating hot tub use finished waist rise outseam inseam leg opening elastic or fixed waistband drawcord liner pocket drainage fabric stretch care label seller and return terms",
       "published": "2026-11-23",
       "modified": "2026-11-23",
       "isHub": false,
@@ -13197,7 +13316,7 @@
       "h1": "Men's T-Shirt Buying Guide: Fit, Fabric, Weight, Collar and Care",
       "department": "style",
       "angle": "Choose a T-shirt for men by use, finished measurements, fiber, knit, fabric weight, collar, opacity, construction, care and a controlled fit trial.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's outerwear T-shirt by use finished garment measurements fiber knit fabric weight collar opacity construction care trial and exact return terms rather than generic fit labels",
       "published": "2026-11-17",
       "modified": "2026-11-17",
       "isHub": false,
@@ -13254,7 +13373,7 @@
       "h1": "Men's Tie Bar Buying Guide: Width, Placement, Grip and Finish",
       "department": "style",
       "angle": "Choose and place a tie bar by tie width, shirt connection, grip, edge finish, weight, metal disclosure, jacket interaction and return testing.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's tie bar or tie clip by tie width proportion shirt placket connection spring or slide construction jaw clearance edge finish weight metal disclosure dress code placement jacket interaction care and return test",
       "published": "2026-11-11",
       "modified": "2026-11-11",
       "isHub": false,
@@ -13310,7 +13429,7 @@
       "h1": "Men’s Tie Buying Guide: Width, Length, Fabric, Construction and Care",
       "department": "style",
       "angle": "A practical men’s tie buying guide for width, finished length, fabric, construction, knots, shirt and lapel proportion, care, sellers and returns.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's necktie by occasion, jacket lapel, body scale, finished length, fabric, construction, knot, shirt collar, care, seller and returns",
       "published": "2026-10-01",
       "modified": "2026-10-01",
       "isHub": false,
@@ -13405,7 +13524,7 @@
       "h1": "Men's Travel Toiletry Bag Buying and Packing Guide: Size, Leaks, Air Rules and Reset",
       "department": "style",
       "angle": "Choose a travel toiletry bag by route, liquid rules, bottle identity, leak control, wet separation, access, cleaning and the return-home reset.",
-      "searchIntent": "Best men",
+      "searchIntent": "Best men's toiletry bag dopp kit buying packing guide hanging compact size carry on TSA liquids shaving grooming leakproof bottles aerosols wet dry compartments cleaning travel reset",
       "published": "2026-12-05",
       "modified": "2026-12-05",
       "isHub": false,
@@ -13500,7 +13619,7 @@
       "h1": "Men's Turtleneck Buying and Fit Guide: Neck, Layer, Fiber and Care",
       "department": "style",
       "angle": "Choose a men’s turtleneck by collar geometry, face and neck comfort, layer fit, fiber label, knit construction, care and a controlled try-on.",
-      "searchIntent": "men",
+      "searchIntent": "men's turtleneck buying guide roll neck mock neck sweater fit neck height layering fiber wool cotton care",
       "published": "2026-12-17",
       "modified": "2026-12-17",
       "isHub": false,
@@ -13556,7 +13675,7 @@
       "h1": "Men’s Umbrella Buying Guide: Canopy, Frame, Handle and Carry",
       "department": "style",
       "angle": "Choose a men’s umbrella by route, closed length, canopy coverage, frame, opening mechanism, handle, maintenance, safety and returns.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's umbrella by route, closed length, canopy coverage, frame, opening mechanism, handle, repairability and returns",
       "published": "2026-09-21",
       "modified": "2026-09-21",
       "isHub": false,
@@ -13614,7 +13733,7 @@
       "h1": "Men’s Undershirt Buying Guide: Neckline, Fit, Fabric and Layering",
       "department": "style",
       "angle": "Choose an undershirt by neckline, sleeve and torso fit, color visibility, fiber label, care instructions and the shirt worn above it.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's undershirt by outer-shirt neckline, sleeve and torso fit, color visibility, fiber label, care instructions, pack quantity, seller terms and replacement plan",
       "published": "2026-10-09",
       "modified": "2026-10-09",
       "isHub": false,
@@ -13669,7 +13788,7 @@
       "h1": "Men’s Underwear Buying Guide: Briefs, Boxer Briefs, Trunks and Boxers",
       "department": "style",
       "angle": "Choose men’s underwear by format, rise, leg length, support, fiber content, seams, waistband, care requirements and return terms.",
-      "searchIntent": "Choose men",
+      "searchIntent": "Choose men's underwear by format, rise, leg length, support, fiber label, seams, care and return terms",
       "published": "2026-09-11",
       "modified": "2026-09-11",
       "isHub": false,
@@ -13724,7 +13843,7 @@
       "h1": "Men’s Wallet Buying Guide: Carry, Layout, Materials and RFID Claims",
       "department": "style",
       "angle": "Choose a men’s wallet by carry position, real card-and-cash load, filled dimensions, layout, material disclosure, construction, RFID claims and return terms.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's wallet by carry position, card and cash layout, filled dimensions, materials, construction, RFID claims and returns",
       "published": "2026-09-20",
       "modified": "2026-09-20",
       "isHub": false,
@@ -13821,7 +13940,7 @@
       "h1": "Men’s Watch Buying Guide: Fit, Movement, Water Resistance and Service",
       "department": "style",
       "angle": "Choose a men’s watch by wrist fit, lug-to-lug length, thickness, movement, water-resistance instructions, strap compatibility and service support.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's watch by wrist fit, lug-to-lug length, thickness, movement, water-resistance instructions, strap compatibility, warranty and service",
       "published": "2026-09-22",
       "modified": "2026-09-22",
       "isHub": false,
@@ -13879,7 +13998,7 @@
       "h1": "Men's Watch Strap Buying and Replacement Guide: Lug Width, Length, Material and Hardware",
       "department": "style",
       "angle": "Choose a replacement watch strap by connector, lug width, wrist fit, length, thickness, material, hardware, activity, installation and return checks.",
-      "searchIntent": "men",
+      "searchIntent": "men's watch strap buying, replacement compatibility, lug width, fit, material and care",
       "published": "2026-12-11",
       "modified": "2026-12-11",
       "isHub": false,
@@ -13991,7 +14110,7 @@
       "h1": "Men’s Wedding Band Buying Guide: Fit, Metal, Width, Finish and Care",
       "department": "style",
       "angle": "Choose a men’s wedding band by measured fit, width, profile, exact metal disclosure, finish, work compatibility, resizing and care.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's wedding band by measured finger fit, width, profile, exact metal composition, finish, work and activity compatibility, resizing limits, care, disclosure and return terms",
       "published": "2026-10-28",
       "modified": "2026-10-28",
       "isHub": false,
@@ -14030,7 +14149,7 @@
       "h1": "Men's Weekender Bag Buying Guide: Capacity, Carry, Packing and Travel Fit",
       "department": "style",
       "angle": "Choose a short-trip weekender bag by the real packing list, dimensions, carry comfort, access, materials, airline rules, care and return-window test.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's weekender or duffel bag by trip length, packing list, measured capacity, full exterior dimensions, carry mode, access, structure, materials, hardware, airline limits, cleaning and return test",
       "published": "2026-11-06",
       "modified": "2026-11-06",
       "isHub": false,
@@ -14086,7 +14205,7 @@
       "h1": "Men’s Winter Boot Buying Guide: Fit, Warmth, Waterproofing and Traction",
       "department": "style",
       "angle": "Choose men’s winter boots by conditions, fit, insulation, water resistance, traction, height, care and return terms—not rugged styling.",
-      "searchIntent": "Buy men",
+      "searchIntent": "Buy men's winter boots by fit, insulation, water resistance, outsole, height, use case, care and return terms",
       "published": "2026-09-16",
       "modified": "2026-09-16",
       "isHub": false,
@@ -14142,7 +14261,7 @@
       "h1": "Men's Winter Gloves Buying Guide: Fit, Warmth, Weather and Dexterity",
       "department": "style",
       "angle": "Choose winter gloves for men by hand measurements, weather, activity, insulation, shell, cuff, dexterity, care, recall status and return test.",
-      "searchIntent": "Buy men",
+      "searchIntent": "Buy men's winter gloves or mittens by use temperature wind precipitation activity hand measurements liner insulation shell cuff grip touchscreen care heated battery recall seller return test",
       "published": "2026-11-30",
       "modified": "2026-11-30",
       "isHub": false,
@@ -14197,7 +14316,7 @@
       "h1": "Men’s Work Bag Buying Guide: Laptop Fit, Carry, Materials and Organization",
       "department": "style",
       "angle": "Choose a men’s work bag by exact laptop fit, commute, carry comfort, materials, organization, repairability, travel rules and return terms.",
-      "searchIntent": "Choose a men",
+      "searchIntent": "Choose a men's briefcase, tote, messenger or work backpack by exact laptop fit, commute, carry comfort, materials, organization, repairability and return terms",
       "published": "2026-09-27",
       "modified": "2026-09-27",
       "isHub": false,
@@ -15117,7 +15236,7 @@
       "title": "Privacy Policy — Beautiful Men's Club",
       "h1": "Plain language. No mystery box.",
       "department": "support",
-      "angle": "Plain-language privacy policy for Beautiful Men",
+      "angle": "Plain-language privacy policy for Beautiful Men's Club, including email contact, local checklist storage, fonts, links and future service changes.",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -15185,7 +15304,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "protein-powder-label-certification-guide.html"
+        "scripts/daily-pages-2026-10-11.mjs"
       ]
     },
     {
@@ -16141,7 +16260,7 @@
       "title": "The Beautiful Man Standard — Beautiful Men's Club",
       "h1": "Looks matter. Character lasts.",
       "department": "standards",
-      "angle": "The Beautiful Men",
+      "angle": "The Beautiful Men's Club manifesto, seven club rules and an interactive Sunday reset for men who choose standards over appearances.",
       "searchIntent": "character care standards kindness responsibility",
       "published": "",
       "modified": "",
@@ -16490,7 +16609,7 @@
       "title": "Men's Style Guide — Beautiful Men's Club",
       "h1": "Style without the costume.",
       "department": "style",
-      "angle": "A practical men",
+      "angle": "A practical men's style guide covering fit, wardrobe essentials, color, shoes, tailoring and how to dress well without overthinking it.",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -16612,6 +16731,7 @@
           "Baseball Cap Fit: How to Measure Your Head and Choose a Crown",
           "What to Wear for a Video Interview: The 90-Second Camera Test",
           "How to Wear a Boutonnière Without Fighting the Lapel",
+          "Rain Overshoes for Dress Shoes: How to Buy a Pair That Fits",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -17193,8 +17313,8 @@
       "title": "The Men's Wedding Guest Style Guide — Beautiful Men's Club",
       "h1": "The Men's Wedding Guest Style Guide",
       "department": "style",
-      "angle": "Decode wedding dress codes and build a respectful men",
-      "searchIntent": "Decode wedding dress codes and build a respectful men",
+      "angle": "Decode wedding dress codes and build a respectful men's outfit for formal, cocktail, outdoor and destination weddings without competing with the couple.",
+      "searchIntent": "Decode wedding dress codes and build a respectful men's outfit for formal, cocktail, outdoor and destination weddings without competing with the couple.",
       "published": "",
       "modified": "",
       "isHub": false,
@@ -17442,7 +17562,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "what-to-wear-for-a-video-interview.html"
+        "scripts/daily-pages-2026-12-27.mjs"
       ]
     },
     {
@@ -17736,7 +17856,7 @@
         ]
       },
       "generatorOrSourceFiles": [
-        "zero-proof-hosting-guide.html"
+        "scripts/daily-pages-2026-10-11.mjs"
       ]
     }
   ]

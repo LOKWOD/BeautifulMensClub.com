@@ -656,6 +656,7 @@ function productsFor(path, text) {
   // Workplace protection, a demo-first racket comparison and a tool loan
   // should not receive generic shopping recommendations from the fallback.
   if (["facial-hair-respirator-fit-test-guide.html", "first-squash-racket-buying-guide.html", "how-to-borrow-and-return-a-tool.html"].includes(normalized)) return null;
+  if (["dress-shoe-overshoes-rain-fit-buying-guide.html", "first-salon-manicure-plain-nails-hygiene-guide.html", "how-to-host-an-album-listening-night.html"].includes(normalized)) return null;
   // Exact-fit appointments, florist-selected attachments and callback scripts
   // should not acquire unrelated category links from the keyword fallback.
   if (["adult-hockey-skate-fit-buying-guide.html", "how-to-wear-a-boutonniere.html", "how-to-leave-a-useful-voicemail.html"].includes(normalized)) return null;

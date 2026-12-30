@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "No new or changed editorial or commercial images. The new pages and cards are image-free."
+    "note": "No new or changed editorial or commercial images. New guides and their cards use text-only layouts."
   },
   "searchConsole": {
-    "reportGeneratedAt": "2026-12-23",
-    "window": "2026-11-23 through 2026-12-20",
-    "signal": "Eight impressions, zero clicks and no query rows; the December 4 sitemap snapshot showed 293 submitted and zero indexed.",
-    "decision": "No ranking-driven item. Strengthen paths from nine established guides, current home and Library modules and updated sitemap entries. A dated sitemap snapshot does not establish present indexing.",
-    "ignored": "The four-impression confident-conversation and first-date pages, and the one-impression kettlebell row, were too weak to select or retitle topics."
+    "reportGeneratedAt": "2026-12-30",
+    "window": "2026-11-30 through 2026-12-27",
+    "signal": "Ten property impressions, zero clicks and no query rows. The sitemap report was last downloaded December 4 and showed 293 submitted, zero indexed and no errors.",
+    "decision": "No ranking-led item. The stale sitemap signal prompted a discovery check, nine reciprocal links from established guides, refreshed homepage and Library modules, and three canonical entries in the current sitemap. The old count does not establish present indexing.",
+    "ignored": "The homepage's ten impressions at position 5.2 and single-impression rows for socks, suit alterations and confident conversation did not justify retitling or new coverage."
   },
   "monetization": {
     "affiliateLinksAdded": 0,
     "program": "Existing Amazon Associates unchanged",
-    "placement": "No new links. The racket guide favors a local demo, and the other pages are about workplace fit and borrowing."
+    "placement": "Manufacturer documentation is unsponsored. Fit-dependent overshoes are best tried over the exact pair; the manicure and listening-night guides need no product offers."
   },
   "authority": {
-    "action": "Published a two-racket demo scorecard with a separate complete-cost check, plus a fit-test appointment card and a copyable tool-loan record. Linked the three resources from nine established guides.",
-    "cluster": "Recreational equipment fit, practical grooming and workplace safety, and home equipment stewardship.",
+    "action": "Built an overshoe fit-and-coverage worksheet, a client-facing salon brief, and a reusable 55-minute listening-night run sheet. Added nine reciprocal links.",
+    "cluster": "Shoe care and wet-weather dressing; practical nail hygiene and salon decisions; attentive, low-pressure home hospitality.",
     "opportunity": "No outreach opportunities logged or contacted."
   },
-  "diversity": "Workplace grooming and safety, a first court-sport purchase, and a neighbor or library handoff cover distinct decisions across Grooming, Fitness and Life.",
+  "diversity": "A rain-commute purchase comparison, a plain-nail grooming appointment and a gathering built around close listening cover distinct reader needs across Style, Grooming and Life.",
   "surfaces": [
     "homepage",
+    "Style",
     "Grooming",
-    "Fitness",
     "Life",
     "Library search",
     "aggregate sitemap",
@@ -37,30 +37,30 @@
   ],
   "pages": [
     {
-      "slug": "facial-hair-respirator-fit-test-guide.html",
-      "title": "Facial Hair and Respirator Fit: What to Check Before Your Test",
+      "slug": "dress-shoe-overshoes-rain-fit-buying-guide.html",
+      "title": "Rain Overshoes for Dress Shoes: How to Buy a Pair That Fits",
+      "category": "STYLE",
+      "department": "style.html",
+      "portfolioLabel": "Authority-expansion",
+      "searchIntent": "rubber overshoes for men's dress shoes rain galoshes sizing wide dress shoes outsole dimensions slip on commuter fit coverage",
+      "affiliateLinksExpected": 0
+    },
+    {
+      "slug": "first-salon-manicure-plain-nails-hygiene-guide.html",
+      "title": "Your First Salon Manicure: The Plain-Nail Brief",
       "category": "GROOMING",
       "department": "grooming.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "beard facial hair stubble respirator fit test OSHA clean shaven sealing surface mustache loose fitting hood workplace",
+      "searchIntent": "first manicure for men salon plain nails no polish no buffing no cuticle cutting nail salon clean tools hygiene what to ask",
       "affiliateLinksExpected": 0
     },
     {
-      "slug": "first-squash-racket-buying-guide.html",
-      "title": "First Squash Racket Buying Guide: Compare Grip, Balance and Control",
-      "category": "FITNESS",
-      "department": "fitness.html",
-      "portfolioLabel": "Authority-expansion",
-      "searchIntent": "first squash racket buying guide beginner squash racquet grip balance strung weight demo choose head light loaner",
-      "affiliateLinksExpected": 0
-    },
-    {
-      "slug": "how-to-borrow-and-return-a-tool.html",
-      "title": "How to Borrow a Tool and Return It Without Chasing",
+      "slug": "how-to-host-an-album-listening-night.html",
+      "title": "How to Host an Album Listening Night Without Buying Gear",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "how to borrow a tool from a neighbor tool lending library return checklist pickup due date condition accessories damage repair",
+      "searchIntent": "how to host an album listening party at home living room record listening night one album side agenda prompts volume playlist",
       "affiliateLinksExpected": 0
     }
   ]
