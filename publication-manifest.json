@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-31",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "No new or changed editorial or commercial images. New guides and their cards use text-only layouts."
+    "note": "No new or changed editorial or commercial images. The three new guides and their cards are image-free."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-12-30",
     "window": "2026-11-30 through 2026-12-27",
-    "signal": "Ten property impressions, zero clicks and no query rows. The sitemap report was last downloaded December 4 and showed 293 submitted, zero indexed and no errors.",
-    "decision": "No ranking-led item. The stale sitemap signal prompted a discovery check, nine reciprocal links from established guides, refreshed homepage and Library modules, and three canonical entries in the current sitemap. The old count does not establish present indexing.",
-    "ignored": "The homepage's ten impressions at position 5.2 and single-impression rows for socks, suit alterations and confident conversation did not justify retitling or new coverage."
+    "signal": "The homepage had ten reported impressions and no clicks at 5.2 average position, with no query rows. The sitemap’s December 4 snapshot showed 293 submitted, zero indexed and no reported errors.",
+    "decision": "No ranking-led article or title change. Strengthened crawl paths from nine established guides and the relevant departments and verified new canonical entries in the current sitemap. The old snapshot cannot establish current indexing.",
+    "ignored": "The single-impression kettlebell, first-date style and carbon monoxide alarm rows do not justify changing titles or creating variants."
   },
   "monetization": {
     "affiliateLinksAdded": 0,
     "program": "Existing Amazon Associates unchanged",
-    "placement": "Manufacturer documentation is unsponsored. Fit-dependent overshoes are best tried over the exact pair; the manicure and listening-night guides need no product offers."
+    "placement": "No paid links. Start with lights already on hand and compare exact manuals; a spotter brief and a swap are not shopping placements."
   },
   "authority": {
-    "action": "Built an overshoe fit-and-coverage worksheet, a client-facing salon brief, and a reusable 55-minute listening-night run sheet. Added nine reciprocal links.",
-    "cluster": "Shoe care and wet-weather dressing; practical nail hygiene and salon decisions; attentive, low-pressure home hospitality.",
+    "action": "Created a copyable spotter brief, a two-light outage worksheet and a clothing-swap decision card. Connected each from three established guides.",
+    "cluster": "Shared lifting and equipment setup; household outage preparedness; garment fit, care and reuse.",
     "opportunity": "No outreach opportunities logged or contacted."
   },
-  "diversity": "A rain-commute purchase comparison, a plain-nail grooming appointment and a gathering built around close listening cover distinct reader needs across Style, Grooming and Life.",
+  "diversity": "A two-person safety handoff in Fitness, a product comparison in Life and a no-buy wardrobe field guide in Style address distinct problems and purchase intents.",
   "surfaces": [
     "homepage",
     "Style",
-    "Grooming",
+    "Fitness",
     "Life",
     "Library search",
     "aggregate sitemap",
@@ -37,30 +37,30 @@
   ],
   "pages": [
     {
-      "slug": "dress-shoe-overshoes-rain-fit-buying-guide.html",
-      "title": "Rain Overshoes for Dress Shoes: How to Buy a Pair That Fits",
-      "category": "STYLE",
-      "department": "style.html",
+      "slug": "bench-press-spotter-handoff-guide.html",
+      "title": "Bench Press Spotter: Agree on the Handoff Before You Lift",
+      "category": "FITNESS",
+      "department": "fitness.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "rubber overshoes for men's dress shoes rain galoshes sizing wide dress shoes outsole dimensions slip on commuter fit coverage",
+      "searchIntent": "how to ask for a bench press spotter lift off handoff take the bar communication rack safety before unracking",
       "affiliateLinksExpected": 0
     },
     {
-      "slug": "first-salon-manicure-plain-nails-hygiene-guide.html",
-      "title": "Your First Salon Manicure: The Plain-Nail Brief",
-      "category": "GROOMING",
-      "department": "grooming.html",
-      "portfolioLabel": "Authority-expansion",
-      "searchIntent": "first manicure for men salon plain nails no polish no buffing no cuticle cutting nail salon clean tools hygiene what to ask",
-      "affiliateLinksExpected": 0
-    },
-    {
-      "slug": "how-to-host-an-album-listening-night.html",
-      "title": "How to Host an Album Listening Night Without Buying Gear",
+      "slug": "power-outage-headlamp-lantern-buying-guide.html",
+      "title": "Headlamp or Lantern? Buy the Right Light for a Power Outage",
       "category": "LIFE",
       "department": "life.html",
+      "portfolioLabel": "Authority-expansion",
+      "searchIntent": "best lights for power outage home headlamp vs lantern buying guide battery replaceable rechargeable runtime low mode warm beam emergency lighting",
+      "affiliateLinksExpected": 0
+    },
+    {
+      "slug": "first-clothing-swap-fit-condition-guide.html",
+      "title": "Your First Clothing Swap: Bring Less and Take What Fits",
+      "category": "STYLE",
+      "department": "style.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "how to host an album listening party at home living room record listening night one album side agenda prompts volume playlist",
+      "searchIntent": "what to bring to clothing swap first time men's clothes swap clean condition trade rules fit check try on what to take",
       "affiliateLinksExpected": 0
     }
   ]

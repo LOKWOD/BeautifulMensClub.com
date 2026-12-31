@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-30T18:58:28.021Z",
+  "generatedAt": "2026-12-31T18:14:10.149Z",
   "site": "https://beautifulmensclub.com",
   "scope": "All root HTML pages, including Style, Grooming, Fitness, Life, Standards, Library, homepage and support/trust pages.",
-  "pageCount": 375,
+  "pageCount": 378,
   "departmentCounts": {
     "support": 2,
     "standards": 3,
-    "fitness": 64,
-    "life": 162,
+    "fitness": 65,
+    "life": 163,
     "grooming": 54,
-    "style": 88,
+    "style": 89,
     "index": 1,
     "library": 1
   },
-  "libraryPageCount": 367,
-  "sitemapPageCount": 374,
+  "libraryPageCount": 370,
+  "sitemapPageCount": 377,
   "affiliatePlacementCount": 419,
   "imagePlacementCount": 1,
   "pages": [
@@ -700,6 +700,42 @@
       },
       "generatorOrSourceFiles": [
         "scripts/expansion-two-pages-a.mjs"
+      ]
+    },
+    {
+      "slug": "bench-press-spotter-handoff-guide.html",
+      "canonical": "https://beautifulmensclub.com/bench-press-spotter-handoff-guide.html",
+      "title": "Bench Press Spotter: Agree on the Handoff Before You Lift — Beautiful Men's Club",
+      "h1": "Bench Press Spotter: Agree on the Handoff Before You Lift",
+      "department": "fitness",
+      "angle": "Give a bench-press spotter a clear brief: planned reps, lift-off, the stop signal and how both people will confirm the bar is back in its hooks.",
+      "searchIntent": "how to ask for a bench press spotter lift off handoff take the bar communication rack safety before unracking",
+      "published": "2026-12-31",
+      "modified": "2026-12-31",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Ask for the job, not just the person",
+          "Say four things before the bar moves",
+          "Rehearse the rack before committing to the set",
+          "Keep the spot from turning into a different workout",
+          "Know which problem a spotter cannot solve",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.memphis.edu/campusrec/pdfs/finess-area-rules.pdf",
+          "https://www.muscleandfitness.com/workouts/workout-tips/top-tips-to-safely-spot-someone-the-bench-press/"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-31.mjs"
       ]
     },
     {
@@ -3255,6 +3291,42 @@
       ]
     },
     {
+      "slug": "first-clothing-swap-fit-condition-guide.html",
+      "canonical": "https://beautifulmensclub.com/first-clothing-swap-fit-condition-guide.html",
+      "title": "Your First Clothing Swap: Bring Less and Take What Fits — Beautiful Men's Club",
+      "h1": "Your First Clothing Swap: Bring Less and Take What Fits",
+      "department": "style",
+      "angle": "Find out what your clothing swap accepts, prepare a small give-away pile and use a fit, care and outfit check before taking anything home.",
+      "searchIntent": "what to bring to clothing swap first time men's clothes swap clean condition trade rules fit check try on what to take",
+      "published": "2026-12-31",
+      "modified": "2026-12-31",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Find out what kind of exchange you’re walking into",
+          "Pack the pieces someone else can say yes to now",
+          "Write a tiny wanted list and take two numbers",
+          "Make the take decision in four checks",
+          "Close the loop the same day",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.lapl.org/events/clothing-swap-craft-party",
+          "https://www.epa.gov/climate-change/what-you-can-do-about-climate-change-waste"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-31.mjs"
+      ]
+    },
+    {
       "slug": "first-date-style.html",
       "canonical": "https://beautifulmensclub.com/first-date-style.html",
       "title": "The First-Date Style Guide for Men — Beautiful Men's Club",
@@ -3523,6 +3595,7 @@
           "Adult Bicycle Helmet Fit: What to Check Before You Buy",
           "Adult Hockey Skate Fit: What to Check Before You Buy",
           "First Squash Racket Buying Guide: Compare Grip, Balance and Control",
+          "Bench Press Spotter: Agree on the Handoff Before You Lift",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -7416,6 +7489,7 @@
           "Seven rules. No secret handshake.",
           "Get in before it gets crowded.",
           "Buy fewer things. Choose them better.",
+          "Agree on the lift. Find the light. Take only what fits.",
           "Keep the shoes dry. Keep the cuticles. Play the whole side.",
           "Check the seal. Demo the racket. Return the tool.",
           "Fit the skates. Pin the flower. Leave the message.",
@@ -7881,7 +7955,7 @@
       "title": "Men's Field Library — Beautiful Men's Club",
       "h1": "Find the answer. Get on with your life.",
       "department": "library",
-      "angle": "Search 391 practical men's guides covering style, grooming, fitness, confidence, home, money, hospitality and personal standards.",
+      "angle": "Search 394 practical men's guides covering style, grooming, fitness, confidence, home, money, hospitality and personal standards.",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -7924,6 +7998,10 @@
           "Know what the next issue should cover?",
           "Six guides worth saving.",
           "Ten systems that make the man easier to run.",
+          "Agree on the lift. Find the light. Take only what fits.",
+          "Bench Press Spotter: Agree on the Handoff Before You Lift",
+          "Headlamp or Lantern? Buy the Right Light for a Power Outage",
+          "Your First Clothing Swap: Bring Less and Take What Fits",
           "Keep the shoes dry. Keep the cuticles. Play the whole side.",
           "Rain Overshoes for Dress Shoes: How to Buy a Pair That Fits",
           "Your First Salon Manicure: The Plain-Nail Brief",
@@ -8597,6 +8675,7 @@
           "How to Leave a Voicemail Someone Can Act On",
           "How to Borrow a Tool and Return It Without Chasing",
           "How to Host an Album Listening Night Without Buying Gear",
+          "Headlamp or Lantern? Buy the Right Light for a Power Outage",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -15191,6 +15270,43 @@
       ]
     },
     {
+      "slug": "power-outage-headlamp-lantern-buying-guide.html",
+      "canonical": "https://beautifulmensclub.com/power-outage-headlamp-lantern-buying-guide.html",
+      "title": "Headlamp or Lantern? Buy the Right Light for a Power Outage — Beautiful Men's Club",
+      "h1": "Headlamp or Lantern? Buy the Right Light for a Power Outage",
+      "department": "life",
+      "angle": "Choose a headlamp or lantern for a home outage by task, beam, useful runtime, controls and spare power. Try a no-buy rehearsal first.",
+      "searchIntent": "best lights for power outage home headlamp vs lantern buying guide battery replaceable rechargeable runtime low mode warm beam emergency lighting",
+      "published": "2026-12-31",
+      "modified": "2026-12-31",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Buy for the two jobs, not the emergency aisle",
+          "Read output and runtime on the same line",
+          "Match the battery to the outage you plan for",
+          "Test with the lights on before you need the lights off",
+          "Reset after the outage",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/candle/",
+          "https://www.petzl.com/us/en/professional/tech-tips-by-product/basic-techniques/how-is-lighting-performance-measured-with-the-ansi-plato-fl1-protocol-/Lighting-ANSI-protocole_PRO_a771r000000PFpHAAW.html",
+          "https://www.petzl.com/int/en/sport/products/hiking-camping-headlamps/tikka/E061AB00_SPO_a2rTx00000003IrIAI.html"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2026-12-31.mjs"
+      ]
+    },
+    {
       "slug": "power-strip-extension-cord-safety-guide.html",
       "canonical": "https://beautifulmensclub.com/power-strip-extension-cord-safety-guide.html",
       "title": "Power Strip and Extension Cord Safety Guide: Load, Placement and Replacement — Beautiful Men's Club",
@@ -16732,6 +16848,7 @@
           "What to Wear for a Video Interview: The 90-Second Camera Test",
           "How to Wear a Boutonnière Without Fighting the Lapel",
           "Rain Overshoes for Dress Shoes: How to Buy a Pair That Fits",
+          "Your First Clothing Swap: Bring Less and Take What Fits",
           "Useful things. Better reasons."
         ],
         "citedSources": []
