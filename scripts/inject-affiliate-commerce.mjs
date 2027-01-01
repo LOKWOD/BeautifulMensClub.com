@@ -658,6 +658,8 @@ function productsFor(path, text) {
   if (["facial-hair-respirator-fit-test-guide.html", "first-squash-racket-buying-guide.html", "how-to-borrow-and-return-a-tool.html"].includes(normalized)) return null;
   if (["dress-shoe-overshoes-rain-fit-buying-guide.html", "first-salon-manicure-plain-nails-hygiene-guide.html", "how-to-host-an-album-listening-night.html"].includes(normalized)) return null;
   if (["bench-press-spotter-handoff-guide.html", "power-outage-headlamp-lantern-buying-guide.html", "first-clothing-swap-fit-condition-guide.html"].includes(normalized)) return null;
+  // January 1: avoid fallback shopping modules on the fitting, barber and condolence pages.
+  if (["mens-sweater-vest-fit-buying-guide.html", "how-to-grow-out-a-fade-haircut.html", "how-to-write-a-condolence-note.html"].includes(normalized)) return null;
   // Exact-fit appointments, florist-selected attachments and callback scripts
   // should not acquire unrelated category links from the keyword fallback.
   if (["adult-hockey-skate-fit-buying-guide.html", "how-to-wear-a-boutonniere.html", "how-to-leave-a-useful-voicemail.html"].includes(normalized)) return null;

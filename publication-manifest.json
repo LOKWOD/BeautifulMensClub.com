@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "No new or changed editorial or commercial images. The three new guides and their cards are image-free."
+    "note": "No editorial or affiliate images were added or changed; new articles and cards use text-only layouts."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-12-30",
     "window": "2026-11-30 through 2026-12-27",
-    "signal": "The homepage had ten reported impressions and no clicks at 5.2 average position, with no query rows. The sitemap’s December 4 snapshot showed 293 submitted, zero indexed and no reported errors.",
-    "decision": "No ranking-led article or title change. Strengthened crawl paths from nine established guides and the relevant departments and verified new canonical entries in the current sitemap. The old snapshot cannot establish current indexing.",
-    "ignored": "The single-impression kettlebell, first-date style and carbon monoxide alarm rows do not justify changing titles or creating variants."
+    "signal": "The homepage had 10 impressions and no clicks at position 5.2, with no query rows. The sitemap snapshot downloaded December 4 recorded 293 submitted and zero indexed, with no reported errors.",
+    "decision": "No ranking-led topic or title change. Prioritized discovery through department and Library cards, homepage links, nine established-guide links and current sitemap entries. The older sitemap snapshot cannot establish present indexing.",
+    "ignored": "Single impressions on the suit-alterations, socks and conversation pages were too weak to establish demand or weak CTR."
   },
   "monetization": {
     "affiliateLinksAdded": 0,
     "program": "Existing Amazon Associates unchanged",
-    "placement": "No paid links. Start with lights already on hand and compare exact manuals; a spotter brief and a swap are not shopping placements."
+    "placement": "The vest guide serves a real buying decision without paid links. Maker references explain labeling, not which listing to buy; the other guides do not require a purchase."
   },
   "authority": {
-    "action": "Created a copyable spotter brief, a two-light outage worksheet and a clothing-swap decision card. Connected each from three established guides.",
-    "cluster": "Shared lifting and equipment setup; household outage preparedness; garment fit, care and reuse.",
+    "action": "Created a jacket-on vest fit check, a copyable no-reset barber brief, and original condolence-note examples. Added nine reciprocal links from established guides.",
+    "cluster": "Layered menswear fit, barber communication, and personal correspondence after a loss.",
     "opportunity": "No outreach opportunities logged or contacted."
   },
-  "diversity": "A two-person safety handoff in Fitness, a product comparison in Life and a no-buy wardrobe field guide in Style address distinct problems and purchase intents.",
+  "diversity": "A Style buying and fitting decision, a Grooming maintenance handoff, and a Life writing guide address different subjects, formats and search intents.",
   "surfaces": [
     "homepage",
     "Style",
-    "Fitness",
+    "Grooming",
     "Life",
     "Library search",
     "aggregate sitemap",
@@ -37,30 +37,30 @@
   ],
   "pages": [
     {
-      "slug": "bench-press-spotter-handoff-guide.html",
-      "title": "Bench Press Spotter: Agree on the Handoff Before You Lift",
-      "category": "FITNESS",
-      "department": "fitness.html",
-      "portfolioLabel": "Authority-expansion",
-      "searchIntent": "how to ask for a bench press spotter lift off handoff take the bar communication rack safety before unracking",
-      "affiliateLinksExpected": 0
-    },
-    {
-      "slug": "power-outage-headlamp-lantern-buying-guide.html",
-      "title": "Headlamp or Lantern? Buy the Right Light for a Power Outage",
-      "category": "LIFE",
-      "department": "life.html",
-      "portfolioLabel": "Authority-expansion",
-      "searchIntent": "best lights for power outage home headlamp vs lantern buying guide battery replaceable rechargeable runtime low mode warm beam emergency lighting",
-      "affiliateLinksExpected": 0
-    },
-    {
-      "slug": "first-clothing-swap-fit-condition-guide.html",
-      "title": "Your First Clothing Swap: Bring Less and Take What Fits",
+      "slug": "mens-sweater-vest-fit-buying-guide.html",
+      "title": "Men’s Sweater Vest Fit: What to Check Before You Buy",
       "category": "STYLE",
       "department": "style.html",
+      "portfolioLabel": "Authority-expansion",
+      "searchIntent": "mens sweater vest fit buying guide how should a sweater vest fit over dress shirt under blazer armholes v neck length",
+      "affiliateLinksExpected": 0
+    },
+    {
+      "slug": "how-to-grow-out-a-fade-haircut.html",
+      "title": "How to Grow Out a Fade Without Starting Over",
+      "category": "GROOMING",
+      "department": "grooming.html",
+      "portfolioLabel": "Authority-expansion",
+      "searchIntent": "how to grow out fade haircut skin fade to longer sides ask barber clean neckline ears without cutting sides men",
+      "affiliateLinksExpected": 0
+    },
+    {
+      "slug": "how-to-write-a-condolence-note.html",
+      "title": "How to Write a Condolence Note That Doesn’t Ask for a Reply",
+      "category": "LIFE",
+      "department": "life.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "what to bring to clothing swap first time men's clothes swap clean condition trade rules fit check try on what to take",
+      "searchIntent": "how to write a condolence note what to say in sympathy card to coworker friend after funeral late condolence no need to reply",
       "affiliateLinksExpected": 0
     }
   ]

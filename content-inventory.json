@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-31T18:14:10.149Z",
+  "generatedAt": "2027-01-01T18:08:26.734Z",
   "site": "https://beautifulmensclub.com",
   "scope": "All root HTML pages, including Style, Grooming, Fitness, Life, Standards, Library, homepage and support/trust pages.",
-  "pageCount": 378,
+  "pageCount": 381,
   "departmentCounts": {
     "support": 2,
     "standards": 3,
     "fitness": 65,
-    "life": 163,
-    "grooming": 54,
-    "style": 89,
+    "life": 164,
+    "grooming": 55,
+    "style": 90,
     "index": 1,
     "library": 1
   },
-  "libraryPageCount": 370,
-  "sitemapPageCount": 377,
+  "libraryPageCount": 373,
+  "sitemapPageCount": 380,
   "affiliatePlacementCount": 419,
   "imagePlacementCount": 1,
   "pages": [
@@ -1845,6 +1845,7 @@
           "Use clean endings and follow-up",
           "The working checklist",
           "Frequently asked questions",
+          "Related guide",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -4189,6 +4190,7 @@
           "Fragrance-Free vs. Unscented: How to Read Grooming Labels",
           "Facial Hair and Respirator Fit: What to Check Before Your Test",
           "Your First Salon Manicure: The Plain-Nail Brief",
+          "How to Grow Out a Fade Without Starting Over",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -6975,6 +6977,40 @@
       ]
     },
     {
+      "slug": "how-to-grow-out-a-fade-haircut.html",
+      "canonical": "https://beautifulmensclub.com/how-to-grow-out-a-fade-haircut.html",
+      "title": "How to Grow Out a Fade Without Starting Over — Beautiful Men's Club",
+      "h1": "How to Grow Out a Fade Without Starting Over",
+      "department": "grooming",
+      "angle": "Grow out a fade with a barber brief that protects the shortest areas, limits cleanup and uses a fit check instead of a fixed grow-out timeline.",
+      "searchIntent": "how to grow out fade haircut skin fade to longer sides ask barber clean neckline ears without cutting sides men",
+      "published": "2027-01-01",
+      "modified": "2027-01-01",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Choose a result you can point at",
+          "Divide the haircut into places with different permissions",
+          "Choose between a trim, a consult, and doing nothing",
+          "Leave yourself a useful record",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2027-01-01.mjs"
+      ]
+    },
+    {
       "slug": "how-to-host-a-first-book-club-meeting.html",
       "canonical": "https://beautifulmensclub.com/how-to-host-a-first-book-club-meeting.html",
       "title": "How to Host Your First Book Club Meeting: A 60-Minute Plan — Beautiful Men's Club",
@@ -7360,6 +7396,41 @@
       ]
     },
     {
+      "slug": "how-to-write-a-condolence-note.html",
+      "canonical": "https://beautifulmensclub.com/how-to-write-a-condolence-note.html",
+      "title": "How to Write a Condolence Note That Doesn’t Ask for a Reply — Beautiful Men's Club",
+      "h1": "How to Write a Condolence Note That Doesn’t Ask for a Reply",
+      "department": "life",
+      "angle": "Write a condolence note for a friend, neighbor or colleague. Use original examples, respect privacy and offer specific help without asking for a reply.",
+      "searchIntent": "how to write a condolence note what to say in sympathy card to coworker friend after funeral late condolence no need to reply",
+      "published": "2027-01-01",
+      "modified": "2027-01-01",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Start with three lines you can stand behind",
+          "Match the message to how well you know them",
+          "Take one job away instead of offering a new one",
+          "Send a late note without making it about being late",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.cruse.org.uk/understanding-grief/how-to-help-someone-with-grief/what-to-say-when-someone-is-grieving/",
+          "https://www.mariecurie.org.uk/information/grief/what-to-say-when-someone-dies"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2027-01-01.mjs"
+      ]
+    },
+    {
       "slug": "how-to-write-a-thank-you-note.html",
       "canonical": "https://beautifulmensclub.com/how-to-write-a-thank-you-note.html",
       "title": "How to Write a Thank-You Note: Gifts, Hosts, Work and Follow-Through — Beautiful Men's Club",
@@ -7489,6 +7560,7 @@
           "Seven rules. No secret handshake.",
           "Get in before it gets crowded.",
           "Buy fewer things. Choose them better.",
+          "Check the fit. Keep the length. Write the note.",
           "Agree on the lift. Find the light. Take only what fits.",
           "Keep the shoes dry. Keep the cuticles. Play the whole side.",
           "Check the seal. Demo the racket. Return the tool.",
@@ -7955,7 +8027,7 @@
       "title": "Men's Field Library — Beautiful Men's Club",
       "h1": "Find the answer. Get on with your life.",
       "department": "library",
-      "angle": "Search 394 practical men's guides covering style, grooming, fitness, confidence, home, money, hospitality and personal standards.",
+      "angle": "Search 397 practical men's guides covering style, grooming, fitness, confidence, home, money, hospitality and personal standards.",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -7998,6 +8070,10 @@
           "Know what the next issue should cover?",
           "Six guides worth saving.",
           "Ten systems that make the man easier to run.",
+          "Check the fit. Keep the length. Write the note.",
+          "Men’s Sweater Vest Fit: What to Check Before You Buy",
+          "How to Grow Out a Fade Without Starting Over",
+          "How to Write a Condolence Note That Doesn’t Ask for a Reply",
           "Agree on the lift. Find the light. Take only what fits.",
           "Bench Press Spotter: Agree on the Handoff Before You Lift",
           "Headlamp or Lantern? Buy the Right Light for a Power Outage",
@@ -8676,6 +8752,7 @@
           "How to Borrow a Tool and Return It Without Chasing",
           "How to Host an Album Listening Night Without Buying Gear",
           "Headlamp or Lantern? Buy the Right Light for a Power Outage",
+          "How to Write a Condolence Note That Doesn’t Ask for a Reply",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -11361,6 +11438,7 @@
           "The working checklist",
           "Frequently asked questions",
           "Related guide",
+          "Related guide",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -13327,6 +13405,42 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-09-05.mjs"
+      ]
+    },
+    {
+      "slug": "mens-sweater-vest-fit-buying-guide.html",
+      "canonical": "https://beautifulmensclub.com/mens-sweater-vest-fit-buying-guide.html",
+      "title": "Men’s Sweater Vest Fit: What to Check Before You Buy — Beautiful Men's Club",
+      "h1": "Men’s Sweater Vest Fit: What to Check Before You Buy",
+      "department": "style",
+      "angle": "Fit a men’s sweater vest over the shirt and under the jacket you actually wear. Check armholes, neck opening, hem, fabric care and return terms.",
+      "searchIntent": "mens sweater vest fit buying guide how should a sweater vest fit over dress shirt under blazer armholes v neck length",
+      "published": "2027-01-01",
+      "modified": "2027-01-01",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Decide what the vest is replacing",
+          "Make three measurements mean something",
+          "Test the outfit in the order you wear it",
+          "Choose the upkeep you will really do",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://www.ftc.gov/legal-library/browse/rules/care-labeling-textile-wearing-apparel-certain-piece-goods",
+          "https://www.brooksbrothers.com/supima%C2%AE-cotton-sweater-vest/MS01243.html",
+          "https://www.brooksbrothers.com/washable-merino-wool-v-neck-vest/DS00037.html"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2027-01-01.mjs"
       ]
     },
     {
@@ -16849,6 +16963,7 @@
           "How to Wear a Boutonnière Without Fighting the Lapel",
           "Rain Overshoes for Dress Shoes: How to Buy a Pair That Fits",
           "Your First Clothing Swap: Bring Less and Take What Fits",
+          "Men’s Sweater Vest Fit: What to Check Before You Buy",
           "Useful things. Better reasons."
         ],
         "citedSources": []
