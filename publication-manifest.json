@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2027-01-01",
+  "generatedAt": "2027-01-02",
   "site": "https://beautifulmensclub.com",
   "imageQa": {
     "editorialImages": 0,
     "affiliateProductImages": 0,
-    "note": "No editorial or affiliate images were added or changed; new articles and cards use text-only layouts."
+    "note": "No new or changed editorial or product images. Deliberate text-only editorial and shopping cards; no unverified product photos."
   },
   "searchConsole": {
     "reportGeneratedAt": "2026-12-30",
     "window": "2026-11-30 through 2026-12-27",
-    "signal": "The homepage had 10 impressions and no clicks at position 5.2, with no query rows. The sitemap snapshot downloaded December 4 recorded 293 submitted and zero indexed, with no reported errors.",
-    "decision": "No ranking-led topic or title change. Prioritized discovery through department and Library cards, homepage links, nine established-guide links and current sitemap entries. The older sitemap snapshot cannot establish present indexing.",
-    "ignored": "Single impressions on the suit-alterations, socks and conversation pages were too weak to establish demand or weak CTR."
+    "signal": "The homepage had 10 impressions and no clicks at average position 5.2; no query data. The sitemap report downloaded December 4 listed 293 submitted and zero indexed, with no errors or warnings. This is a stale indexing snapshot, not proof of present coverage.",
+    "decision": "No data-led keyword chosen because the sample is too small. Reinforced crawl paths with three department cards, current homepage and searchable Library cards, nine contextual reciprocal links from established guides, and all three new canonical sitemap entries.",
+    "ignored": "Single impressions on suit alterations, socks, kettlebells and other pages, and the homepage position based on ten impressions, do not establish demand or a CTR problem."
   },
   "monetization": {
-    "affiliateLinksAdded": 0,
-    "program": "Existing Amazon Associates unchanged",
-    "placement": "The vest guide serves a real buying decision without paid links. Maker references explain labeling, not which listing to buy; the other guides do not require a purchase."
+    "affiliateLinksAdded": 2,
+    "program": "Existing Amazon Associates beautifulmensclub-20",
+    "placement": "Two text-only watch travel-case category links with selection criteria and the existing visible affiliate disclosure. No paid links in the swimming or theater guides."
   },
   "authority": {
-    "action": "Created a jacket-on vest fit check, a copyable no-reset barber brief, and original condolence-note examples. Added nine reciprocal links from established guides.",
-    "cluster": "Layered menswear fit, barber communication, and personal correspondence after a loss.",
-    "opportunity": "No outreach opportunities logged or contacted."
+    "action": "Published an independently reusable watch-case fit and packing record, a dry-to-wet goggle acceptance checklist, and a theater seat shortlist/box-office question sheet. Added nine reciprocal contextual links from established articles.",
+    "cluster": "Watch ownership and travel; adult swimming readiness and eye-care evidence; cultural outings and accessibility-aware ticket decisions.",
+    "opportunity": "No qualified outreach opportunities logged or contacted; authority work is on-site."
   },
-  "diversity": "A Style buying and fitting decision, a Grooming maintenance handoff, and a Life writing guide address different subjects, formats and search intents.",
+  "diversity": "Style purchase compatibility, Fitness equipment acceptance and eye hygiene, and Life cultural planning solve different reader questions. No topic is primarily data-led because the report gives no robust opportunity.",
   "surfaces": [
     "homepage",
     "Style",
-    "Grooming",
+    "Fitness",
     "Life",
     "Library search",
     "aggregate sitemap",
@@ -37,30 +37,30 @@
   ],
   "pages": [
     {
-      "slug": "mens-sweater-vest-fit-buying-guide.html",
-      "title": "Men’s Sweater Vest Fit: What to Check Before You Buy",
+      "slug": "watch-travel-case-buying-fit-guide.html",
+      "title": "Watch Travel Cases: Buy One That Fits Your Actual Watch",
       "category": "STYLE",
       "department": "style.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "mens sweater vest fit buying guide how should a sweater vest fit over dress shirt under blazer armholes v neck length",
-      "affiliateLinksExpected": 0
+      "searchIntent": "single watch travel case buying guide watch roll cushion fit small wrist bracelet watch dimensions luggage protective case",
+      "affiliateLinksExpected": 2
     },
     {
-      "slug": "how-to-grow-out-a-fade-haircut.html",
-      "title": "How to Grow Out a Fade Without Starting Over",
-      "category": "GROOMING",
-      "department": "grooming.html",
+      "slug": "adult-swimming-goggles-fit-care-guide.html",
+      "title": "Swimming Goggles for Adults: Fit, Seal and Care Before the First Lap",
+      "category": "FITNESS",
+      "department": "fitness.html",
       "portfolioLabel": "Authority-expansion",
-      "searchIntent": "how to grow out fade haircut skin fade to longer sides ask barber clean neckline ears without cutting sides men",
+      "searchIntent": "adult swimming goggles fit seal test leaking nose bridge lens tint indoor pool goggles contact lenses prescription goggles care",
       "affiliateLinksExpected": 0
     },
     {
-      "slug": "how-to-write-a-condolence-note.html",
-      "title": "How to Write a Condolence Note That Doesn’t Ask for a Reply",
+      "slug": "theater-seating-chart-ticket-selection-guide.html",
+      "title": "How to Read a Theater Seating Chart Before You Buy Tickets",
       "category": "LIFE",
       "department": "life.html",
       "portfolioLabel": "Exploration",
-      "searchIntent": "how to write a condolence note what to say in sympathy card to coworker friend after funeral late condolence no need to reply",
+      "searchIntent": "how to read theater seating chart orchestra mezzanine balcony aisle restricted view obstructed view box office accessible seating ticket choice",
       "affiliateLinksExpected": 0
     }
   ]

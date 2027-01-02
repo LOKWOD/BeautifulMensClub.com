@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2027-01-01T18:08:26.734Z",
+  "generatedAt": "2027-01-02T18:20:08.433Z",
   "site": "https://beautifulmensclub.com",
   "scope": "All root HTML pages, including Style, Grooming, Fitness, Life, Standards, Library, homepage and support/trust pages.",
-  "pageCount": 381,
+  "pageCount": 384,
   "departmentCounts": {
     "support": 2,
     "standards": 3,
-    "fitness": 65,
-    "life": 164,
+    "fitness": 66,
+    "life": 165,
     "grooming": 55,
-    "style": 90,
+    "style": 91,
     "index": 1,
     "library": 1
   },
-  "libraryPageCount": 373,
-  "sitemapPageCount": 380,
-  "affiliatePlacementCount": 419,
+  "libraryPageCount": 376,
+  "sitemapPageCount": 383,
+  "affiliatePlacementCount": 421,
   "imagePlacementCount": 1,
   "pages": [
     {
@@ -279,6 +279,44 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-12-28.mjs"
+      ]
+    },
+    {
+      "slug": "adult-swimming-goggles-fit-care-guide.html",
+      "canonical": "https://beautifulmensclub.com/adult-swimming-goggles-fit-care-guide.html",
+      "title": "Swimming Goggles for Adults: Fit, Seal and Care Before the First Lap — Beautiful Men's Club",
+      "h1": "Swimming Goggles for Adults: Fit, Seal and Care Before the First Lap",
+      "department": "fitness",
+      "angle": "Choose and fit adult swimming goggles by seal, bridge, strap, lens visibility, prescription needs and care. Know when leaks mean a different fit.",
+      "searchIntent": "adult swimming goggles fit seal test leaking nose bridge lens tint indoor pool goggles contact lenses prescription goggles care",
+      "published": "2027-01-02",
+      "modified": "2027-01-02",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Choose the session the goggles are for",
+          "Do a gentle dry check before the strap goes on",
+          "Separate a leaking seal from a visibility problem",
+          "Plan vision correction before entering the water",
+          "Care for the seal and the lenses, then record what works",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://speedo.com/en-us/blogs/news/the-speedo-guide-to-swimming-goggles",
+          "https://speedo.com.au/explore-swimwear-guides/blog-care-for-your-goggles.html",
+          "https://www.cdc.gov/contact-lenses/about/healthy-habits-keeping-water-away-from-contact-lenses.html",
+          "https://aao.org/eye-health/tips-prevention/swimming-contacts-your-eyes"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2027-01-02.mjs"
       ]
     },
     {
@@ -1282,6 +1320,7 @@
           "Plan laundry and the return",
           "The working checklist",
           "Frequently asked questions",
+          "Related guide",
           "Related guide",
           "Useful things. Better reasons."
         ],
@@ -3597,6 +3636,7 @@
           "Adult Hockey Skate Fit: What to Check Before You Buy",
           "First Squash Racket Buying Guide: Compare Grip, Balance and Control",
           "Bench Press Spotter: Agree on the Handoff Before You Lift",
+          "Swimming Goggles for Adults: Fit, Seal and Care Before the First Lap",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -7560,6 +7600,7 @@
           "Seven rules. No secret handshake.",
           "Get in before it gets crowded.",
           "Buy fewer things. Choose them better.",
+          "Pack the watch. Fit the goggles. Pick the seat.",
           "Check the fit. Keep the length. Write the note.",
           "Agree on the lift. Find the light. Take only what fits.",
           "Keep the shoes dry. Keep the cuticles. Play the whole side.",
@@ -8027,7 +8068,7 @@
       "title": "Men's Field Library — Beautiful Men's Club",
       "h1": "Find the answer. Get on with your life.",
       "department": "library",
-      "angle": "Search 397 practical men's guides covering style, grooming, fitness, confidence, home, money, hospitality and personal standards.",
+      "angle": "Search 400 practical men's guides covering style, grooming, fitness, confidence, home, money, hospitality and personal standards.",
       "searchIntent": "",
       "published": "",
       "modified": "",
@@ -8070,6 +8111,10 @@
           "Know what the next issue should cover?",
           "Six guides worth saving.",
           "Ten systems that make the man easier to run.",
+          "Pack the watch. Fit the goggles. Pick the seat.",
+          "Watch Travel Cases: Buy One That Fits Your Actual Watch",
+          "Swimming Goggles for Adults: Fit, Seal and Care Before the First Lap",
+          "How to Read a Theater Seating Chart Before You Buy Tickets",
           "Check the fit. Keep the length. Write the note.",
           "Men’s Sweater Vest Fit: What to Check Before You Buy",
           "How to Grow Out a Fade Without Starting Over",
@@ -8753,6 +8798,7 @@
           "How to Host an Album Listening Night Without Buying Gear",
           "Headlamp or Lantern? Buy the Right Light for a Power Outage",
           "How to Write a Condolence Note That Doesn’t Ask for a Reply",
+          "How to Read a Theater Seating Chart Before You Buy Tickets",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -16964,6 +17010,7 @@
           "Rain Overshoes for Dress Shoes: How to Buy a Pair That Fits",
           "Your First Clothing Swap: Bring Less and Take What Fits",
           "Men’s Sweater Vest Fit: What to Check Before You Buy",
+          "Watch Travel Cases: Buy One That Fits Your Actual Watch",
           "Useful things. Better reasons."
         ],
         "citedSources": []
@@ -17089,6 +17136,44 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-11-02.mjs"
+      ]
+    },
+    {
+      "slug": "theater-seating-chart-ticket-selection-guide.html",
+      "canonical": "https://beautifulmensclub.com/theater-seating-chart-ticket-selection-guide.html",
+      "title": "How to Read a Theater Seating Chart Before You Buy Tickets — Beautiful Men's Club",
+      "h1": "How to Read a Theater Seating Chart Before You Buy Tickets",
+      "department": "life",
+      "angle": "Compare theater seats by stage layout, sightlines, row and overhang, access route, companion needs, total ticket cost and the venue’s current seat notes.",
+      "searchIntent": "how to read theater seating chart orchestra mezzanine balcony aisle restricted view obstructed view box office accessible seating ticket choice",
+      "published": "2027-01-02",
+      "modified": "2027-01-02",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Find the right map, not just the right building",
+          "Define the experience before comparing rows",
+          "Buy a route to the seat as well as the seat",
+          "Make a three-seat shortlist and ask a precise question",
+          "Finish the booking like a considerate companion",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading"
+        ],
+        "citedSources": [
+          "https://us.atgtickets.com/venues/eugene-oneill-theatre/seating/",
+          "https://us.atgtickets.com/venues/hudson-theatre-broadway/access/",
+          "https://info-faqpt.helpscoutdocs.com/article/396-venue-specific-accessibility-at-the-public",
+          "https://www.newvictory.org/visit/accessibility"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2027-01-02.mjs"
       ]
     },
     {
@@ -17537,6 +17622,55 @@
       },
       "generatorOrSourceFiles": [
         "scripts/daily-pages-2026-10-10.mjs"
+      ]
+    },
+    {
+      "slug": "watch-travel-case-buying-fit-guide.html",
+      "canonical": "https://beautifulmensclub.com/watch-travel-case-buying-fit-guide.html",
+      "title": "Watch Travel Cases: Buy One That Fits Your Actual Watch — Beautiful Men's Club",
+      "h1": "Watch Travel Cases: Buy One That Fits Your Actual Watch",
+      "department": "style",
+      "angle": "Choose a watch travel case by case dimensions, bracelet and cushion fit, separation, closure, packing space and a gentle return-window acceptance test.",
+      "searchIntent": "single watch travel case buying guide watch roll cushion fit small wrist bracelet watch dimensions luggage protective case",
+      "published": "2027-01-02",
+      "modified": "2027-01-02",
+      "isHub": false,
+      "inLibrary": true,
+      "inSitemap": true,
+      "affiliatePlacements": [
+        {
+          "href": "https://www.amazon.com/s?k=single%20watch%20travel%20case%20removable%20cushion%20small%20wrist&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        },
+        {
+          "href": "https://www.amazon.com/s?k=two%20watch%20travel%20roll%20separate%20removable%20cushions%20dividers&tag=beautifulmensclub-20",
+          "rel": "sponsored nofollow noopener noreferrer",
+          "network": "amazon"
+        }
+      ],
+      "images": [],
+      "factualClaimInventory": {
+        "sectionHeadings": [
+          "The useful answer",
+          "Give the journey a job before giving it a case",
+          "Measure the object, not the marketing shorthand",
+          "Fit the cushion to your clasp and strap",
+          "Run the acceptance test while returns remain possible",
+          "Keep the travel case useful without turning it into a collection",
+          "Frequently asked questions",
+          "Keep going",
+          "Sources and further reading",
+          "Useful things. Better reasons."
+        ],
+        "citedSources": [
+          "https://tawbury.com/collections/watch-travel-cases/products/fraser-single-watch-leather-travel-case-black",
+          "https://www.wolf1834.com/eu/british-racing-single-watch-roll/black",
+          "https://www.sanmartin.watch/blog/san-martin-watch-travel-case-fit-guide"
+        ]
+      },
+      "generatorOrSourceFiles": [
+        "scripts/daily-pages-2027-01-02.mjs"
       ]
     },
     {

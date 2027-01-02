@@ -8,6 +8,10 @@ const markerEnd = "<!-- END BMC AFFILIATE COMMERCE -->";
 const skipDirectories = new Set([".git", "node_modules", ".wrangler"]);
 
 const catalog = {
+  watchTravelCases: [
+    ["single watch travel case removable cushion small wrist", "Single-watch travel cases with removable supports", "Confirm interior width, length and height including crown and clasp, cushion circumference and firmness, closure clearance, and return conditions. Skip results lacking usable internal dimensions."],
+    ["two watch travel roll separate removable cushions dividers", "Divided two-watch travel rolls and cases", "Verify each watch fits its own support without force, rigid parts cannot touch across the partition, and the closed case fits the actual luggage. Buy only if you genuinely need to carry a second watch."]
+  ],
   familyPhotoBackup: [
     ["external USB hard drive for local computer backup", "External USB hard drives for an independent copy", "Compare usable capacity, connector and power needs, file-system support on the recovery computer, and seller return terms. An external drive is one copy, not a complete backup plan."]
   ],
@@ -653,6 +657,8 @@ function chooseCatalog(path, text) {
 
 function productsFor(path, text) {
   const normalized = path.replaceAll("\\", "/").toLowerCase();
+  if (normalized === "watch-travel-case-buying-fit-guide.html") return catalog.watchTravelCases;
+  if (["adult-swimming-goggles-fit-care-guide.html", "theater-seating-chart-ticket-selection-guide.html"].includes(normalized)) return null;
   // Workplace protection, a demo-first racket comparison and a tool loan
   // should not receive generic shopping recommendations from the fallback.
   if (["facial-hair-respirator-fit-test-guide.html", "first-squash-racket-buying-guide.html", "how-to-borrow-and-return-a-tool.html"].includes(normalized)) return null;
